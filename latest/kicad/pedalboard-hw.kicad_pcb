@@ -142,6 +142,8 @@
 			(outputdirectory "")
 		)
 	)
+	(property "GIT_HASH" "a5da295a")
+	(property "REVISION" "dev")
 	(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm"
 		(layer "F.Cu")
 		(uuid "00177024-51ee-4ca5-940e-3484fcc03ffe")

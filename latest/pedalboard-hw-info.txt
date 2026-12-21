@@ -1,79 +1,94 @@
-./kicad/include/properties/property.h(607): assert "m_choices.GetCount() > 0" failed in PROPERTY_ENUM(): No enum choices defined
-./kicad/include/properties/property.h(607): assert "m_choices.GetCount() > 0" failed in PROPERTY_ENUM(): No enum choices defined
-./kicad/include/properties/property.h(607): assert "m_choices.GetCount() > 0" failed in PROPERTY_ENUM(): No enum choices defined
 KiBot installation checker
 
 Core:
-Linux: 6.17.0.1010 (Linux 2892aa1121a5 6.17.0-1010-azure #10~24.04.1-Ubuntu SMP Fri Mar  6 22:00:57 UTC 2026 x86_64 GNU/Linux)
+Linux:  7.0.0.1024 (Linux df0fa3c5f947 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
   /usr/bin/uname
-Python: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
-  /usr/lib/python3.13/os.py
+OS:     Ubuntu 26.04.1 LTS
+Arch:   x86_64
+Python: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] (CPython, 64bit)
+  /usr/lib/python3.14/os.py
   /usr/bin/python3
-KiCad: 10.0.1-10.0.1~ubuntu25.10.1
+KiCad:  10.0.9-10.0.9~ubuntu26.04.1
   /usr/lib/python3/dist-packages/pcbnew.py
   /usr/bin/kicad
-Kibot: 1.9.0
-  /usr/local/lib/python3.13/dist-packages/kibot/__main__.py
+KiBot:  1.9.2
+  /usr/local/lib/python3.14/dist-packages/kibot/__main__.py
   /usr/local/bin/kibot
 
+Hardware:
+CPU
+  Model:          AMD EPYC 7763 64-Core Processor
+  Sockets:        1
+  Physical cores: 2
+  Logical CPUs:   4
+  Current freq:   2.76 GHz
+  Max freq:       unknown
+Memory
+  RAM total:      15.6 GiB
+  RAM available:  13.8 GiB
+  Swap total:     3.0 GiB
+  Swap free:      3.0 GiB
+Disk
+  current dir:    76.2 GiB free of 144.3 GiB  (/__w/pedalboard-hw/pedalboard-hw)
+
 Modules:
-Colorama: 0.4.6
+Colorama:    0.4.6
   /usr/lib/python3/dist-packages/colorama/__init__.py
-LXML: 5.4.0
+LXML:        6.0.2
   /usr/lib/python3/dist-packages/lxml/__init__.py
-Lark: 1.2.2
+Lark:        1.3.1
   /usr/lib/python3/dist-packages/lark/__init__.py
-PyYAML: 6.0.2
+PyYAML:      6.0.3
   /usr/lib/python3/dist-packages/yaml/__init__.py
-QRCodeGen: Ok
+QRCodeGen:   Ok
   /usr/lib/python3/dist-packages/qrcodegen.py
-ReportLab: 4.3.1
+ReportLab:   4.4.10
   /usr/lib/python3/dist-packages/reportlab/__init__.py
-Requests: 2.32.3
+Requests:    2.32.5
   /usr/lib/python3/dist-packages/requests/__init__.py
-XLSXWriter: 3.1.9
+XLSXWriter:  3.1.9
   /usr/lib/python3/dist-packages/xlsxwriter/__init__.py
 Xvfbwrapper: Ok
   /usr/lib/python3/dist-packages/xvfbwrapper.py
-ZStd: Ok
-  /usr/lib/python3/dist-packages/zstd.cpython-313-x86_64-linux-gnu.so
-markdown2: 2.4.11
+ZStd:        Ok
+  /usr/lib/python3/dist-packages/zstd.cpython-314-x86_64-linux-gnu.so
+markdown2:   2.5.4
   /usr/lib/python3/dist-packages/markdown2.py
-numpy: 2.2.4
+numpy:       2.3.5
   /usr/lib/python3/dist-packages/numpy/__init__.py
 
 Tools:
-Bash: 5.2.37 (GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu))
+Bash: 5.3.9 (GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu))
   /usr/bin/bash
 Blender: 4.2.4 (Blender 4.2.4 LTS)
   /usr/bin/blender
-Curl: 8.14.1 (curl 8.14.1 (x86_64-pc-linux-gnu) libcurl/8.14.1 OpenSSL/3.5.4 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10)
+Curl: 8.18.0 (curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.13)
   /usr/bin/curl
-Ghostscript: 10.5.1 (10.05.1)
+Ghostscript: 10.6.0 (10.06.0)
   /usr/bin/gs
-Git: 2.47.3 (git version 2.47.3)
+Git: 2.53.0 (git version 2.53.0)
   /usr/bin/git
-ImageMagick: 7.1.1.43 (Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org)
+ImageMagick: 7.1.2.18 (Version: ImageMagick 7.1.2-18 Q16 x86_64 23822 https://imagemagick.org)
   /usr/bin/convert
-Interactive HTML BoM: 2.11.1 (v2.11.1)
+Interactive HTML BoM: 2.13.0 (v2.13.0)
   /usr/bin/python3
 KiBoM: 1.9.1 (KiBOM Version: 1.9.1)
   /usr/bin/KiBOM_CLI.py
-KiCad Automation tools (kiauto): 2.3.7 (pcbnew_do 2.3.7 - Copyright 2018-2026, INTI/Productize SPRL - License: Apache)
+KiCad Automation tools (kiauto): 2.3.10 (pcbnew_do 2.3.10 - Copyright 2018-2026, INTI/Productize SPRL - License: Apache)
   /usr/local/bin/pcbnew_do
-KiCad PCB/SCH Diff (kidiff): 2.5.9 (kicad-diff.py 2.5.9 - Copyright 2020-2025, INTI/Salvador E. Tropea - License:)
+KiCad PCB/SCH Diff (kidiff): 2.6.0 (kicad-diff.py 2.6.0 - Copyright 2020-2026, INTI/Salvador E. Tropea - License:)
   /usr/local/bin/kicad-diff.py
-KiCost: 1.1.20 (KiCost v1.1.20)
+KiCost: 1.1.21 (KiCost v1.1.21)
   /usr/bin/kicost
-KiKit: 1.8.0.1 (kikit, version 1.8.0-1)
+KiKit: 1.8.0.2 (kikit, version 1.8.0-2)
   /usr/bin/kikit
 OpenSCAD: 2021.1.0 (OpenSCAD version 2021.01)
   /usr/bin/openscad
-Pandoc: 3.1.11.1 (pandoc 3.1.11.1)
+Pandoc: 3.7.0.2 (pandoc 3.7.0.2)
   /usr/bin/pandoc
-RAR: 7.11.0 (RAR 7.11   Copyright (c) 1993-2025 Alexander Roshal   20 Mar 2025)
+RAR: 7.20.0 (RAR 7.20   Copyright (c) 1993-2026 Alexander Roshal   1 Feb 2026)
   /usr/bin/rar
-RSVG tools: 2.60.0 (rsvg-convert version 2.60.0)
+RSVG tools: 2.61.3 (rsvg-convert version 2.61.3)
   /usr/bin/rsvg-convert
 Xvfb: Ok (xvfb-run)
   /usr/bin/rsvg-convert
@@ -89,6 +104,8 @@ GITHUB_ACTION_REPOSITORY
 GITHUB_ACTOR
 GITHUB_ACTOR_ID
 GITHUB_API_URL
+GITHUB_ARTIFACTS
+GITHUB_ARTIFACTS_LIST
 GITHUB_BASE_REF
 GITHUB_ENV
 GITHUB_EVENT_NAME
@@ -160,6 +177,7 @@ KISYSMOD
 LC_CTYPE
 PATH
 PWD
+PYTHONPATH
 RUNNER_ARCH
 RUNNER_ENVIRONMENT
 RUNNER_NAME
@@ -171,15 +189,12 @@ SITE_DIR
 TZ
 
 KiAuto:
-./kicad/include/properties/property.h(607): assert "m_choices.GetCount() > 0" failed in PROPERTY_ENUM(): No enum choices defined
-./kicad/include/properties/property.h(607): assert "m_choices.GetCount() > 0" failed in PROPERTY_ENUM(): No enum choices defined
-./kicad/include/properties/property.h(607): assert "m_choices.GetCount() > 0" failed in PROPERTY_ENUM(): No enum choices defined
-This is KiAuto v2.3.7
+This is KiAuto v2.3.10
 Installed at: /usr/local/bin/pcbnew_do
-Using kiauto module from: /usr/local/lib/python3.13/dist-packages/kiauto
-Interpreted by Python: /usr/bin/python3 (v3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0])
+Using kiauto module from: /usr/local/lib/python3.14/dist-packages/kiauto
+Interpreted by Python: /usr/bin/python3 (v3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0])
 Tools:
-- kicad: /usr/bin/kicad (v10.0.1-10.0.1~ubuntu25.10.1)
+- kicad: /usr/bin/kicad (v10.0.9-10.0.9~ubuntu26.04.1)
 - xdotool: /usr/bin/xdotool
 - recordmydesktop: /usr/bin/recordmydesktop
 - xsltproc: /usr/bin/xsltproc

@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-05-13T11:26:56")
-		(tool "Eeschema 10.0.1-10.0.1~ubuntu25.10.1")
+		(date "2026-12-21T20:29:51")
+		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "3850a8c2")
+			(name "GIT_HASH") "a5da295a")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 3850a8c2")
+					(value "Git commit hash: a5da295a")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 3850a8c2")
+					(value "Git commit hash: a5da295a")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 3850a8c2")
+					(value "Git commit hash: a5da295a")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 3850a8c2")
+					(value "Git commit hash: a5da295a")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 3850a8c2")
+					(value "Git commit hash: a5da295a")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 3850a8c2")
+					(value "Git commit hash: a5da295a")
 				)
 				(comment
 					(number "4")
@@ -319,7 +319,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -369,7 +369,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -419,7 +419,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -469,7 +469,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -519,7 +519,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -569,7 +569,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -619,7 +619,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -669,7 +669,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -719,7 +719,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -769,7 +769,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-hw")
 			)
 			(property
 				(name "Sheetfile")
@@ -15769,7 +15769,7 @@
 		(net
 			(code "2")
 			(name "+3V3")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C13")
 				(pin "1")
@@ -15938,7 +15938,7 @@
 		(net
 			(code "3")
 			(name "+5VP")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C27")
 				(pin "1")
@@ -16201,7 +16201,7 @@
 		(net
 			(code "5")
 			(name "/Audio/CM4_GPIO4")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "54")
@@ -16218,7 +16218,7 @@
 		(net
 			(code "6")
 			(name "/Audio/CM4_GPIO5")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "34")
@@ -16235,7 +16235,7 @@
 		(net
 			(code "7")
 			(name "/Audio/CM4_GPIO6")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "30")
@@ -16252,7 +16252,7 @@
 		(net
 			(code "8")
 			(name "/Audio/CM4_GPIO7")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "37")
@@ -16269,7 +16269,7 @@
 		(net
 			(code "9")
 			(name "/Audio/CM4_GPIO8")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "39")
@@ -16286,7 +16286,7 @@
 		(net
 			(code "10")
 			(name "/Audio/CM4_GPIO9")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "40")
@@ -16303,7 +16303,7 @@
 		(net
 			(code "11")
 			(name "/Audio/CM4_GPIO10")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "44")
@@ -16320,7 +16320,7 @@
 		(net
 			(code "12")
 			(name "/Audio/CM4_GPIO11")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "38")
@@ -16337,7 +16337,7 @@
 		(net
 			(code "13")
 			(name "/Audio/CM4_GPIO12")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "31")
@@ -16354,7 +16354,7 @@
 		(net
 			(code "14")
 			(name "/Audio/CM4_GPIO13")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "28")
@@ -16371,7 +16371,7 @@
 		(net
 			(code "15")
 			(name "/Audio/CM4_GPIO16")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "29")
@@ -16388,7 +16388,7 @@
 		(net
 			(code "16")
 			(name "/Audio/CM4_GPIO17")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "50")
@@ -16405,7 +16405,7 @@
 		(net
 			(code "17")
 			(name "/Audio/CM4_GPIO22")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "46")
@@ -16422,7 +16422,7 @@
 		(net
 			(code "18")
 			(name "/Audio/CM4_GPIO23")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "47")
@@ -16439,7 +16439,7 @@
 		(net
 			(code "19")
 			(name "/Audio/CM4_GPIO24")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "45")
@@ -16456,7 +16456,7 @@
 		(net
 			(code "20")
 			(name "/Audio/CM4_GPIO25")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "41")
@@ -16473,7 +16473,7 @@
 		(net
 			(code "21")
 			(name "/Audio/CM4_ID_SC")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "35")
@@ -16490,7 +16490,7 @@
 		(net
 			(code "22")
 			(name "/Audio/CM4_ID_SD")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "36")
@@ -16507,7 +16507,7 @@
 		(net
 			(code "23")
 			(name "/Audio/CM4_LED_ACT")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "21")
@@ -16524,7 +16524,7 @@
 		(net
 			(code "24")
 			(name "/Audio/CM4_LED_PWR")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "95")
@@ -16541,7 +16541,7 @@
 		(net
 			(code "25")
 			(name "/Audio/GND_in_L")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J22")
 				(pin "RN")
@@ -16567,7 +16567,7 @@
 		(net
 			(code "26")
 			(name "/Audio/GND_in_R")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J18")
 				(pin "RN")
@@ -16593,7 +16593,7 @@
 		(net
 			(code "27")
 			(name "/Audio/GND_out")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J19")
 				(pin "S")
@@ -16678,7 +16678,7 @@
 		(net
 			(code "30")
 			(name "/Audio/audio_in_stereo")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "48")
@@ -16701,7 +16701,7 @@
 		(net
 			(code "31")
 			(name "/Audio/audio_out_stereo")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "24")
@@ -16724,7 +16724,7 @@
 		(net
 			(code "32")
 			(name "/Audio/audio_pcm_clk")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "49")
@@ -16741,7 +16741,7 @@
 		(net
 			(code "33")
 			(name "/Audio/audio_pcm_din")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "27")
@@ -16758,7 +16758,7 @@
 		(net
 			(code "34")
 			(name "/Audio/audio_pcm_dout")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "25")
@@ -16775,7 +16775,7 @@
 		(net
 			(code "35")
 			(name "/Audio/audio_pcm_fs")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "26")
@@ -16792,7 +16792,7 @@
 		(net
 			(code "36")
 			(name "/Audio/conf_i2c_scl")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "56")
@@ -16809,7 +16809,7 @@
 		(net
 			(code "37")
 			(name "/Audio/conf_i2c_sda")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "CM1")
 				(pin "58")
@@ -16826,7 +16826,7 @@
 		(net
 			(code "38")
 			(name "/Audio/in_L+")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J22")
 				(pin "T")
@@ -16842,7 +16842,7 @@
 		(net
 			(code "39")
 			(name "/Audio/in_L-")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J22")
 				(pin "R")
@@ -16858,7 +16858,7 @@
 		(net
 			(code "40")
 			(name "/Audio/in_R+")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J18")
 				(pin "T")
@@ -16874,7 +16874,7 @@
 		(net
 			(code "41")
 			(name "/Audio/in_R-")
-			(class "Default")
+			(class "CM4")
 			(node
 				(ref "J18")
 				(pin "R")
@@ -16907,7 +16907,7 @@
 		(net
 			(code "43")
 			(name "/Connectivity/USB_CM_N")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "CM1")
 				(pin "103")
@@ -16924,7 +16924,7 @@
 		(net
 			(code "44")
 			(name "/Connectivity/USB_CM_P")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "CM1")
 				(pin "105")
@@ -16941,7 +16941,7 @@
 		(net
 			(code "45")
 			(name "/Connectivity/USB_D_N")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "J9")
 				(pin "2")
@@ -16964,7 +16964,7 @@
 		(net
 			(code "46")
 			(name "/Connectivity/USB_D_P")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "J9")
 				(pin "3")
@@ -16987,7 +16987,7 @@
 		(net
 			(code "47")
 			(name "/Connectivity/USB_OUT_N")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "J10")
 				(pin "2")
@@ -17004,7 +17004,7 @@
 		(net
 			(code "48")
 			(name "/Connectivity/USB_OUT_P")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "J10")
 				(pin "3")
@@ -17053,7 +17053,7 @@
 		(net
 			(code "51")
 			(name "/Connectivity/USB_UP_N")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "U8")
 				(pin "6")
@@ -17070,7 +17070,7 @@
 		(net
 			(code "52")
 			(name "/Connectivity/USB_UP_P")
-			(class "Default")
+			(class "USB Data")
 			(node
 				(ref "U8")
 				(pin "7")
@@ -17087,7 +17087,7 @@
 		(net
 			(code "53")
 			(name "/Connectivity/VBUS")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C39")
 				(pin "1")
@@ -17705,7 +17705,7 @@
 		(net
 			(code "85")
 			(name "/Power Supply/fused")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C2")
 				(pin "1")
@@ -17730,7 +17730,7 @@
 		(net
 			(code "86")
 			(name "/Power Supply/polarity_checked")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "C10")
 				(pin "1")
@@ -17793,7 +17793,7 @@
 		(net
 			(code "87")
 			(name "/Power Supply/switch")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "L5")
 				(pin "1")
@@ -17815,7 +17815,7 @@
 		(net
 			(code "88")
 			(name "/Power Supply/unfused")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "F1")
 				(pin "1")
@@ -19023,7 +19023,7 @@
 		(net
 			(code "103")
 			(name "Net-(J9-VBUS)")
-			(class "Default")
+			(class "Power")
 			(node
 				(ref "J9")
 				(pin "1")

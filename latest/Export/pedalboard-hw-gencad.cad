@@ -1,6 +1,6 @@
 $HEADER
 GENCAD 1.4
-USER "KiCad 10.0.1-10.0.1~ubuntu25.10.1"
+USER "KiCad 10.0.9-10.0.9~ubuntu26.04.1"
 DRAWING "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_pcb"
 REVISION "4.0.1-RC 2024-10-16"
 UNITS INCH
@@ -3601,15 +3601,15 @@ PART "Micro Button"
 PACKAGE "Button_Switch_SMD:SW_SPST_B3U-1000P"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric"
-PART "1n"
+PART "10u"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_0"
-PART "1n"
+PART "10u"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_1"
-PART "100n"
+PART "10u"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_2"
@@ -3841,11 +3841,11 @@ PART "220R"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_0"
-PART "2K2"
+PART "1K"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_1"
-PART "36K"
+PART "2K2"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_2"
