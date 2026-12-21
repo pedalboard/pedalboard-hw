@@ -3,3 +3,14 @@ repos:
     rev: v8.30.1
     hooks:
       - id: gitleaks
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-json
+      - id: check-merge-conflict
+      - id: end-of-file-fixer
+        exclude: '(?i)\.(kicad_mod|kicad_sch|kicad_pcb|kicad_pro|step|stp|wrl|fcstd|stl|scad|png|jpe?g|gif|svg|xcf|bmp|csv|wav|dxf|3mf|xml|html|txt)$'
+      - id: trailing-whitespace
+        exclude: '(?i)\.(kicad_mod|kicad_sch|kicad_pcb|kicad_pro|step|stp|wrl|fcstd|stl|scad|png|jpe?g|gif|svg|xcf|bmp|csv|wav|dxf|3mf|xml|html|txt)$'
