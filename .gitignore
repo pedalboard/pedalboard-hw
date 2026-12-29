@@ -60,7 +60,6 @@ tags
 
 # End of https://www.toptal.com/developers/gitignore/api/kicad,vim
 
-.kiro
 .history/
 mise.local.toml
 site/.hugo_build.lock
