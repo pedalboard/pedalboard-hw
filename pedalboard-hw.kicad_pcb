@@ -4502,7 +4502,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4969,7 +4969,7 @@
 				)
 			)
 		)
-		(property "Value" "NCP1117-3.3_SOT223"
+		(property "Value" "AZ1117IH-3.3"
 			(at 0 4.5 180)
 			(layer "F.Fab")
 			(uuid "2f728711-80d7-4c11-9d16-6ceaad8c4f97")
@@ -5833,7 +5833,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6009,7 +6009,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6852,7 +6852,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7675,7 +7675,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11030,7 +11030,7 @@
 				)
 			)
 		)
-		(property "Value" "LED Y"
+		(property "Value" "LED G"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "1d80379b-dc90-4656-91c7-7d7da787e474")
@@ -11732,7 +11732,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11905,7 +11905,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13076,7 +13076,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16391,7 +16391,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17213,7 +17213,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19672,7 +19672,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20087,7 +20087,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20753,7 +20753,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21378,7 +21378,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21554,7 +21554,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26314,7 +26314,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26487,7 +26487,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26660,7 +26660,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29149,7 +29149,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse 1.8A"
+		(property "Value" "Polyfuse 1.5A"
 			(at -1.43 3.21 180)
 			(layer "F.Fab")
 			(uuid "4b14fe74-0dad-4fc1-ab11-fdb047c9c607")
@@ -33547,7 +33547,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33826,7 +33826,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34319,7 +34319,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35094,7 +35094,7 @@
 				)
 			)
 		)
-		(property "Value" "LED Y"
+		(property "Value" "LED G"
 			(at 3.5 2 90)
 			(layer "F.Fab")
 			(uuid "5e219e92-e1f0-4031-9a28-0905de499628")
@@ -42625,7 +42625,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
