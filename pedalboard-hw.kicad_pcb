@@ -36767,7 +36767,7 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT1G32SE-7"
+		(property "Value" "SN74LV1T32DCKR"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(uuid "7935c642-b847-48c7-a25b-90a9971fec3b")
@@ -36778,7 +36778,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36804,7 +36804,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987"
+		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38047,7 +38047,7 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT1G32SE-7"
+		(property "Value" "SN74LV1T32DCKR"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(uuid "e59f3057-ba35-4042-a448-fb0bb537f85c")
@@ -38058,7 +38058,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38084,7 +38084,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987"
+		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

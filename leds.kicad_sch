@@ -377,7 +377,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "pedalboard:74AHCT1G32SE-7"
+		(symbol "pedalboard:SN74LV1T32DCKR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -396,7 +396,7 @@
 					)
 				)
 			)
-			(property "Value" "74AHCT1G32SE-7"
+			(property "Value" "SN74LV1T32DCKR"
 				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -418,7 +418,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -440,7 +440,7 @@
 					)
 				)
 			)
-			(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987"
+			(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -451,7 +451,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT1G32SE-7_0_0"
+			(symbol "SN74LV1T32DCKR_0_0"
 				(rectangle
 					(start -12.7 -15.24)
 					(end 12.7 7.62)
@@ -1475,7 +1475,7 @@
 		)
 	)
 	(symbol
-		(lib_id "pedalboard:74AHCT1G32SE-7")
+		(lib_id "pedalboard:SN74LV1T32DCKR")
 		(at 100.33 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -1496,7 +1496,7 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT1G32SE-7"
+		(property "Value" "SN74LV1T32DCKR"
 			(at 100.33 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1518,7 +1518,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf"
 			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -1540,7 +1540,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987"
+		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
 			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
