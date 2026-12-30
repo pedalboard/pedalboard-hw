@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-30T23:28:48")
+		(date "2026-12-30T23:42:50")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "e63a9938")
+			(name "GIT_HASH") "e7158554")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e63a9938")
+					(value "Git commit hash: e7158554")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e63a9938")
+					(value "Git commit hash: e7158554")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e63a9938")
+					(value "Git commit hash: e7158554")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e63a9938")
+					(value "Git commit hash: e7158554")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e63a9938")
+					(value "Git commit hash: e7158554")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e63a9938")
+					(value "Git commit hash: e7158554")
 				)
 				(comment
 					(number "4")
@@ -1978,7 +1978,7 @@
 		)
 		(comp
 			(ref "D2")
-			(value "LED Y")
+			(value "LED G")
 			(footprint "LED_SMD:LED_0805_2012Metric")
 			(description "Light emitting diode")
 			(fields
@@ -5919,7 +5919,7 @@
 		)
 		(comp
 			(ref "D6")
-			(value "LED Y")
+			(value "LED G")
 			(footprint "LED_SMD:LED_0805_2012Metric")
 			(description "Light emitting diode")
 			(fields
@@ -7256,7 +7256,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7276,7 +7276,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7322,7 +7322,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7342,7 +7342,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7388,7 +7388,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7408,7 +7408,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7454,7 +7454,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7474,7 +7474,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7520,7 +7520,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7540,7 +7540,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7586,7 +7586,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7606,7 +7606,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7652,7 +7652,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7672,7 +7672,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7718,7 +7718,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7738,7 +7738,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7784,7 +7784,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7804,7 +7804,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -7848,7 +7848,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -7866,7 +7866,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -7914,7 +7914,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -7932,7 +7932,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -7982,7 +7982,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8002,7 +8002,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -8252,7 +8252,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8272,7 +8272,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -8522,7 +8522,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8542,7 +8542,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -8588,7 +8588,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8608,7 +8608,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Sheetname")
@@ -8647,7 +8647,7 @@
 		)
 		(comp
 			(ref "F1")
-			(value "Polyfuse 1.8A")
+			(value "Polyfuse 1.5A")
 			(footprint "Fuse:Fuse_1812_4532Metric")
 			(datasheet "https://www.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_1812l_datasheet.pdf.pdf")
 			(fields
@@ -9371,7 +9371,7 @@
 		)
 		(comp
 			(ref "U5")
-			(value "NCP1117-3.3_SOT223")
+			(value "AZ1117IH-3.3")
 			(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
 			(datasheet "https://www.diodes.com/assets/Datasheets/AZ1117I.pdf")
 			(fields
@@ -9898,7 +9898,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -9916,7 +9916,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -9964,7 +9964,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -9982,7 +9982,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -10030,7 +10030,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -10048,7 +10048,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -10096,7 +10096,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -10114,7 +10114,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -10162,7 +10162,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -10180,7 +10180,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -10294,7 +10294,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -10312,7 +10312,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")
@@ -10360,7 +10360,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
 				(field
@@ -10378,7 +10378,7 @@
 			)
 			(property
 				(name "Notes")
-				(value "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
 			)
 			(property
 				(name "Supplier")

@@ -2689,7 +2689,7 @@
 		)
 		(uuid "682e6e90-752d-4f42-9698-47df6b0b5abf")
 	)
-	(text "+5v @ 3A PSU ( 7.5v-28v Input )"
+	(text "+5v @ 3A PSU ( 9v-18v Input )"
 		(exclude_from_sim no)
 		(at 161.29 94.488 0)
 		(effects
@@ -4452,7 +4452,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5173,7 +5173,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 58.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -5460,7 +5460,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 113.03 127 0)
 			(hide yes)
 			(show_name no)
@@ -5569,7 +5569,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 222.25 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6239,7 +6239,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 80.01 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6540,7 +6540,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 96.52 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6594,7 +6594,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse 1.8A"
+		(property "Value" "Polyfuse 1.5A"
 			(at 66.04 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6824,7 +6824,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 231.14 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7203,7 +7203,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 201.93 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7443,7 +7443,7 @@
 				)
 			)
 		)
-		(property "Value" "NCP1117-3.3_SOT223"
+		(property "Value" "AZ1117IH-3.3"
 			(at 223.52 40.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7681,7 +7681,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 69.85 127 0)
 			(hide yes)
 			(show_name no)
@@ -8019,7 +8019,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 101.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -8200,7 +8200,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 241.3 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8320,7 +8320,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 80.01 127 0)
 			(hide yes)
 			(show_name no)
@@ -8596,7 +8596,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 90.17 127 0)
 			(hide yes)
 			(show_name no)
@@ -8976,7 +8976,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 205.74 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9096,7 +9096,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
 			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
