@@ -1,7 +1,7 @@
 (footprint "Jack_3.5mm_CUI_SJ1-3525N_Horizontal"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "TRS 3.5mm, horizontal, through-hole, https://www.cuidevices.com/product/resource/pdf/sj1-352xn.pdf")
 	(tags "TRS audio jack stereo horizontal")
@@ -23,18 +23,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "bc0dca74-84eb-4fb1-998c-3cad8967a12e")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -64,6 +52,7 @@
 		)
 	)
 	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6 -7.7)
 		(end -5.6 -7.7)
@@ -468,6 +457,7 @@
 		(remove_unused_layers no)
 		(uuid "1e85fd63-1943-4c11-8b94-66b8fbf95e55")
 	)
+	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3525N_Horizontal.step"
 		(offset
 			(xyz 0 0 0)
