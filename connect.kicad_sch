@@ -13404,7 +13404,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9dfcc7ee-574c-471a-9682-2e6f1ab679d6")
@@ -15440,7 +15440,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "eaba7cb2-60ea-4a3e-aadb-92fd5689b007")
 		(property "Reference" "J9"

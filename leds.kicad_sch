@@ -1209,7 +1209,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "79bfc858-1bd6-4981-9684-0cc9fcba5eea")
 		(property "Reference" "J28"
