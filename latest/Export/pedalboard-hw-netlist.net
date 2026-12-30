@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-30T22:36:20")
+		(date "2026-12-30T23:28:48")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "7dd7d3a1")
+			(name "GIT_HASH") "e63a9938")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 7dd7d3a1")
+					(value "Git commit hash: e63a9938")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 7dd7d3a1")
+					(value "Git commit hash: e63a9938")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 7dd7d3a1")
+					(value "Git commit hash: e63a9938")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 7dd7d3a1")
+					(value "Git commit hash: e63a9938")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 7dd7d3a1")
+					(value "Git commit hash: e63a9938")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 7dd7d3a1")
+					(value "Git commit hash: e63a9938")
 				)
 				(comment
 					(number "4")
@@ -7188,28 +7188,28 @@
 		)
 		(comp
 			(ref "U7")
-			(value "74AHCT1G32SE-7")
+			(value "SN74LV1T32DCKR")
 			(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5")
-			(datasheet "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987")
+					(name "Supplier") "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
 				(field
-					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf")
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
 				(field
 					(name "Description")
 				)
 			)
 			(libsource
 				(lib "pedalboard")
-				(part "74AHCT1G32SE-7")
+				(part "SN74LV1T32DCKR")
 				(description "Single OR Gage")
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987")
+				(value "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
 			)
 			(property
 				(name "Sheetname")
@@ -9700,28 +9700,28 @@
 		)
 		(comp
 			(ref "U1")
-			(value "74AHCT1G32SE-7")
+			(value "SN74LV1T32DCKR")
 			(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5")
-			(datasheet "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987")
+					(name "Supplier") "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
 				(field
-					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf")
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
 				(field
 					(name "Description")
 				)
 			)
 			(libsource
 				(lib "pedalboard")
-				(part "74AHCT1G32SE-7")
+				(part "SN74LV1T32DCKR")
 				(description "Single OR Gage")
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987")
+				(value "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
 			)
 			(property
 				(name "Sheetname")
@@ -13820,53 +13820,6 @@
 		)
 		(libpart
 			(lib "pedalboard")
-			(part "74AHCT1G32SE-7")
-			(description "Single OR Gage")
-			(docs "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf")
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "74AHCT1G32SE-7")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
-				(field
-					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf")
-				(field
-					(name "Description") "Single OR Gage")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "A")
-					(type "input")
-				)
-				(pin
-					(num "2")
-					(name "B")
-					(type "input")
-				)
-				(pin
-					(num "3")
-					(name "GND")
-					(type "passive")
-				)
-				(pin
-					(num "4")
-					(name "Y")
-					(type "output")
-				)
-				(pin
-					(num "5")
-					(name "VCC")
-					(type "power_in")
-				)
-			)
-		)
-		(libpart
-			(lib "pedalboard")
 			(part "ABM8-272-T3")
 			(docs "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6387/ABM8_272_T3-3392615-pages.pdf")
 			(footprints
@@ -15694,6 +15647,53 @@
 					(num "52")
 					(name "out_L")
 					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "pedalboard")
+			(part "SN74LV1T32DCKR")
+			(description "Single OR Gage")
+			(docs "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LV1T32DCKR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
+				(field
+					(name "Description") "Single OR Gage")
+				(field
+					(name "Supplier") "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
 				)
 			)
 		)
