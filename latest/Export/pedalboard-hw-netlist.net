@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-30T00:19:50")
+		(date "2026-12-30T18:24:41")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "6677b7b5")
+			(name "GIT_HASH") "1bd1a533")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 6677b7b5")
+					(value "Git commit hash: 1bd1a533")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 6677b7b5")
+					(value "Git commit hash: 1bd1a533")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 6677b7b5")
+					(value "Git commit hash: 1bd1a533")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 6677b7b5")
+					(value "Git commit hash: 1bd1a533")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 6677b7b5")
+					(value "Git commit hash: 1bd1a533")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 6677b7b5")
+					(value "Git commit hash: 1bd1a533")
 				)
 				(comment
 					(number "4")
@@ -2750,16 +2750,16 @@
 			(ref "J5")
 			(value "Jack 6.35mm")
 			(footprint "Pedalboard Library:Jack_6.35mm_Horizontal")
-			(datasheet "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+			(datasheet "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 				(field
 					(name "Notes") "EXP1")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+					(name "Datasheet") "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 				(field
 					(name "Description")
 				)
@@ -2771,7 +2771,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 			)
 			(property
 				(name "Notes")
@@ -2828,16 +2828,16 @@
 			(ref "J8")
 			(value "Jack 6.35mm")
 			(footprint "Pedalboard Library:Jack_6.35mm_Horizontal")
-			(datasheet "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+			(datasheet "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 				(field
 					(name "Notes") "EXP2")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+					(name "Datasheet") "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 				(field
 					(name "Description")
 				)
@@ -2849,7 +2849,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 			)
 			(property
 				(name "Notes")
@@ -6597,16 +6597,16 @@
 			(ref "J18")
 			(value "Jack 6.35mm")
 			(footprint "Pedalboard Library:Jack_6.35mm_Horizontal")
-			(datasheet "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+			(datasheet "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 				(field
 					(name "Notes") "Audio IN Right")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+					(name "Datasheet") "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 				(field
 					(name "Description")
 				)
@@ -6618,7 +6618,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 			)
 			(property
 				(name "Notes")
@@ -6675,16 +6675,16 @@
 			(ref "J19")
 			(value "Jack 6.35mm")
 			(footprint "Pedalboard Library:Jack_6.35mm_Horizontal")
-			(datasheet "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+			(datasheet "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 				(field
 					(name "Notes") "Audio OUT Left")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+					(name "Datasheet") "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 				(field
 					(name "Description")
 				)
@@ -6696,7 +6696,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 			)
 			(property
 				(name "Notes")
@@ -6753,16 +6753,16 @@
 			(ref "J20")
 			(value "Jack 6.35mm")
 			(footprint "Pedalboard Library:Jack_6.35mm_Horizontal")
-			(datasheet "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+			(datasheet "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 				(field
 					(name "Notes") "Audio OUT Right")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+					(name "Datasheet") "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 				(field
 					(name "Description")
 				)
@@ -6774,7 +6774,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 			)
 			(property
 				(name "Notes")
@@ -6831,16 +6831,16 @@
 			(ref "J22")
 			(value "Jack 6.35mm")
 			(footprint "Pedalboard Library:Jack_6.35mm_Horizontal")
-			(datasheet "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+			(datasheet "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 				(field
 					(name "Notes") "Audio IN Left")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf")
+					(name "Datasheet") "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1")
 				(field
 					(name "Description")
 				)
@@ -6852,7 +6852,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235")
+				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027")
 			)
 			(property
 				(name "Notes")

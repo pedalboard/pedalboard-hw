@@ -10635,7 +10635,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf"
+		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
 			(at 69.85 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -10657,7 +10657,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
 			(at 69.85 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12141,7 +12141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf"
+		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
 			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12163,7 +12163,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
 			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12990,7 +12990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf"
+		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
 			(at 275.59 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13012,7 +13012,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
 			(at 275.59 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13105,7 +13105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.schurter.com/en/datasheet/typ_4833.2320.pdf"
+		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13127,7 +13127,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/schurter-inc/4833-2320/2644235"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
