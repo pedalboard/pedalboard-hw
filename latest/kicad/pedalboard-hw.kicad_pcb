@@ -142,7 +142,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "1bd1a533")
+	(property "GIT_HASH" "dbaf003e")
 	(property "REVISION" "dev")
 	(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm"
 		(layer "F.Cu")
@@ -3479,7 +3479,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3515,7 +3515,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 68.8 100 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3972,7 +3972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4008,7 +4008,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 68.8 222.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8380,7 +8380,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8416,7 +8416,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 68.8 182 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8873,7 +8873,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8909,7 +8909,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13211,7 +13211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13247,7 +13247,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20222,7 +20222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20258,7 +20258,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
