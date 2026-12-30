@@ -1,7 +1,7 @@
 (footprint "JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "JST PH series connector, B4B-PH-SM4-TB (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 	(tags "connector JST PH side entry")
@@ -23,18 +23,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "8b7e62ab-8578-43be-ba9c-407f9cfefb6e")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -64,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.085 -4.36)
 		(end 6.085 -4.36)
@@ -418,45 +407,46 @@
 	(pad "1" smd roundrect
 		(at -3 0.5)
 		(size 1 5.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "9950ab4f-6633-4688-8aec-ba0c781e51fc")
 	)
 	(pad "2" smd roundrect
 		(at -1 0.5)
 		(size 1 5.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "732b4d7e-d3fb-497b-89a5-16832ae8ddee")
 	)
 	(pad "3" smd roundrect
 		(at 1 0.5)
 		(size 1 5.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "5bc41baa-5d1d-4a68-a60d-6721924fb28f")
 	)
 	(pad "4" smd roundrect
 		(at 3 0.5)
 		(size 1 5.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "af4b66ce-a9b5-405d-b443-717f9369aa78")
 	)
 	(pad "MP" smd roundrect
 		(at -5.4 -1.75)
 		(size 1.6 3)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15625)
 		(uuid "7fd8e605-6f0f-433b-971c-65dff5595860")
 	)
 	(pad "MP" smd roundrect
 		(at 5.4 -1.75)
 		(size 1.6 3)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15625)
 		(uuid "13d81004-755c-4d7d-8e16-7f9075238196")
 	)
+	(embedded_fonts no)
 	(model "${KIPRJMOD}/3d-models/B4B-PH-SM4-TB (LF)(SN).STEP"
 		(offset
 			(xyz 0 1.75 0)
