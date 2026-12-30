@@ -10463,7 +10463,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 245.11 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10544,7 +10544,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 			(at 113.03 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -12050,7 +12050,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 			(at 259.08 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -13453,7 +13453,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 246.38 116.84 0)
 			(hide yes)
 			(show_name no)
