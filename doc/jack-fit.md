@@ -1,6 +1,6 @@
 # Six switched jacks on mainboard 4.0.1-RC
 
-**Check two samples before pricing these as interchangeable.** [BOM row 17][bom] names NMJ6HCD2 but links to 4833.2320. The board uses both contact rows. The case template marks six 10 mm holes. Neither combination is ready for a 300-piece order on those facts alone.
+**Try one sample of each jack before choosing the part and drilling the case.** [BOM row 17][bom] names NMJ6HCD2 but links to 4833.2320. The board uses both contact rows. The case template marks six 10 mm holes.
 
 | Jack | PCB drawing | Case |
 | --- | --- | --- |
@@ -29,10 +29,6 @@ The template places the axes 11.6 mm below the top, including a 1 mm jig correct
 1. Meter a loose jack with an isolated stereo TRS breakout. Each [normally closed contact][circuit] should open with a plug fully seated and close again on withdrawal. Check tip, ring and sleeve separately. An empty-jack test alone can miss reversed rows.
 2. On Neutrik's component-side drawing with the mouth right, T R S sit above TN RN SN. Verify the physical terminals on the supplied part. Check the switch configuration against [Neutrik][product] even if a catalog filter disagrees.
 3. On J5 and J8, trace the ring to the ADC input. J18 and J22 tip and ring should disconnect from their grounded normals on insertion. Check sleeve switching on J22 and J19 against the actual JP4 and JP3 settings.
-
-## Compare the cost after the fit check
-
-For 50 boards at six each, the [Schurter listing](https://www.digikey.com/en/products/detail/schurter-inc/4833-2320/2644235) gives USD 1,292.56 at the 300-piece break. The [Neutrik listing](https://www.digikey.com/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264) gives USD 544.83 using the 200-piece price of USD 1.81610. The USD 747.73 difference allows about USD 14.95 per board for all changes before it disappears. These are indexed US prices reviewed on 2026-12-29. Confirm current terms and availability. See the [mainboard estimate](mainboard-reorder.md).
 
 [bom]: https://github.com/pedalboard/pedalboard-hw/blob/209924a3d3f5743e8ba88685d6ff0ba07cc27fae/latest/BoM/Generic/pedalboard-hw-bom.csv#L18
 [pcb]: https://github.com/pedalboard/pedalboard-hw/blob/a5da295ab9cdf77b1722d2244231fc5e60a1fc20/pedalboard-hw.kicad_pcb#L3453-L3945
