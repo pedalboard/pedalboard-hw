@@ -13,6 +13,7 @@
 
 - Upgrade to KiCad 9
 - Tested with CM5
+- U7: 74LVC1G32 instead of 74AHCT1G32, because it is supplied with 3.3 V
 
 ## 4.0.0 - Pedalboard Display and USB - 2024.10.16
 

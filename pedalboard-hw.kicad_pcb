@@ -38047,7 +38047,7 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT1G32SE-7"
+		(property "Value" "74LVC1G32SE-7"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(uuid "e59f3057-ba35-4042-a448-fb0bb537f85c")
@@ -38058,7 +38058,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74LVC1G32.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38084,7 +38084,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987"
+		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/74LVC1G32SE-7/2330121"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
