@@ -10635,7 +10635,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 69.85 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -10657,7 +10657,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 69.85 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12141,7 +12141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12163,7 +12163,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12990,7 +12990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 275.59 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13012,7 +13012,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 275.59 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13105,7 +13105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1"
+		(property "Datasheet" "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13127,7 +13127,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NYS215/29714027"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
