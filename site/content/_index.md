@@ -17,7 +17,7 @@ Modular design supporting MIDI-only or combined MIDI + audio configurations.
 - Flexible MIDI I/O: DIN 5, 3.5mm TRS, USB MIDI, header pins
 - 2 expression pedal inputs
 - USB-A host + Mini USB device (firmware update)
-- 6–28V DC input with 3A buck converter, or USB powered
+- 9–18V DC input with 3A buck converter, or USB powered
 
 ## Related
 

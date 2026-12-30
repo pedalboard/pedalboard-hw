@@ -28,7 +28,7 @@ weight: 20
 
 ## Power Supply
 
-- 6–28V DC input (standard pedalboard PSU) with 3A buck converter
+- 9–18V DC input (standard pedalboard PSU) with 3A buck converter
 - USB powered option for MIDI module
 - ORing support between onboard PSU and USB power
 

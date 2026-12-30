@@ -166,16 +166,16 @@
       <placement version="1.4" side="Top" id="D1" part-id="D_SOD123-SM4007" type="Placement" enabled="true">
          <location units="Millimeters" x="83.661600" y="-41.921400" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="D2" part-id="LED_0805-LED Y" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="D2" part-id="LED_0805-LED G" type="Placement" enabled="true">
          <location units="Millimeters" x="116.700000" y="-57.680000" z="0.0" rotation="180.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="D6" part-id="LED_0805-LED Y" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="D6" part-id="LED_0805-LED G" type="Placement" enabled="true">
          <location units="Millimeters" x="107.090000" y="-77.752500" z="0.0" rotation="-90.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="D7" part-id="LED_0805-LED R" type="Placement" enabled="true">
          <location units="Millimeters" x="105.090000" y="-77.752500" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="F1" part-id="F_1812-Polyfuse 1.8A" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="F1" part-id="F_1812-Polyfuse 1.5A" type="Placement" enabled="true">
          <location units="Millimeters" x="166.070000" y="-27.710000" z="0.0" rotation="180.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="FID1" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
@@ -304,7 +304,7 @@
       <placement version="1.4" side="Top" id="U4" part-id="SOIC-8_5.23x5.23mm_P1.27mm-W25Q128JVS" type="Placement" enabled="true">
          <location units="Millimeters" x="99.500000" y="-52.450000" z="0.0" rotation="90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="U5" part-id="SOT-223-NCP1117-3.3_SOT223" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="U5" part-id="SOT-223-AZ1117IH-3.3" type="Placement" enabled="true">
          <location units="Millimeters" x="122.890000" y="-54.050000" z="0.0" rotation="180.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="U6" part-id="SOIC-8-EP-AP64501SP-13" type="Placement" enabled="true">

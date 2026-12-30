@@ -19354,7 +19354,7 @@
 				)
 			)
 		)
-		(property "Value" "LED Y"
+		(property "Value" "LED G"
 			(at 267.97 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
