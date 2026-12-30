@@ -30,9 +30,9 @@ Row	Description	Part	References	Value	Footprint	Quantity Per PCB	Status	Datashee
 29	Resistor, small symbol	R_Small	R1 R2 R8 R11 R16	1K	R_0805_2012Metric	5	 		https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229						
 30	Resistor, small symbol	R_Small	R15 R17 R21 R22 R23	2K2	R_0805_2012Metric	5	 		https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345	Resistor 2.2K 1% 63mW					
 31	Resistor, small symbol	R_Small	R18 R19	3K9	R_0805_2012Metric	2	 		https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599						
-32	Resistor, small symbol	R_Small	R12 R24	12K	R_0805_2012Metric	2	 		https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229	Resistor 12K 1% 63mW					
+32	Resistor, small symbol	R_Small	R12 R24	12K	R_0805_2012Metric	2	 		https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697	Resistor 12K 1% 63mW					
 33	Resistor, small symbol	R_Small	R14	20K	R_0805_2012Metric	1	 		https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT20K0/1760314	Resistor 20K 1% 63mW					
-34	Resistor, small symbol	R_Small	R25 R26 R27 R28 R29	36K	R_0805_2012Metric	5	 		https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229						
+34	Resistor, small symbol	R_Small	R25 R26 R27 R28 R29	36K	R_0805_2012Metric	5	 		https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062						
 35		RotaryEncoder_Switch	SW1 SW2	24P/R 24mm	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles	2	 	https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf	https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659	VOL GAIN					
 36		SW_Omron_B3FS	SW5 SW6 SW7 SW8 SW9 SW10	Tactile Button	SW_PUSH-12mm_Wuerth	6	 	https://www.we-online.com/components/products/datasheet/430172043816.pdf	https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802	D E F A B C					
 37		74AHCT1G32SE-7	U1 U7	74AHCT1G32SE-7	SOT-353_SC-70-5	2	 	https://www.diodes.com/assets/Datasheets/74AHCT1G32.pdf	https://www.digikey.ch/de/products/detail/diodes-incorporated/74AHCT1G32SE-7/2711987						

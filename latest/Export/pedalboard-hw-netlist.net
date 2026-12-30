@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-21T20:29:51")
+		(date "2026-12-30T00:19:50")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "a5da295a")
+			(name "GIT_HASH") "6677b7b5")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: a5da295a")
+					(value "Git commit hash: 6677b7b5")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: a5da295a")
+					(value "Git commit hash: 6677b7b5")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: a5da295a")
+					(value "Git commit hash: 6677b7b5")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: a5da295a")
+					(value "Git commit hash: 6677b7b5")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: a5da295a")
+					(value "Git commit hash: 6677b7b5")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: a5da295a")
+					(value "Git commit hash: 6677b7b5")
 				)
 				(comment
 					(number "4")
@@ -9245,7 +9245,7 @@
 				(field
 					(name "Notes") "Resistor 12K 1% 63mW")
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9265,7 +9265,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
 			)
 			(property
 				(name "Sheetname")
@@ -11400,7 +11400,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11416,7 +11416,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
 			)
 			(property
 				(name "Sheetname")
@@ -11460,7 +11460,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11476,7 +11476,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 			)
 			(property
 				(name "Sheetname")
@@ -11520,7 +11520,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11536,7 +11536,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 			)
 			(property
 				(name "Sheetname")
@@ -11580,7 +11580,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11596,7 +11596,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 			)
 			(property
 				(name "Sheetname")
@@ -11640,7 +11640,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11656,7 +11656,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 			)
 			(property
 				(name "Sheetname")
@@ -11700,7 +11700,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11716,7 +11716,7 @@
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
 			)
 			(property
 				(name "Sheetname")

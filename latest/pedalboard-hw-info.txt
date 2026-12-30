@@ -1,7 +1,7 @@
 KiBot installation checker
 
 Core:
-Linux:  7.0.0.1024 (Linux df0fa3c5f947 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
+Linux:  7.0.0.1024 (Linux 077d739cfff0 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
   /usr/bin/uname
 OS:     Ubuntu 26.04.1 LTS
 Arch:   x86_64
@@ -21,7 +21,7 @@ CPU
   Sockets:        1
   Physical cores: 2
   Logical CPUs:   4
-  Current freq:   2.76 GHz
+  Current freq:   2.64 GHz
   Max freq:       unknown
 Memory
   RAM total:      15.6 GiB
@@ -29,7 +29,7 @@ Memory
   Swap total:     3.0 GiB
   Swap free:      3.0 GiB
 Disk
-  current dir:    76.2 GiB free of 144.3 GiB  (/__w/pedalboard-hw/pedalboard-hw)
+  current dir:    76.1 GiB free of 144.3 GiB  (/__w/pedalboard-hw/pedalboard-hw)
 
 Modules:
 Colorama:    0.4.6
