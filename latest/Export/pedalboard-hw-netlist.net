@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-30T20:46:02")
+		(date "2026-12-30T22:36:20")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "dbaf003e")
+			(name "GIT_HASH") "7dd7d3a1")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: dbaf003e")
+					(value "Git commit hash: 7dd7d3a1")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: dbaf003e")
+					(value "Git commit hash: 7dd7d3a1")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: dbaf003e")
+					(value "Git commit hash: 7dd7d3a1")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: dbaf003e")
+					(value "Git commit hash: 7dd7d3a1")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: dbaf003e")
+					(value "Git commit hash: 7dd7d3a1")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: dbaf003e")
+					(value "Git commit hash: 7dd7d3a1")
 				)
 				(comment
 					(number "4")
@@ -2996,6 +2996,9 @@
 				(value "pico.kicad_sch")
 			)
 			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "connector")
 			)
@@ -3177,11 +3180,11 @@
 		(comp
 			(ref "JP1")
 			(value "SJP")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole, closed/bridged")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -3234,11 +3237,11 @@
 		(comp
 			(ref "JP2")
 			(value "SJP")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole, closed/bridged")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -4639,6 +4642,9 @@
 				(value "pico.kicad_sch")
 			)
 			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "switch normally-open pushbutton push-button")
 			)
@@ -4703,6 +4709,9 @@
 			(property
 				(name "Sheetfile")
 				(value "pico.kicad_sch")
+			)
+			(property
+				(name "exclude_from_pos_files")
 			)
 			(property
 				(name "ki_keywords")
@@ -4771,6 +4780,9 @@
 				(value "pico.kicad_sch")
 			)
 			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "switch normally-open pushbutton push-button")
 			)
@@ -4835,6 +4847,9 @@
 			(property
 				(name "Sheetfile")
 				(value "pico.kicad_sch")
+			)
+			(property
+				(name "exclude_from_pos_files")
 			)
 			(property
 				(name "ki_keywords")
@@ -4903,6 +4918,9 @@
 				(value "pico.kicad_sch")
 			)
 			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "switch normally-open pushbutton push-button")
 			)
@@ -4967,6 +4985,9 @@
 			(property
 				(name "Sheetfile")
 				(value "pico.kicad_sch")
+			)
+			(property
+				(name "exclude_from_pos_files")
 			)
 			(property
 				(name "ki_keywords")
@@ -5546,8 +5567,8 @@
 		)
 		(comp
 			(ref "CM1")
-			(value "CM4")
-			(footprint "Pedalboard Library:Raspberry-Pi-4-Compute-Module")
+			(value "DF40C-100DS-0.4V")
+			(footprint "Pedalboard Library:CM-Socket_DF40C-100DS_Pins1-100")
 			(datasheet "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
 			(fields
 				(field
@@ -5555,7 +5576,7 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
 				(field
-					(name "Footprint") "Pedalboard Library:Raspberry-Pi-4-Compute-Module")
+					(name "Footprint") "Pedalboard Library:CM-Socket_DF40C-100DS_Pins1-100")
 				(field
 					(name "Datasheet") "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
 				(field
@@ -5564,7 +5585,7 @@
 			)
 			(libsource
 				(lib "pedalboard")
-				(part "CM4")
+				(part "CM-Socket_Pins1-100")
 				(description "")
 			)
 			(property
@@ -5891,311 +5912,6 @@
 						)
 						(pin
 							(num "99")
-						)
-					)
-				)
-				(unit
-					(name "B")
-					(pins
-						(pin
-							(num "102")
-						)
-						(pin
-							(num "104")
-						)
-						(pin
-							(num "106")
-						)
-						(pin
-							(num "108")
-						)
-						(pin
-							(num "110")
-						)
-						(pin
-							(num "112")
-						)
-						(pin
-							(num "114")
-						)
-						(pin
-							(num "116")
-						)
-						(pin
-							(num "118")
-						)
-						(pin
-							(num "120")
-						)
-						(pin
-							(num "122")
-						)
-						(pin
-							(num "124")
-						)
-						(pin
-							(num "126")
-						)
-						(pin
-							(num "128")
-						)
-						(pin
-							(num "130")
-						)
-						(pin
-							(num "132")
-						)
-						(pin
-							(num "134")
-						)
-						(pin
-							(num "136")
-						)
-						(pin
-							(num "138")
-						)
-						(pin
-							(num "140")
-						)
-						(pin
-							(num "142")
-						)
-						(pin
-							(num "144")
-						)
-						(pin
-							(num "146")
-						)
-						(pin
-							(num "148")
-						)
-						(pin
-							(num "150")
-						)
-						(pin
-							(num "152")
-						)
-						(pin
-							(num "154")
-						)
-						(pin
-							(num "156")
-						)
-						(pin
-							(num "158")
-						)
-						(pin
-							(num "160")
-						)
-						(pin
-							(num "162")
-						)
-						(pin
-							(num "164")
-						)
-						(pin
-							(num "166")
-						)
-						(pin
-							(num "168")
-						)
-						(pin
-							(num "170")
-						)
-						(pin
-							(num "172")
-						)
-						(pin
-							(num "174")
-						)
-						(pin
-							(num "176")
-						)
-						(pin
-							(num "178")
-						)
-						(pin
-							(num "180")
-						)
-						(pin
-							(num "182")
-						)
-						(pin
-							(num "184")
-						)
-						(pin
-							(num "186")
-						)
-						(pin
-							(num "188")
-						)
-						(pin
-							(num "190")
-						)
-						(pin
-							(num "192")
-						)
-						(pin
-							(num "194")
-						)
-						(pin
-							(num "196")
-						)
-						(pin
-							(num "198")
-						)
-						(pin
-							(num "200")
-						)
-						(pin
-							(num "101")
-						)
-						(pin
-							(num "103")
-						)
-						(pin
-							(num "105")
-						)
-						(pin
-							(num "107")
-						)
-						(pin
-							(num "109")
-						)
-						(pin
-							(num "111")
-						)
-						(pin
-							(num "113")
-						)
-						(pin
-							(num "115")
-						)
-						(pin
-							(num "117")
-						)
-						(pin
-							(num "119")
-						)
-						(pin
-							(num "121")
-						)
-						(pin
-							(num "123")
-						)
-						(pin
-							(num "125")
-						)
-						(pin
-							(num "127")
-						)
-						(pin
-							(num "129")
-						)
-						(pin
-							(num "131")
-						)
-						(pin
-							(num "133")
-						)
-						(pin
-							(num "135")
-						)
-						(pin
-							(num "137")
-						)
-						(pin
-							(num "139")
-						)
-						(pin
-							(num "141")
-						)
-						(pin
-							(num "143")
-						)
-						(pin
-							(num "145")
-						)
-						(pin
-							(num "147")
-						)
-						(pin
-							(num "149")
-						)
-						(pin
-							(num "151")
-						)
-						(pin
-							(num "153")
-						)
-						(pin
-							(num "155")
-						)
-						(pin
-							(num "157")
-						)
-						(pin
-							(num "159")
-						)
-						(pin
-							(num "161")
-						)
-						(pin
-							(num "163")
-						)
-						(pin
-							(num "165")
-						)
-						(pin
-							(num "167")
-						)
-						(pin
-							(num "169")
-						)
-						(pin
-							(num "171")
-						)
-						(pin
-							(num "173")
-						)
-						(pin
-							(num "175")
-						)
-						(pin
-							(num "177")
-						)
-						(pin
-							(num "179")
-						)
-						(pin
-							(num "181")
-						)
-						(pin
-							(num "183")
-						)
-						(pin
-							(num "185")
-						)
-						(pin
-							(num "187")
-						)
-						(pin
-							(num "189")
-						)
-						(pin
-							(num "191")
-						)
-						(pin
-							(num "193")
-						)
-						(pin
-							(num "195")
-						)
-						(pin
-							(num "197")
-						)
-						(pin
-							(num "199")
 						)
 					)
 				)
@@ -7119,11 +6835,11 @@
 		(comp
 			(ref "JP3")
 			(value "SJP")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole, closed/bridged")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -7176,11 +6892,11 @@
 		(comp
 			(ref "JP4")
 			(value "SJP")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole, closed/bridged")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -7233,11 +6949,11 @@
 		(comp
 			(ref "JP5")
 			(value "SJP")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole, open")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -7290,11 +7006,11 @@
 		(comp
 			(ref "JP6")
 			(value "SJP")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole, open")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -9830,6 +9546,9 @@
 				(value "leds.kicad_sch")
 			)
 			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "connector")
 			)
@@ -11145,6 +10864,358 @@
 			)
 		)
 		(comp
+			(ref "CM2")
+			(value "DF40C-100DS-0.4V")
+			(footprint "Pedalboard Library:CM-Socket_DF40C-100DS_Pins101-200")
+			(datasheet "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
+			(fields
+				(field
+					(name "Notes") "DF40C-100DS-0.4V(51)")
+				(field
+					(name "Supplier") "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
+				(field
+					(name "Footprint") "Pedalboard Library:CM-Socket_DF40C-100DS_Pins101-200")
+				(field
+					(name "Datasheet") "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "pedalboard")
+				(part "CM-Socket_Pins101-200")
+				(description "")
+			)
+			(property
+				(name "Notes")
+				(value "DF40C-100DS-0.4V(51)")
+			)
+			(property
+				(name "Supplier")
+				(value "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectivity")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connect.kicad_sch")
+			)
+			(sheetpath
+				(names "/Connectivity/")
+				(tstamps "/e8ab7a61-8d57-4690-876b-f6a417060d03/")
+			)
+			(tstamps "9dfcc7ee-574c-471a-9682-2e6f1ab679d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "102")
+						)
+						(pin
+							(num "104")
+						)
+						(pin
+							(num "106")
+						)
+						(pin
+							(num "108")
+						)
+						(pin
+							(num "110")
+						)
+						(pin
+							(num "112")
+						)
+						(pin
+							(num "114")
+						)
+						(pin
+							(num "116")
+						)
+						(pin
+							(num "118")
+						)
+						(pin
+							(num "120")
+						)
+						(pin
+							(num "122")
+						)
+						(pin
+							(num "124")
+						)
+						(pin
+							(num "126")
+						)
+						(pin
+							(num "128")
+						)
+						(pin
+							(num "130")
+						)
+						(pin
+							(num "132")
+						)
+						(pin
+							(num "134")
+						)
+						(pin
+							(num "136")
+						)
+						(pin
+							(num "138")
+						)
+						(pin
+							(num "140")
+						)
+						(pin
+							(num "142")
+						)
+						(pin
+							(num "144")
+						)
+						(pin
+							(num "146")
+						)
+						(pin
+							(num "148")
+						)
+						(pin
+							(num "150")
+						)
+						(pin
+							(num "152")
+						)
+						(pin
+							(num "154")
+						)
+						(pin
+							(num "156")
+						)
+						(pin
+							(num "158")
+						)
+						(pin
+							(num "160")
+						)
+						(pin
+							(num "162")
+						)
+						(pin
+							(num "164")
+						)
+						(pin
+							(num "166")
+						)
+						(pin
+							(num "168")
+						)
+						(pin
+							(num "170")
+						)
+						(pin
+							(num "172")
+						)
+						(pin
+							(num "174")
+						)
+						(pin
+							(num "176")
+						)
+						(pin
+							(num "178")
+						)
+						(pin
+							(num "180")
+						)
+						(pin
+							(num "182")
+						)
+						(pin
+							(num "184")
+						)
+						(pin
+							(num "186")
+						)
+						(pin
+							(num "188")
+						)
+						(pin
+							(num "190")
+						)
+						(pin
+							(num "192")
+						)
+						(pin
+							(num "194")
+						)
+						(pin
+							(num "196")
+						)
+						(pin
+							(num "198")
+						)
+						(pin
+							(num "200")
+						)
+						(pin
+							(num "101")
+						)
+						(pin
+							(num "103")
+						)
+						(pin
+							(num "105")
+						)
+						(pin
+							(num "107")
+						)
+						(pin
+							(num "109")
+						)
+						(pin
+							(num "111")
+						)
+						(pin
+							(num "113")
+						)
+						(pin
+							(num "115")
+						)
+						(pin
+							(num "117")
+						)
+						(pin
+							(num "119")
+						)
+						(pin
+							(num "121")
+						)
+						(pin
+							(num "123")
+						)
+						(pin
+							(num "125")
+						)
+						(pin
+							(num "127")
+						)
+						(pin
+							(num "129")
+						)
+						(pin
+							(num "131")
+						)
+						(pin
+							(num "133")
+						)
+						(pin
+							(num "135")
+						)
+						(pin
+							(num "137")
+						)
+						(pin
+							(num "139")
+						)
+						(pin
+							(num "141")
+						)
+						(pin
+							(num "143")
+						)
+						(pin
+							(num "145")
+						)
+						(pin
+							(num "147")
+						)
+						(pin
+							(num "149")
+						)
+						(pin
+							(num "151")
+						)
+						(pin
+							(num "153")
+						)
+						(pin
+							(num "155")
+						)
+						(pin
+							(num "157")
+						)
+						(pin
+							(num "159")
+						)
+						(pin
+							(num "161")
+						)
+						(pin
+							(num "163")
+						)
+						(pin
+							(num "165")
+						)
+						(pin
+							(num "167")
+						)
+						(pin
+							(num "169")
+						)
+						(pin
+							(num "171")
+						)
+						(pin
+							(num "173")
+						)
+						(pin
+							(num "175")
+						)
+						(pin
+							(num "177")
+						)
+						(pin
+							(num "179")
+						)
+						(pin
+							(num "181")
+						)
+						(pin
+							(num "183")
+						)
+						(pin
+							(num "185")
+						)
+						(pin
+							(num "187")
+						)
+						(pin
+							(num "189")
+						)
+						(pin
+							(num "191")
+						)
+						(pin
+							(num "193")
+						)
+						(pin
+							(num "195")
+						)
+						(pin
+							(num "197")
+						)
+						(pin
+							(num "199")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "J9")
 			(value "USB_OTG")
 			(footprint "Pedalboard Library:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal")
@@ -11170,6 +11241,9 @@
 			(property
 				(name "Sheetfile")
 				(value "connect.kicad_sch")
+			)
+			(property
+				(name "exclude_from_pos_files")
 			)
 			(property
 				(name "ki_keywords")
@@ -13957,14 +14031,14 @@
 		)
 		(libpart
 			(lib "pedalboard")
-			(part "CM4")
+			(part "CM-Socket_Pins1-100")
 			(fields
 				(field
-					(name "Reference") "M")
+					(name "Reference") "CM")
 				(field
-					(name "Value") "CM4")
+					(name "Value") "DF40C-100DS-0.4V")
 				(field
-					(name "Footprint") "Pedalboard Library:Raspberry-Pi-4-Compute-Module")
+					(name "Footprint") "Pedalboard Library:CM-Socket_DF40C-100DS_Pins1-100")
 				(field
 					(name "Datasheet")
 				)
@@ -14473,6 +14547,26 @@
 					(name "nEXTRST")
 					(type "output")
 				)
+			)
+		)
+		(libpart
+			(lib "pedalboard")
+			(part "CM-Socket_Pins101-200")
+			(fields
+				(field
+					(name "Reference") "CM")
+				(field
+					(name "Value") "DF40C-100DS-0.4V")
+				(field
+					(name "Footprint") "Pedalboard Library:CM-Socket_DF40C-100DS_Pins101-200")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
 				(pin
 					(num "101")
 					(name "USB_OTG_ID")
@@ -16909,7 +17003,7 @@
 			(name "/Connectivity/USB_CM_N")
 			(class "USB Data")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "103")
 				(pinfunction "USB2_N_103")
 				(pintype "passive")
@@ -16926,7 +17020,7 @@
 			(name "/Connectivity/USB_CM_P")
 			(class "USB Data")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "105")
 				(pinfunction "USB2_P_105")
 				(pintype "passive")
@@ -18095,194 +18189,14 @@
 			)
 			(node
 				(ref "CM1")
-				(pin "107")
-				(pinfunction "GND_107")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "108")
-				(pinfunction "GND_108")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "113")
-				(pinfunction "GND_113")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "114")
-				(pinfunction "GND_114")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "119")
-				(pinfunction "GND_119")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "120")
-				(pinfunction "GND_120")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "125")
-				(pinfunction "GND_125")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "126")
-				(pinfunction "GND_126")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
 				(pin "13")
 				(pinfunction "GND_13")
 				(pintype "power_in")
 			)
 			(node
 				(ref "CM1")
-				(pin "131")
-				(pinfunction "GND_131")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "132")
-				(pinfunction "GND_132")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "137")
-				(pinfunction "GND_137")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "138")
-				(pinfunction "GND_138")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
 				(pin "14")
 				(pinfunction "GND_14")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "144")
-				(pinfunction "GND_144")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "150")
-				(pinfunction "GND_150")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "155")
-				(pinfunction "GND_155")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "156")
-				(pinfunction "GND_156")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "161")
-				(pinfunction "GND_161")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "162")
-				(pinfunction "GND_162")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "167")
-				(pinfunction "GND_167")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "168")
-				(pinfunction "GND_168")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "173")
-				(pinfunction "GND_173")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "174")
-				(pinfunction "GND_174")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "179")
-				(pinfunction "GND_179")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "180")
-				(pinfunction "GND_180")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "185")
-				(pinfunction "GND_185")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "186")
-				(pinfunction "GND_186")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "191")
-				(pinfunction "GND_191")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "192")
-				(pinfunction "GND_192")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "197")
-				(pinfunction "GND_197")
-				(pintype "power_in")
-			)
-			(node
-				(ref "CM1")
-				(pin "198")
-				(pinfunction "GND_198")
 				(pintype "power_in")
 			)
 			(node
@@ -18391,6 +18305,186 @@
 				(ref "CM1")
 				(pin "98")
 				(pinfunction "GND_98")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "107")
+				(pinfunction "GND_107")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "108")
+				(pinfunction "GND_108")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "113")
+				(pinfunction "GND_113")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "114")
+				(pinfunction "GND_114")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "119")
+				(pinfunction "GND_119")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "120")
+				(pinfunction "GND_120")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "125")
+				(pinfunction "GND_125")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "126")
+				(pinfunction "GND_126")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "131")
+				(pinfunction "GND_131")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "132")
+				(pinfunction "GND_132")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "137")
+				(pinfunction "GND_137")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "138")
+				(pinfunction "GND_138")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "144")
+				(pinfunction "GND_144")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "150")
+				(pinfunction "GND_150")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "155")
+				(pinfunction "GND_155")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "156")
+				(pinfunction "GND_156")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "161")
+				(pinfunction "GND_161")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "162")
+				(pinfunction "GND_162")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "167")
+				(pinfunction "GND_167")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "168")
+				(pinfunction "GND_168")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "173")
+				(pinfunction "GND_173")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "174")
+				(pinfunction "GND_174")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "179")
+				(pinfunction "GND_179")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "180")
+				(pinfunction "GND_180")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "185")
+				(pinfunction "GND_185")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "186")
+				(pinfunction "GND_186")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "191")
+				(pinfunction "GND_191")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "192")
+				(pinfunction "GND_192")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "197")
+				(pinfunction "GND_197")
+				(pintype "power_in")
+			)
+			(node
+				(ref "CM2")
+				(pin "198")
+				(pinfunction "GND_198")
 				(pintype "power_in")
 			)
 			(node
@@ -18833,10 +18927,10 @@
 		)
 		(net
 			(code "93")
-			(name "Net-(CM1B-USB_OTG_ID)")
+			(name "Net-(CM2-USB_OTG_ID)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "101")
 				(pinfunction "USB_OTG_ID_101")
 				(pintype "input")
@@ -19769,7 +19863,7 @@
 		)
 		(net
 			(code "143")
-			(name "unconnected-(CM1A-+1.8v_(Output)-Pad88)")
+			(name "unconnected-(CM1-+1.8v_(Output)-Pad88)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19780,7 +19874,7 @@
 		)
 		(net
 			(code "144")
-			(name "unconnected-(CM1A-+1.8v_(Output)-Pad90)")
+			(name "unconnected-(CM1-+1.8v_(Output)-Pad90)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19791,7 +19885,7 @@
 		)
 		(net
 			(code "145")
-			(name "unconnected-(CM1A-AnalogIP0-Pad96)")
+			(name "unconnected-(CM1-AnalogIP0-Pad96)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19802,7 +19896,7 @@
 		)
 		(net
 			(code "146")
-			(name "unconnected-(CM1A-AnalogIP1-Pad94)")
+			(name "unconnected-(CM1-AnalogIP1-Pad94)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19813,7 +19907,7 @@
 		)
 		(net
 			(code "147")
-			(name "unconnected-(CM1A-BT_nDisable-Pad91)")
+			(name "unconnected-(CM1-BT_nDisable-Pad91)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19824,7 +19918,7 @@
 		)
 		(net
 			(code "148")
-			(name "unconnected-(CM1A-Camera_GPIO-Pad97)")
+			(name "unconnected-(CM1-Camera_GPIO-Pad97)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19835,7 +19929,7 @@
 		)
 		(net
 			(code "149")
-			(name "unconnected-(CM1A-EEPROM_nWP-Pad20)")
+			(name "unconnected-(CM1-EEPROM_nWP-Pad20)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19846,7 +19940,7 @@
 		)
 		(net
 			(code "150")
-			(name "unconnected-(CM1A-Ethernet_Pair0_N-Pad10)")
+			(name "unconnected-(CM1-Ethernet_Pair0_N-Pad10)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19857,7 +19951,7 @@
 		)
 		(net
 			(code "151")
-			(name "unconnected-(CM1A-Ethernet_Pair0_P-Pad12)")
+			(name "unconnected-(CM1-Ethernet_Pair0_P-Pad12)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19868,7 +19962,7 @@
 		)
 		(net
 			(code "152")
-			(name "unconnected-(CM1A-Ethernet_Pair1_N-Pad6)")
+			(name "unconnected-(CM1-Ethernet_Pair1_N-Pad6)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19879,7 +19973,7 @@
 		)
 		(net
 			(code "153")
-			(name "unconnected-(CM1A-Ethernet_Pair1_P-Pad4)")
+			(name "unconnected-(CM1-Ethernet_Pair1_P-Pad4)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19890,7 +19984,7 @@
 		)
 		(net
 			(code "154")
-			(name "unconnected-(CM1A-Ethernet_Pair2_N-Pad9)")
+			(name "unconnected-(CM1-Ethernet_Pair2_N-Pad9)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19901,7 +19995,7 @@
 		)
 		(net
 			(code "155")
-			(name "unconnected-(CM1A-Ethernet_Pair2_P-Pad11)")
+			(name "unconnected-(CM1-Ethernet_Pair2_P-Pad11)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19912,7 +20006,7 @@
 		)
 		(net
 			(code "156")
-			(name "unconnected-(CM1A-Ethernet_Pair3_N-Pad5)")
+			(name "unconnected-(CM1-Ethernet_Pair3_N-Pad5)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19923,7 +20017,7 @@
 		)
 		(net
 			(code "157")
-			(name "unconnected-(CM1A-Ethernet_Pair3_P-Pad3)")
+			(name "unconnected-(CM1-Ethernet_Pair3_P-Pad3)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19934,7 +20028,7 @@
 		)
 		(net
 			(code "158")
-			(name "unconnected-(CM1A-Ethernet_SYNC_IN(1.8v)-Pad16)")
+			(name "unconnected-(CM1-Ethernet_SYNC_IN(1.8v)-Pad16)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19945,7 +20039,7 @@
 		)
 		(net
 			(code "159")
-			(name "unconnected-(CM1A-Ethernet_SYNC_OUT(1.8v)-Pad18)")
+			(name "unconnected-(CM1-Ethernet_SYNC_OUT(1.8v)-Pad18)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19956,7 +20050,7 @@
 		)
 		(net
 			(code "160")
-			(name "unconnected-(CM1A-Ethernet_nLED1(3.3v)-Pad19)")
+			(name "unconnected-(CM1-Ethernet_nLED1(3.3v)-Pad19)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19967,7 +20061,7 @@
 		)
 		(net
 			(code "161")
-			(name "unconnected-(CM1A-Ethernet_nLED2(3.3v)-Pad17)")
+			(name "unconnected-(CM1-Ethernet_nLED2(3.3v)-Pad17)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19978,7 +20072,7 @@
 		)
 		(net
 			(code "162")
-			(name "unconnected-(CM1A-Ethernet_nLED3(3.3v)-Pad15)")
+			(name "unconnected-(CM1-Ethernet_nLED3(3.3v)-Pad15)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -19989,7 +20083,7 @@
 		)
 		(net
 			(code "163")
-			(name "unconnected-(CM1A-Global_EN-Pad99)")
+			(name "unconnected-(CM1-Global_EN-Pad99)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20000,7 +20094,7 @@
 		)
 		(net
 			(code "164")
-			(name "unconnected-(CM1A-RUN_PG-Pad92)")
+			(name "unconnected-(CM1-RUN_PG-Pad92)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20011,7 +20105,7 @@
 		)
 		(net
 			(code "165")
-			(name "unconnected-(CM1A-Reserved-Pad76)")
+			(name "unconnected-(CM1-Reserved-Pad76)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20022,7 +20116,7 @@
 		)
 		(net
 			(code "166")
-			(name "unconnected-(CM1A-SCL0-Pad80)")
+			(name "unconnected-(CM1-SCL0-Pad80)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20033,7 +20127,7 @@
 		)
 		(net
 			(code "167")
-			(name "unconnected-(CM1A-SDA0-Pad82)")
+			(name "unconnected-(CM1-SDA0-Pad82)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20044,7 +20138,7 @@
 		)
 		(net
 			(code "168")
-			(name "unconnected-(CM1A-SD_CLK-Pad57)")
+			(name "unconnected-(CM1-SD_CLK-Pad57)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20055,7 +20149,7 @@
 		)
 		(net
 			(code "169")
-			(name "unconnected-(CM1A-SD_CMD-Pad62)")
+			(name "unconnected-(CM1-SD_CMD-Pad62)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20066,7 +20160,7 @@
 		)
 		(net
 			(code "170")
-			(name "unconnected-(CM1A-SD_DAT0-Pad63)")
+			(name "unconnected-(CM1-SD_DAT0-Pad63)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20077,7 +20171,7 @@
 		)
 		(net
 			(code "171")
-			(name "unconnected-(CM1A-SD_DAT1-Pad67)")
+			(name "unconnected-(CM1-SD_DAT1-Pad67)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20088,7 +20182,7 @@
 		)
 		(net
 			(code "172")
-			(name "unconnected-(CM1A-SD_DAT2-Pad69)")
+			(name "unconnected-(CM1-SD_DAT2-Pad69)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20099,7 +20193,7 @@
 		)
 		(net
 			(code "173")
-			(name "unconnected-(CM1A-SD_DAT3-Pad61)")
+			(name "unconnected-(CM1-SD_DAT3-Pad61)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20110,7 +20204,7 @@
 		)
 		(net
 			(code "174")
-			(name "unconnected-(CM1A-SD_DAT4-Pad68)")
+			(name "unconnected-(CM1-SD_DAT4-Pad68)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20121,7 +20215,7 @@
 		)
 		(net
 			(code "175")
-			(name "unconnected-(CM1A-SD_DAT5-Pad64)")
+			(name "unconnected-(CM1-SD_DAT5-Pad64)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20132,7 +20226,7 @@
 		)
 		(net
 			(code "176")
-			(name "unconnected-(CM1A-SD_DAT6-Pad72)")
+			(name "unconnected-(CM1-SD_DAT6-Pad72)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20143,7 +20237,7 @@
 		)
 		(net
 			(code "177")
-			(name "unconnected-(CM1A-SD_DAT7-Pad70)")
+			(name "unconnected-(CM1-SD_DAT7-Pad70)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20154,7 +20248,7 @@
 		)
 		(net
 			(code "178")
-			(name "unconnected-(CM1A-SD_PWR_ON-Pad75)")
+			(name "unconnected-(CM1-SD_PWR_ON-Pad75)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20165,7 +20259,7 @@
 		)
 		(net
 			(code "179")
-			(name "unconnected-(CM1A-SD_VDD_Override-Pad73)")
+			(name "unconnected-(CM1-SD_VDD_Override-Pad73)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20176,7 +20270,7 @@
 		)
 		(net
 			(code "180")
-			(name "unconnected-(CM1A-WiFi_nDisable-Pad89)")
+			(name "unconnected-(CM1-WiFi_nDisable-Pad89)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20187,7 +20281,7 @@
 		)
 		(net
 			(code "181")
-			(name "unconnected-(CM1A-nRPIBOOT-Pad93)")
+			(name "unconnected-(CM1-nRPIBOOT-Pad93)")
 			(class "Default")
 			(node
 				(ref "CM1")
@@ -20198,10 +20292,10 @@
 		)
 		(net
 			(code "182")
-			(name "unconnected-(CM1B-CAM0_C_N-Pad140)")
+			(name "unconnected-(CM2-CAM0_C_N-Pad140)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "140")
 				(pinfunction "CAM0_C_N_140")
 				(pintype "input+no_connect")
@@ -20209,10 +20303,10 @@
 		)
 		(net
 			(code "183")
-			(name "unconnected-(CM1B-CAM0_C_P-Pad142)")
+			(name "unconnected-(CM2-CAM0_C_P-Pad142)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "142")
 				(pinfunction "CAM0_C_P_142")
 				(pintype "input+no_connect")
@@ -20220,10 +20314,10 @@
 		)
 		(net
 			(code "184")
-			(name "unconnected-(CM1B-CAM0_D0_N-Pad128)")
+			(name "unconnected-(CM2-CAM0_D0_N-Pad128)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "128")
 				(pinfunction "CAM0_D0_N_128")
 				(pintype "input+no_connect")
@@ -20231,10 +20325,10 @@
 		)
 		(net
 			(code "185")
-			(name "unconnected-(CM1B-CAM0_D0_P-Pad130)")
+			(name "unconnected-(CM2-CAM0_D0_P-Pad130)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "130")
 				(pinfunction "CAM0_D0_P_130")
 				(pintype "input+no_connect")
@@ -20242,10 +20336,10 @@
 		)
 		(net
 			(code "186")
-			(name "unconnected-(CM1B-CAM0_D1_N-Pad134)")
+			(name "unconnected-(CM2-CAM0_D1_N-Pad134)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "134")
 				(pinfunction "CAM0_D1_N_134")
 				(pintype "input+no_connect")
@@ -20253,10 +20347,10 @@
 		)
 		(net
 			(code "187")
-			(name "unconnected-(CM1B-CAM0_D1_P-Pad136)")
+			(name "unconnected-(CM2-CAM0_D1_P-Pad136)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "136")
 				(pinfunction "CAM0_D1_P_136")
 				(pintype "input+no_connect")
@@ -20264,10 +20358,10 @@
 		)
 		(net
 			(code "188")
-			(name "unconnected-(CM1B-CAM1_C_N-Pad127)")
+			(name "unconnected-(CM2-CAM1_C_N-Pad127)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "127")
 				(pinfunction "CAM1_C_N_127")
 				(pintype "input+no_connect")
@@ -20275,10 +20369,10 @@
 		)
 		(net
 			(code "189")
-			(name "unconnected-(CM1B-CAM1_C_P-Pad129)")
+			(name "unconnected-(CM2-CAM1_C_P-Pad129)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "129")
 				(pinfunction "CAM1_C_P_129")
 				(pintype "input+no_connect")
@@ -20286,10 +20380,10 @@
 		)
 		(net
 			(code "190")
-			(name "unconnected-(CM1B-CAM1_D0_N-Pad115)")
+			(name "unconnected-(CM2-CAM1_D0_N-Pad115)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "115")
 				(pinfunction "CAM1_D0_N_115")
 				(pintype "input+no_connect")
@@ -20297,10 +20391,10 @@
 		)
 		(net
 			(code "191")
-			(name "unconnected-(CM1B-CAM1_D0_P-Pad117)")
+			(name "unconnected-(CM2-CAM1_D0_P-Pad117)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "117")
 				(pinfunction "CAM1_D0_P_117")
 				(pintype "input+no_connect")
@@ -20308,10 +20402,10 @@
 		)
 		(net
 			(code "192")
-			(name "unconnected-(CM1B-CAM1_D1_N-Pad121)")
+			(name "unconnected-(CM2-CAM1_D1_N-Pad121)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "121")
 				(pinfunction "CAM1_D1_N_121")
 				(pintype "input+no_connect")
@@ -20319,10 +20413,10 @@
 		)
 		(net
 			(code "193")
-			(name "unconnected-(CM1B-CAM1_D1_P-Pad123)")
+			(name "unconnected-(CM2-CAM1_D1_P-Pad123)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "123")
 				(pinfunction "CAM1_D1_P_123")
 				(pintype "input+no_connect")
@@ -20330,10 +20424,10 @@
 		)
 		(net
 			(code "194")
-			(name "unconnected-(CM1B-CAM1_D2_N-Pad133)")
+			(name "unconnected-(CM2-CAM1_D2_N-Pad133)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "133")
 				(pinfunction "CAM1_D2_N_133")
 				(pintype "input+no_connect")
@@ -20341,10 +20435,10 @@
 		)
 		(net
 			(code "195")
-			(name "unconnected-(CM1B-CAM1_D2_P-Pad135)")
+			(name "unconnected-(CM2-CAM1_D2_P-Pad135)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "135")
 				(pinfunction "CAM1_D2_P_135")
 				(pintype "input+no_connect")
@@ -20352,10 +20446,10 @@
 		)
 		(net
 			(code "196")
-			(name "unconnected-(CM1B-CAM1_D3_N-Pad139)")
+			(name "unconnected-(CM2-CAM1_D3_N-Pad139)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "139")
 				(pinfunction "CAM1_D3_N_139")
 				(pintype "input+no_connect")
@@ -20363,10 +20457,10 @@
 		)
 		(net
 			(code "197")
-			(name "unconnected-(CM1B-CAM1_D3_P-Pad141)")
+			(name "unconnected-(CM2-CAM1_D3_P-Pad141)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "141")
 				(pinfunction "CAM1_D3_P_141")
 				(pintype "input+no_connect")
@@ -20374,10 +20468,10 @@
 		)
 		(net
 			(code "198")
-			(name "unconnected-(CM1B-DSI0_C_N-Pad169)")
+			(name "unconnected-(CM2-DSI0_C_N-Pad169)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "169")
 				(pinfunction "DSI0_C_N_169")
 				(pintype "output+no_connect")
@@ -20385,10 +20479,10 @@
 		)
 		(net
 			(code "199")
-			(name "unconnected-(CM1B-DSI0_C_P-Pad171)")
+			(name "unconnected-(CM2-DSI0_C_P-Pad171)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "171")
 				(pinfunction "DSI0_C_P_171")
 				(pintype "output+no_connect")
@@ -20396,10 +20490,10 @@
 		)
 		(net
 			(code "200")
-			(name "unconnected-(CM1B-DSI0_D0_N-Pad157)")
+			(name "unconnected-(CM2-DSI0_D0_N-Pad157)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "157")
 				(pinfunction "DSI0_D0_N_157")
 				(pintype "output+no_connect")
@@ -20407,10 +20501,10 @@
 		)
 		(net
 			(code "201")
-			(name "unconnected-(CM1B-DSI0_D0_P-Pad159)")
+			(name "unconnected-(CM2-DSI0_D0_P-Pad159)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "159")
 				(pinfunction "DSI0_D0_P_159")
 				(pintype "output+no_connect")
@@ -20418,10 +20512,10 @@
 		)
 		(net
 			(code "202")
-			(name "unconnected-(CM1B-DSI0_D1_N-Pad163)")
+			(name "unconnected-(CM2-DSI0_D1_N-Pad163)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "163")
 				(pinfunction "DSI0_D1_N_163")
 				(pintype "output+no_connect")
@@ -20429,10 +20523,10 @@
 		)
 		(net
 			(code "203")
-			(name "unconnected-(CM1B-DSI0_D1_P-Pad165)")
+			(name "unconnected-(CM2-DSI0_D1_P-Pad165)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "165")
 				(pinfunction "DSI0_D1_P_165")
 				(pintype "output+no_connect")
@@ -20440,10 +20534,10 @@
 		)
 		(net
 			(code "204")
-			(name "unconnected-(CM1B-DSI1_C_N-Pad187)")
+			(name "unconnected-(CM2-DSI1_C_N-Pad187)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "187")
 				(pinfunction "DSI1_C_N_187")
 				(pintype "output+no_connect")
@@ -20451,10 +20545,10 @@
 		)
 		(net
 			(code "205")
-			(name "unconnected-(CM1B-DSI1_C_P-Pad189)")
+			(name "unconnected-(CM2-DSI1_C_P-Pad189)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "189")
 				(pinfunction "DSI1_C_P_189")
 				(pintype "output+no_connect")
@@ -20462,10 +20556,10 @@
 		)
 		(net
 			(code "206")
-			(name "unconnected-(CM1B-DSI1_D0_N-Pad175)")
+			(name "unconnected-(CM2-DSI1_D0_N-Pad175)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "175")
 				(pinfunction "DSI1_D0_N_175")
 				(pintype "output+no_connect")
@@ -20473,10 +20567,10 @@
 		)
 		(net
 			(code "207")
-			(name "unconnected-(CM1B-DSI1_D0_P-Pad177)")
+			(name "unconnected-(CM2-DSI1_D0_P-Pad177)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "177")
 				(pinfunction "DSI1_D0_P_177")
 				(pintype "output+no_connect")
@@ -20484,10 +20578,10 @@
 		)
 		(net
 			(code "208")
-			(name "unconnected-(CM1B-DSI1_D1_N-Pad181)")
+			(name "unconnected-(CM2-DSI1_D1_N-Pad181)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "181")
 				(pinfunction "DSI1_D1_N_181")
 				(pintype "output+no_connect")
@@ -20495,10 +20589,10 @@
 		)
 		(net
 			(code "209")
-			(name "unconnected-(CM1B-DSI1_D1_P-Pad183)")
+			(name "unconnected-(CM2-DSI1_D1_P-Pad183)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "183")
 				(pinfunction "DSI1_D1_P_183")
 				(pintype "output+no_connect")
@@ -20506,10 +20600,10 @@
 		)
 		(net
 			(code "210")
-			(name "unconnected-(CM1B-DSI1_D2_N-Pad193)")
+			(name "unconnected-(CM2-DSI1_D2_N-Pad193)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "193")
 				(pinfunction "DSI1_D2_N_193")
 				(pintype "output+no_connect")
@@ -20517,10 +20611,10 @@
 		)
 		(net
 			(code "211")
-			(name "unconnected-(CM1B-DSI1_D2_P-Pad195)")
+			(name "unconnected-(CM2-DSI1_D2_P-Pad195)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "195")
 				(pinfunction "DSI1_D2_P_195")
 				(pintype "output+no_connect")
@@ -20528,10 +20622,10 @@
 		)
 		(net
 			(code "212")
-			(name "unconnected-(CM1B-DSI1_D3_N-Pad194)")
+			(name "unconnected-(CM2-DSI1_D3_N-Pad194)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "194")
 				(pinfunction "DSI1_D3_N_194")
 				(pintype "output+no_connect")
@@ -20539,10 +20633,10 @@
 		)
 		(net
 			(code "213")
-			(name "unconnected-(CM1B-DSI1_D3_P-Pad196)")
+			(name "unconnected-(CM2-DSI1_D3_P-Pad196)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "196")
 				(pinfunction "DSI1_D3_P_196")
 				(pintype "output+no_connect")
@@ -20550,10 +20644,10 @@
 		)
 		(net
 			(code "214")
-			(name "unconnected-(CM1B-HDMI0_CEC-Pad151)")
+			(name "unconnected-(CM2-HDMI0_CEC-Pad151)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "151")
 				(pinfunction "HDMI0_CEC_151")
 				(pintype "open_collector+no_connect")
@@ -20561,10 +20655,10 @@
 		)
 		(net
 			(code "215")
-			(name "unconnected-(CM1B-HDMI0_CLK_N-Pad190)")
+			(name "unconnected-(CM2-HDMI0_CLK_N-Pad190)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "190")
 				(pinfunction "HDMI0_CLK_N_190")
 				(pintype "output+no_connect")
@@ -20572,10 +20666,10 @@
 		)
 		(net
 			(code "216")
-			(name "unconnected-(CM1B-HDMI0_CLK_P-Pad188)")
+			(name "unconnected-(CM2-HDMI0_CLK_P-Pad188)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "188")
 				(pinfunction "HDMI0_CLK_P_188")
 				(pintype "output+no_connect")
@@ -20583,10 +20677,10 @@
 		)
 		(net
 			(code "217")
-			(name "unconnected-(CM1B-HDMI0_HOTPLUG-Pad153)")
+			(name "unconnected-(CM2-HDMI0_HOTPLUG-Pad153)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "153")
 				(pinfunction "HDMI0_HOTPLUG_153")
 				(pintype "input+no_connect")
@@ -20594,10 +20688,10 @@
 		)
 		(net
 			(code "218")
-			(name "unconnected-(CM1B-HDMI0_SCL-Pad200)")
+			(name "unconnected-(CM2-HDMI0_SCL-Pad200)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "200")
 				(pinfunction "HDMI0_SCL_200")
 				(pintype "open_collector+no_connect")
@@ -20605,10 +20699,10 @@
 		)
 		(net
 			(code "219")
-			(name "unconnected-(CM1B-HDMI0_SDA-Pad199)")
+			(name "unconnected-(CM2-HDMI0_SDA-Pad199)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "199")
 				(pinfunction "HDMI0_SDA_199")
 				(pintype "bidirectional+no_connect")
@@ -20616,10 +20710,10 @@
 		)
 		(net
 			(code "220")
-			(name "unconnected-(CM1B-HDMI0_TX0_N-Pad184)")
+			(name "unconnected-(CM2-HDMI0_TX0_N-Pad184)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "184")
 				(pinfunction "HDMI0_TX0_N_184")
 				(pintype "output+no_connect")
@@ -20627,10 +20721,10 @@
 		)
 		(net
 			(code "221")
-			(name "unconnected-(CM1B-HDMI0_TX0_P-Pad182)")
+			(name "unconnected-(CM2-HDMI0_TX0_P-Pad182)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "182")
 				(pinfunction "HDMI0_TX0_P_182")
 				(pintype "output+no_connect")
@@ -20638,10 +20732,10 @@
 		)
 		(net
 			(code "222")
-			(name "unconnected-(CM1B-HDMI0_TX1_N-Pad178)")
+			(name "unconnected-(CM2-HDMI0_TX1_N-Pad178)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "178")
 				(pinfunction "HDMI0_TX1_N_178")
 				(pintype "output+no_connect")
@@ -20649,10 +20743,10 @@
 		)
 		(net
 			(code "223")
-			(name "unconnected-(CM1B-HDMI0_TX1_P-Pad176)")
+			(name "unconnected-(CM2-HDMI0_TX1_P-Pad176)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "176")
 				(pinfunction "HDMI0_TX1_P_176")
 				(pintype "output+no_connect")
@@ -20660,10 +20754,10 @@
 		)
 		(net
 			(code "224")
-			(name "unconnected-(CM1B-HDMI0_TX2_N-Pad172)")
+			(name "unconnected-(CM2-HDMI0_TX2_N-Pad172)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "172")
 				(pinfunction "HDMI0_TX2_N_172")
 				(pintype "output+no_connect")
@@ -20671,10 +20765,10 @@
 		)
 		(net
 			(code "225")
-			(name "unconnected-(CM1B-HDMI0_TX2_P-Pad170)")
+			(name "unconnected-(CM2-HDMI0_TX2_P-Pad170)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "170")
 				(pinfunction "HDMI0_TX2_P_170")
 				(pintype "output+no_connect")
@@ -20682,10 +20776,10 @@
 		)
 		(net
 			(code "226")
-			(name "unconnected-(CM1B-HDMI1_CEC-Pad149)")
+			(name "unconnected-(CM2-HDMI1_CEC-Pad149)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "149")
 				(pinfunction "HDMI1_CEC_149")
 				(pintype "open_collector+no_connect")
@@ -20693,10 +20787,10 @@
 		)
 		(net
 			(code "227")
-			(name "unconnected-(CM1B-HDMI1_CLK_N-Pad166)")
+			(name "unconnected-(CM2-HDMI1_CLK_N-Pad166)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "166")
 				(pinfunction "HDMI1_CLK_N_166")
 				(pintype "output+no_connect")
@@ -20704,10 +20798,10 @@
 		)
 		(net
 			(code "228")
-			(name "unconnected-(CM1B-HDMI1_CLK_P-Pad164)")
+			(name "unconnected-(CM2-HDMI1_CLK_P-Pad164)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "164")
 				(pinfunction "HDMI1_CLK_P_164")
 				(pintype "output+no_connect")
@@ -20715,10 +20809,10 @@
 		)
 		(net
 			(code "229")
-			(name "unconnected-(CM1B-HDMI1_HOTPLUG-Pad143)")
+			(name "unconnected-(CM2-HDMI1_HOTPLUG-Pad143)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "143")
 				(pinfunction "HDMI1_HOTPLUG_143")
 				(pintype "input+no_connect")
@@ -20726,10 +20820,10 @@
 		)
 		(net
 			(code "230")
-			(name "unconnected-(CM1B-HDMI1_SCL-Pad147)")
+			(name "unconnected-(CM2-HDMI1_SCL-Pad147)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "147")
 				(pinfunction "HDMI1_SCL_147")
 				(pintype "open_collector+no_connect")
@@ -20737,10 +20831,10 @@
 		)
 		(net
 			(code "231")
-			(name "unconnected-(CM1B-HDMI1_SDA-Pad145)")
+			(name "unconnected-(CM2-HDMI1_SDA-Pad145)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "145")
 				(pinfunction "HDMI1_SDA_145")
 				(pintype "bidirectional+no_connect")
@@ -20748,10 +20842,10 @@
 		)
 		(net
 			(code "232")
-			(name "unconnected-(CM1B-HDMI1_TX0_N-Pad160)")
+			(name "unconnected-(CM2-HDMI1_TX0_N-Pad160)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "160")
 				(pinfunction "HDMI1_TX0_N_160")
 				(pintype "output+no_connect")
@@ -20759,10 +20853,10 @@
 		)
 		(net
 			(code "233")
-			(name "unconnected-(CM1B-HDMI1_TX0_P-Pad158)")
+			(name "unconnected-(CM2-HDMI1_TX0_P-Pad158)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "158")
 				(pinfunction "HDMI1_TX0_P_158")
 				(pintype "output+no_connect")
@@ -20770,10 +20864,10 @@
 		)
 		(net
 			(code "234")
-			(name "unconnected-(CM1B-HDMI1_TX1_N-Pad154)")
+			(name "unconnected-(CM2-HDMI1_TX1_N-Pad154)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "154")
 				(pinfunction "HDMI1_TX1_N_154")
 				(pintype "output+no_connect")
@@ -20781,10 +20875,10 @@
 		)
 		(net
 			(code "235")
-			(name "unconnected-(CM1B-HDMI1_TX1_P-Pad152)")
+			(name "unconnected-(CM2-HDMI1_TX1_P-Pad152)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "152")
 				(pinfunction "HDMI1_TX1_P_152")
 				(pintype "output+no_connect")
@@ -20792,10 +20886,10 @@
 		)
 		(net
 			(code "236")
-			(name "unconnected-(CM1B-HDMI1_TX2_N-Pad148)")
+			(name "unconnected-(CM2-HDMI1_TX2_N-Pad148)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "148")
 				(pinfunction "HDMI1_TX2_N_148")
 				(pintype "output+no_connect")
@@ -20803,10 +20897,10 @@
 		)
 		(net
 			(code "237")
-			(name "unconnected-(CM1B-HDMI1_TX2_P-Pad146)")
+			(name "unconnected-(CM2-HDMI1_TX2_P-Pad146)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "146")
 				(pinfunction "HDMI1_TX2_P_146")
 				(pintype "output+no_connect")
@@ -20814,10 +20908,10 @@
 		)
 		(net
 			(code "238")
-			(name "unconnected-(CM1B-PCIe_CLK_N-Pad112)")
+			(name "unconnected-(CM2-PCIe_CLK_N-Pad112)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "112")
 				(pinfunction "PCIe_CLK_N_112")
 				(pintype "output+no_connect")
@@ -20825,10 +20919,10 @@
 		)
 		(net
 			(code "239")
-			(name "unconnected-(CM1B-PCIe_CLK_P-Pad110)")
+			(name "unconnected-(CM2-PCIe_CLK_P-Pad110)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "110")
 				(pinfunction "PCIe_CLK_P_110")
 				(pintype "output+no_connect")
@@ -20836,10 +20930,10 @@
 		)
 		(net
 			(code "240")
-			(name "unconnected-(CM1B-PCIe_CLK_nREQ-Pad102)")
+			(name "unconnected-(CM2-PCIe_CLK_nREQ-Pad102)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "102")
 				(pinfunction "PCIe_CLK_nREQ_102")
 				(pintype "input+no_connect")
@@ -20847,10 +20941,10 @@
 		)
 		(net
 			(code "241")
-			(name "unconnected-(CM1B-PCIe_RX_N-Pad118)")
+			(name "unconnected-(CM2-PCIe_RX_N-Pad118)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "118")
 				(pinfunction "PCIe_RX_N_118")
 				(pintype "input+no_connect")
@@ -20858,10 +20952,10 @@
 		)
 		(net
 			(code "242")
-			(name "unconnected-(CM1B-PCIe_RX_P-Pad116)")
+			(name "unconnected-(CM2-PCIe_RX_P-Pad116)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "116")
 				(pinfunction "PCIe_RX_P_116")
 				(pintype "input+no_connect")
@@ -20869,10 +20963,10 @@
 		)
 		(net
 			(code "243")
-			(name "unconnected-(CM1B-PCIe_TX_N-Pad124)")
+			(name "unconnected-(CM2-PCIe_TX_N-Pad124)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "124")
 				(pinfunction "PCIe_TX_N_124")
 				(pintype "output+no_connect")
@@ -20880,10 +20974,10 @@
 		)
 		(net
 			(code "244")
-			(name "unconnected-(CM1B-PCIe_TX_P-Pad122)")
+			(name "unconnected-(CM2-PCIe_TX_P-Pad122)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "122")
 				(pinfunction "PCIe_TX_P_122")
 				(pintype "output+no_connect")
@@ -20891,10 +20985,10 @@
 		)
 		(net
 			(code "245")
-			(name "unconnected-(CM1B-PCIe_nRST-Pad109)")
+			(name "unconnected-(CM2-PCIe_nRST-Pad109)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "109")
 				(pinfunction "PCIe_nRST_109")
 				(pintype "bidirectional+no_connect")
@@ -20902,10 +20996,10 @@
 		)
 		(net
 			(code "246")
-			(name "unconnected-(CM1B-Reserved-Pad104)")
+			(name "unconnected-(CM2-Reserved-Pad104)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "104")
 				(pinfunction "Reserved_104")
 				(pintype "passive+no_connect")
@@ -20913,10 +21007,10 @@
 		)
 		(net
 			(code "247")
-			(name "unconnected-(CM1B-Reserved-Pad106)")
+			(name "unconnected-(CM2-Reserved-Pad106)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "106")
 				(pinfunction "Reserved_106")
 				(pintype "passive+no_connect")
@@ -20924,10 +21018,10 @@
 		)
 		(net
 			(code "248")
-			(name "unconnected-(CM1B-VDAC_COMP-Pad111)")
+			(name "unconnected-(CM2-VDAC_COMP-Pad111)")
 			(class "Default")
 			(node
-				(ref "CM1")
+				(ref "CM2")
 				(pin "111")
 				(pinfunction "VDAC_COMP_111")
 				(pintype "passive+no_connect")

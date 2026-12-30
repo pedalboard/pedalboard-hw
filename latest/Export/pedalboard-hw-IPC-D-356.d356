@@ -60,7 +60,7 @@ P  NNAMEM001G /Power?Supply/fused
 P  NNAMEM001H /Power?Supply/polarity_checked                                    
 P  NNAMEM001I /Power?Supply/switch                                              
 P  NNAMEM001J /Power?Supply/unfused                                             
-P  NNAMEM001K Net-(CM1B-USB_OTG_ID)                                             
+P  NNAMEM001K Net-(CM2-USB_OTG_ID)                                              
 P  NNAMEM001L Net-(J10-Shield)                                                  
 P  NNAMEM001M Net-(J25-Pin_1)                                                   
 P  NNAMEM001N Net-(J25-Pin_2)                                                   
@@ -80,112 +80,112 @@ P  NNAMEM0020 Net-(U9-SDA{slash}SMBDATA{slash}NON_REM1)
 P  NNAMEM0021 Net-(U9-SUSP_IND{slash}LOCAL_PWR{slash}NON_REM0)                  
 P  NNAMEM0022 Net-(U9-XTALIN{slash}CLKIN)                                       
 P  NNAMEM0023 Net-(U9-XTALOUT)                                                  
-P  NNAMEM0024 unconnected-(CM1A-+1.8v_(Output)-Pad88)                           
-P  NNAMEM0025 unconnected-(CM1A-+1.8v_(Output)-Pad90)                           
-P  NNAMEM0026 unconnected-(CM1A-AnalogIP0-Pad96)                                
-P  NNAMEM0027 unconnected-(CM1A-AnalogIP1-Pad94)                                
-P  NNAMEM0028 unconnected-(CM1A-BT_nDisable-Pad91)                              
-P  NNAMEM0029 unconnected-(CM1A-Camera_GPIO-Pad97)                              
-P  NNAMEM002A unconnected-(CM1A-EEPROM_nWP-Pad20)                               
-P  NNAMEM002B unconnected-(CM1A-Ethernet_Pair0_N-Pad10)                         
-P  NNAMEM002C unconnected-(CM1A-Ethernet_Pair0_P-Pad12)                         
-P  NNAMEM002D unconnected-(CM1A-Ethernet_Pair1_N-Pad6)                          
-P  NNAMEM002E unconnected-(CM1A-Ethernet_Pair1_P-Pad4)                          
-P  NNAMEM002F unconnected-(CM1A-Ethernet_Pair2_N-Pad9)                          
-P  NNAMEM002G unconnected-(CM1A-Ethernet_Pair2_P-Pad11)                         
-P  NNAMEM002H unconnected-(CM1A-Ethernet_Pair3_N-Pad5)                          
-P  NNAMEM002I unconnected-(CM1A-Ethernet_Pair3_P-Pad3)                          
-P  NNAMEM002J unconnected-(CM1A-Ethernet_SYNC_IN(1.8v)-Pad16)                   
-P  NNAMEM002K unconnected-(CM1A-Ethernet_SYNC_OUT(1.8v)-Pad18)                  
-P  NNAMEM002L unconnected-(CM1A-Ethernet_nLED1(3.3v)-Pad19)                     
-P  NNAMEM002M unconnected-(CM1A-Ethernet_nLED2(3.3v)-Pad17)                     
-P  NNAMEM002N unconnected-(CM1A-Ethernet_nLED3(3.3v)-Pad15)                     
-P  NNAMEM002O unconnected-(CM1A-Global_EN-Pad99)                                
-P  NNAMEM002P unconnected-(CM1A-RUN_PG-Pad92)                                   
-P  NNAMEM002Q unconnected-(CM1A-Reserved-Pad76)                                 
-P  NNAMEM002R unconnected-(CM1A-SCL0-Pad80)                                     
-P  NNAMEM002S unconnected-(CM1A-SDA0-Pad82)                                     
-P  NNAMEM002T unconnected-(CM1A-SD_CLK-Pad57)                                   
-P  NNAMEM002U unconnected-(CM1A-SD_CMD-Pad62)                                   
-P  NNAMEM002V unconnected-(CM1A-SD_DAT0-Pad63)                                  
-P  NNAMEM002W unconnected-(CM1A-SD_DAT1-Pad67)                                  
-P  NNAMEM002X unconnected-(CM1A-SD_DAT2-Pad69)                                  
-P  NNAMEM002Y unconnected-(CM1A-SD_DAT3-Pad61)                                  
-P  NNAMEM002Z unconnected-(CM1A-SD_DAT4-Pad68)                                  
-P  NNAMEM0030 unconnected-(CM1A-SD_DAT5-Pad64)                                  
-P  NNAMEM0031 unconnected-(CM1A-SD_DAT6-Pad72)                                  
-P  NNAMEM0032 unconnected-(CM1A-SD_DAT7-Pad70)                                  
-P  NNAMEM0033 unconnected-(CM1A-SD_PWR_ON-Pad75)                                
-P  NNAMEM0034 unconnected-(CM1A-SD_VDD_Override-Pad73)                          
-P  NNAMEM0035 unconnected-(CM1A-WiFi_nDisable-Pad89)                            
-P  NNAMEM0036 unconnected-(CM1A-nRPIBOOT-Pad93)                                 
-P  NNAMEM0037 unconnected-(CM1B-CAM0_C_N-Pad140)                                
-P  NNAMEM0038 unconnected-(CM1B-CAM0_C_P-Pad142)                                
-P  NNAMEM0039 unconnected-(CM1B-CAM0_D0_N-Pad128)                               
-P  NNAMEM003A unconnected-(CM1B-CAM0_D0_P-Pad130)                               
-P  NNAMEM003B unconnected-(CM1B-CAM0_D1_N-Pad134)                               
-P  NNAMEM003C unconnected-(CM1B-CAM0_D1_P-Pad136)                               
-P  NNAMEM003D unconnected-(CM1B-CAM1_C_N-Pad127)                                
-P  NNAMEM003E unconnected-(CM1B-CAM1_C_P-Pad129)                                
-P  NNAMEM003F unconnected-(CM1B-CAM1_D0_N-Pad115)                               
-P  NNAMEM003G unconnected-(CM1B-CAM1_D0_P-Pad117)                               
-P  NNAMEM003H unconnected-(CM1B-CAM1_D1_N-Pad121)                               
-P  NNAMEM003I unconnected-(CM1B-CAM1_D1_P-Pad123)                               
-P  NNAMEM003J unconnected-(CM1B-CAM1_D2_N-Pad133)                               
-P  NNAMEM003K unconnected-(CM1B-CAM1_D2_P-Pad135)                               
-P  NNAMEM003L unconnected-(CM1B-CAM1_D3_N-Pad139)                               
-P  NNAMEM003M unconnected-(CM1B-CAM1_D3_P-Pad141)                               
-P  NNAMEM003N unconnected-(CM1B-DSI0_C_N-Pad169)                                
-P  NNAMEM003O unconnected-(CM1B-DSI0_C_P-Pad171)                                
-P  NNAMEM003P unconnected-(CM1B-DSI0_D0_N-Pad157)                               
-P  NNAMEM003Q unconnected-(CM1B-DSI0_D0_P-Pad159)                               
-P  NNAMEM003R unconnected-(CM1B-DSI0_D1_N-Pad163)                               
-P  NNAMEM003S unconnected-(CM1B-DSI0_D1_P-Pad165)                               
-P  NNAMEM003T unconnected-(CM1B-DSI1_C_N-Pad187)                                
-P  NNAMEM003U unconnected-(CM1B-DSI1_C_P-Pad189)                                
-P  NNAMEM003V unconnected-(CM1B-DSI1_D0_N-Pad175)                               
-P  NNAMEM003W unconnected-(CM1B-DSI1_D0_P-Pad177)                               
-P  NNAMEM003X unconnected-(CM1B-DSI1_D1_N-Pad181)                               
-P  NNAMEM003Y unconnected-(CM1B-DSI1_D1_P-Pad183)                               
-P  NNAMEM003Z unconnected-(CM1B-DSI1_D2_N-Pad193)                               
-P  NNAMEM0040 unconnected-(CM1B-DSI1_D2_P-Pad195)                               
-P  NNAMEM0041 unconnected-(CM1B-DSI1_D3_N-Pad194)                               
-P  NNAMEM0042 unconnected-(CM1B-DSI1_D3_P-Pad196)                               
-P  NNAMEM0043 unconnected-(CM1B-HDMI0_CEC-Pad151)                               
-P  NNAMEM0044 unconnected-(CM1B-HDMI0_CLK_N-Pad190)                             
-P  NNAMEM0045 unconnected-(CM1B-HDMI0_CLK_P-Pad188)                             
-P  NNAMEM0046 unconnected-(CM1B-HDMI0_HOTPLUG-Pad153)                           
-P  NNAMEM0047 unconnected-(CM1B-HDMI0_SCL-Pad200)                               
-P  NNAMEM0048 unconnected-(CM1B-HDMI0_SDA-Pad199)                               
-P  NNAMEM0049 unconnected-(CM1B-HDMI0_TX0_N-Pad184)                             
-P  NNAMEM004A unconnected-(CM1B-HDMI0_TX0_P-Pad182)                             
-P  NNAMEM004B unconnected-(CM1B-HDMI0_TX1_N-Pad178)                             
-P  NNAMEM004C unconnected-(CM1B-HDMI0_TX1_P-Pad176)                             
-P  NNAMEM004D unconnected-(CM1B-HDMI0_TX2_N-Pad172)                             
-P  NNAMEM004E unconnected-(CM1B-HDMI0_TX2_P-Pad170)                             
-P  NNAMEM004F unconnected-(CM1B-HDMI1_CEC-Pad149)                               
-P  NNAMEM004G unconnected-(CM1B-HDMI1_CLK_N-Pad166)                             
-P  NNAMEM004H unconnected-(CM1B-HDMI1_CLK_P-Pad164)                             
-P  NNAMEM004I unconnected-(CM1B-HDMI1_HOTPLUG-Pad143)                           
-P  NNAMEM004J unconnected-(CM1B-HDMI1_SCL-Pad147)                               
-P  NNAMEM004K unconnected-(CM1B-HDMI1_SDA-Pad145)                               
-P  NNAMEM004L unconnected-(CM1B-HDMI1_TX0_N-Pad160)                             
-P  NNAMEM004M unconnected-(CM1B-HDMI1_TX0_P-Pad158)                             
-P  NNAMEM004N unconnected-(CM1B-HDMI1_TX1_N-Pad154)                             
-P  NNAMEM004O unconnected-(CM1B-HDMI1_TX1_P-Pad152)                             
-P  NNAMEM004P unconnected-(CM1B-HDMI1_TX2_N-Pad148)                             
-P  NNAMEM004Q unconnected-(CM1B-HDMI1_TX2_P-Pad146)                             
-P  NNAMEM004R unconnected-(CM1B-PCIe_CLK_N-Pad112)                              
-P  NNAMEM004S unconnected-(CM1B-PCIe_CLK_P-Pad110)                              
-P  NNAMEM004T unconnected-(CM1B-PCIe_CLK_nREQ-Pad102)                           
-P  NNAMEM004U unconnected-(CM1B-PCIe_RX_N-Pad118)                               
-P  NNAMEM004V unconnected-(CM1B-PCIe_RX_P-Pad116)                               
-P  NNAMEM004W unconnected-(CM1B-PCIe_TX_N-Pad124)                               
-P  NNAMEM004X unconnected-(CM1B-PCIe_TX_P-Pad122)                               
-P  NNAMEM004Y unconnected-(CM1B-PCIe_nRST-Pad109)                               
-P  NNAMEM004Z unconnected-(CM1B-Reserved-Pad104)                                
-P  NNAMEM0050 unconnected-(CM1B-Reserved-Pad106)                                
-P  NNAMEM0051 unconnected-(CM1B-VDAC_COMP-Pad111)                               
+P  NNAMEM0024 unconnected-(CM1-+1.8v_(Output)-Pad88)                            
+P  NNAMEM0025 unconnected-(CM1-+1.8v_(Output)-Pad90)                            
+P  NNAMEM0026 unconnected-(CM1-AnalogIP0-Pad96)                                 
+P  NNAMEM0027 unconnected-(CM1-AnalogIP1-Pad94)                                 
+P  NNAMEM0028 unconnected-(CM1-BT_nDisable-Pad91)                               
+P  NNAMEM0029 unconnected-(CM1-Camera_GPIO-Pad97)                               
+P  NNAMEM002A unconnected-(CM1-EEPROM_nWP-Pad20)                                
+P  NNAMEM002B unconnected-(CM1-Ethernet_Pair0_N-Pad10)                          
+P  NNAMEM002C unconnected-(CM1-Ethernet_Pair0_P-Pad12)                          
+P  NNAMEM002D unconnected-(CM1-Ethernet_Pair1_N-Pad6)                           
+P  NNAMEM002E unconnected-(CM1-Ethernet_Pair1_P-Pad4)                           
+P  NNAMEM002F unconnected-(CM1-Ethernet_Pair2_N-Pad9)                           
+P  NNAMEM002G unconnected-(CM1-Ethernet_Pair2_P-Pad11)                          
+P  NNAMEM002H unconnected-(CM1-Ethernet_Pair3_N-Pad5)                           
+P  NNAMEM002I unconnected-(CM1-Ethernet_Pair3_P-Pad3)                           
+P  NNAMEM002J unconnected-(CM1-Ethernet_SYNC_IN(1.8v)-Pad16)                    
+P  NNAMEM002K unconnected-(CM1-Ethernet_SYNC_OUT(1.8v)-Pad18)                   
+P  NNAMEM002L unconnected-(CM1-Ethernet_nLED1(3.3v)-Pad19)                      
+P  NNAMEM002M unconnected-(CM1-Ethernet_nLED2(3.3v)-Pad17)                      
+P  NNAMEM002N unconnected-(CM1-Ethernet_nLED3(3.3v)-Pad15)                      
+P  NNAMEM002O unconnected-(CM1-Global_EN-Pad99)                                 
+P  NNAMEM002P unconnected-(CM1-RUN_PG-Pad92)                                    
+P  NNAMEM002Q unconnected-(CM1-Reserved-Pad76)                                  
+P  NNAMEM002R unconnected-(CM1-SCL0-Pad80)                                      
+P  NNAMEM002S unconnected-(CM1-SDA0-Pad82)                                      
+P  NNAMEM002T unconnected-(CM1-SD_CLK-Pad57)                                    
+P  NNAMEM002U unconnected-(CM1-SD_CMD-Pad62)                                    
+P  NNAMEM002V unconnected-(CM1-SD_DAT0-Pad63)                                   
+P  NNAMEM002W unconnected-(CM1-SD_DAT1-Pad67)                                   
+P  NNAMEM002X unconnected-(CM1-SD_DAT2-Pad69)                                   
+P  NNAMEM002Y unconnected-(CM1-SD_DAT3-Pad61)                                   
+P  NNAMEM002Z unconnected-(CM1-SD_DAT4-Pad68)                                   
+P  NNAMEM0030 unconnected-(CM1-SD_DAT5-Pad64)                                   
+P  NNAMEM0031 unconnected-(CM1-SD_DAT6-Pad72)                                   
+P  NNAMEM0032 unconnected-(CM1-SD_DAT7-Pad70)                                   
+P  NNAMEM0033 unconnected-(CM1-SD_PWR_ON-Pad75)                                 
+P  NNAMEM0034 unconnected-(CM1-SD_VDD_Override-Pad73)                           
+P  NNAMEM0035 unconnected-(CM1-WiFi_nDisable-Pad89)                             
+P  NNAMEM0036 unconnected-(CM1-nRPIBOOT-Pad93)                                  
+P  NNAMEM0037 unconnected-(CM2-CAM0_C_N-Pad140)                                 
+P  NNAMEM0038 unconnected-(CM2-CAM0_C_P-Pad142)                                 
+P  NNAMEM0039 unconnected-(CM2-CAM0_D0_N-Pad128)                                
+P  NNAMEM003A unconnected-(CM2-CAM0_D0_P-Pad130)                                
+P  NNAMEM003B unconnected-(CM2-CAM0_D1_N-Pad134)                                
+P  NNAMEM003C unconnected-(CM2-CAM0_D1_P-Pad136)                                
+P  NNAMEM003D unconnected-(CM2-CAM1_C_N-Pad127)                                 
+P  NNAMEM003E unconnected-(CM2-CAM1_C_P-Pad129)                                 
+P  NNAMEM003F unconnected-(CM2-CAM1_D0_N-Pad115)                                
+P  NNAMEM003G unconnected-(CM2-CAM1_D0_P-Pad117)                                
+P  NNAMEM003H unconnected-(CM2-CAM1_D1_N-Pad121)                                
+P  NNAMEM003I unconnected-(CM2-CAM1_D1_P-Pad123)                                
+P  NNAMEM003J unconnected-(CM2-CAM1_D2_N-Pad133)                                
+P  NNAMEM003K unconnected-(CM2-CAM1_D2_P-Pad135)                                
+P  NNAMEM003L unconnected-(CM2-CAM1_D3_N-Pad139)                                
+P  NNAMEM003M unconnected-(CM2-CAM1_D3_P-Pad141)                                
+P  NNAMEM003N unconnected-(CM2-DSI0_C_N-Pad169)                                 
+P  NNAMEM003O unconnected-(CM2-DSI0_C_P-Pad171)                                 
+P  NNAMEM003P unconnected-(CM2-DSI0_D0_N-Pad157)                                
+P  NNAMEM003Q unconnected-(CM2-DSI0_D0_P-Pad159)                                
+P  NNAMEM003R unconnected-(CM2-DSI0_D1_N-Pad163)                                
+P  NNAMEM003S unconnected-(CM2-DSI0_D1_P-Pad165)                                
+P  NNAMEM003T unconnected-(CM2-DSI1_C_N-Pad187)                                 
+P  NNAMEM003U unconnected-(CM2-DSI1_C_P-Pad189)                                 
+P  NNAMEM003V unconnected-(CM2-DSI1_D0_N-Pad175)                                
+P  NNAMEM003W unconnected-(CM2-DSI1_D0_P-Pad177)                                
+P  NNAMEM003X unconnected-(CM2-DSI1_D1_N-Pad181)                                
+P  NNAMEM003Y unconnected-(CM2-DSI1_D1_P-Pad183)                                
+P  NNAMEM003Z unconnected-(CM2-DSI1_D2_N-Pad193)                                
+P  NNAMEM0040 unconnected-(CM2-DSI1_D2_P-Pad195)                                
+P  NNAMEM0041 unconnected-(CM2-DSI1_D3_N-Pad194)                                
+P  NNAMEM0042 unconnected-(CM2-DSI1_D3_P-Pad196)                                
+P  NNAMEM0043 unconnected-(CM2-HDMI0_CEC-Pad151)                                
+P  NNAMEM0044 unconnected-(CM2-HDMI0_CLK_N-Pad190)                              
+P  NNAMEM0045 unconnected-(CM2-HDMI0_CLK_P-Pad188)                              
+P  NNAMEM0046 unconnected-(CM2-HDMI0_HOTPLUG-Pad153)                            
+P  NNAMEM0047 unconnected-(CM2-HDMI0_SCL-Pad200)                                
+P  NNAMEM0048 unconnected-(CM2-HDMI0_SDA-Pad199)                                
+P  NNAMEM0049 unconnected-(CM2-HDMI0_TX0_N-Pad184)                              
+P  NNAMEM004A unconnected-(CM2-HDMI0_TX0_P-Pad182)                              
+P  NNAMEM004B unconnected-(CM2-HDMI0_TX1_N-Pad178)                              
+P  NNAMEM004C unconnected-(CM2-HDMI0_TX1_P-Pad176)                              
+P  NNAMEM004D unconnected-(CM2-HDMI0_TX2_N-Pad172)                              
+P  NNAMEM004E unconnected-(CM2-HDMI0_TX2_P-Pad170)                              
+P  NNAMEM004F unconnected-(CM2-HDMI1_CEC-Pad149)                                
+P  NNAMEM004G unconnected-(CM2-HDMI1_CLK_N-Pad166)                              
+P  NNAMEM004H unconnected-(CM2-HDMI1_CLK_P-Pad164)                              
+P  NNAMEM004I unconnected-(CM2-HDMI1_HOTPLUG-Pad143)                            
+P  NNAMEM004J unconnected-(CM2-HDMI1_SCL-Pad147)                                
+P  NNAMEM004K unconnected-(CM2-HDMI1_SDA-Pad145)                                
+P  NNAMEM004L unconnected-(CM2-HDMI1_TX0_N-Pad160)                              
+P  NNAMEM004M unconnected-(CM2-HDMI1_TX0_P-Pad158)                              
+P  NNAMEM004N unconnected-(CM2-HDMI1_TX1_N-Pad154)                              
+P  NNAMEM004O unconnected-(CM2-HDMI1_TX1_P-Pad152)                              
+P  NNAMEM004P unconnected-(CM2-HDMI1_TX2_N-Pad148)                              
+P  NNAMEM004Q unconnected-(CM2-HDMI1_TX2_P-Pad146)                              
+P  NNAMEM004R unconnected-(CM2-PCIe_CLK_N-Pad112)                               
+P  NNAMEM004S unconnected-(CM2-PCIe_CLK_P-Pad110)                               
+P  NNAMEM004T unconnected-(CM2-PCIe_CLK_nREQ-Pad102)                            
+P  NNAMEM004U unconnected-(CM2-PCIe_RX_N-Pad118)                                
+P  NNAMEM004V unconnected-(CM2-PCIe_RX_P-Pad116)                                
+P  NNAMEM004W unconnected-(CM2-PCIe_TX_N-Pad124)                                
+P  NNAMEM004X unconnected-(CM2-PCIe_TX_P-Pad122)                                
+P  NNAMEM004Y unconnected-(CM2-PCIe_nRST-Pad109)                                
+P  NNAMEM004Z unconnected-(CM2-Reserved-Pad104)                                 
+P  NNAMEM0050 unconnected-(CM2-Reserved-Pad106)                                 
+P  NNAMEM0051 unconnected-(CM2-VDAC_COMP-Pad111)                                
 P  NNAMEM0052 unconnected-(J18-PadSN)                                           
 P  NNAMEM0053 unconnected-(J19-PadRN)                                           
 P  NNAMEM0054 unconnected-(J19-PadTN)                                           
@@ -302,13 +302,13 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 327+5VP             C38   -1          A01X+020702Y+030729X0394Y0571R180 S2      
 327+5VP             C27   -1          A01X+042588Y+032104X0394Y0571R180 S2      
 327+5VP             R12   -1          A01X+053506Y+032658X0404Y0551R270 S2      
-327+5VP             J28   -2          A01X+047163Y+030785X0394Y2165R270 S2      
 327+5VP             CM1   -77         A01X+028738Y+020234X0079Y0276R270 S2      
 327+5VP             CM1   -79         A01X+028738Y+020391X0079Y0276R270 S2      
 327+5VP             CM1   -81         A01X+028738Y+020549X0079Y0276R270 S2      
 327+5VP             CM1   -83         A01X+028738Y+020706X0079Y0276R270 S2      
 327+5VP             CM1   -85         A01X+028738Y+020864X0079Y0276R270 S2      
 327+5VP             CM1   -87         A01X+028738Y+021021X0079Y0276R270 S2      
+327+5VP             J28   -2          A01X+047163Y+030785X0394Y2165R270 S2      
 327+5VP             U1    -5          A01X+048261Y+034703X0404Y0138R000 S2      
 327+5VP             L5    -2          A01X+057832Y+031016X0925Y2008R090 S2      
 317+5VP             J27   -2    D0394PA00X+039254Y+024653X0669Y0669R180 S0      
@@ -338,10 +338,10 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 327/AUDIO/CM4_3V    U8    -1          A01X+015852Y+028695X0571Y0118R180 S2      
 327/AUDIO/CM4_3V    R16   -2          A01X+035840Y+021340X0404Y0551R270 S2      
 327/AUDIO/CM4_3V    C46   -1          A01X+013569Y+027832X0394Y0571R180 S2      
-327/AUDIO/CM4_3V    C47   -1          A01X+014577Y+031695X0394Y0571R090 S2      
 327/AUDIO/CM4_3V    CM1   -78         A01X+027525Y+020234X0079Y0276R270 S2      
 327/AUDIO/CM4_3V    CM1   -84         A01X+027525Y+020706X0079Y0276R270 S2      
 327/AUDIO/CM4_3V    CM1   -86         A01X+027525Y+020864X0079Y0276R270 S2      
+327/AUDIO/CM4_3V    C47   -1          A01X+014577Y+031695X0394Y0571R090 S2      
 327/AUDIO/CM4_3V    R17   -2          A01X+033537Y+021321X0404Y0551R270 S2      
 327/AUDIO/CM4_3V    U7    -5          A01X+032843Y+021178X0404Y0138R000 S2      
 317/AUDIO/CM4_3V    J27   -1    D0394PA00X+040254Y+024653X0669Y0669R180 S0      
@@ -634,6 +634,36 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 317GND              U6    -9    D0118PA00X+054947Y+034624X0197Y0000R090 S3      
 327GND              C18   -2          A01X+029904Y+031929X0394Y0571R180 S2      
 327GND              C41   -2          A01X+008488Y+042133X0394Y0571R270 S2      
+327GND              CM2   -107        A01X+015384Y+014722X0079Y0276R270 S2      
+327GND              CM2   -108        A01X+014171Y+014722X0079Y0276R270 S2      
+327GND              CM2   -113        A01X+015384Y+015195X0079Y0276R270 S2      
+327GND              CM2   -114        A01X+014171Y+015195X0079Y0276R270 S2      
+327GND              CM2   -119        A01X+015384Y+015667X0079Y0276R270 S2      
+327GND              CM2   -120        A01X+014171Y+015667X0079Y0276R270 S2      
+327GND              CM2   -125        A01X+015384Y+016140X0079Y0276R270 S2      
+327GND              CM2   -126        A01X+014171Y+016140X0079Y0276R270 S2      
+327GND              CM2   -131        A01X+015384Y+016612X0079Y0276R270 S2      
+327GND              CM2   -132        A01X+014171Y+016612X0079Y0276R270 S2      
+327GND              CM2   -137        A01X+015384Y+017084X0079Y0276R270 S2      
+327GND              CM2   -138        A01X+014171Y+017084X0079Y0276R270 S2      
+327GND              CM2   -144        A01X+014171Y+017557X0079Y0276R270 S2      
+327GND              CM2   -150        A01X+014171Y+018029X0079Y0276R270 S2      
+327GND              CM2   -155        A01X+015384Y+018502X0079Y0276R270 S2      
+327GND              CM2   -156        A01X+014171Y+018502X0079Y0276R270 S2      
+327GND              CM2   -161        A01X+015384Y+018974X0079Y0276R270 S2      
+327GND              CM2   -162        A01X+014171Y+018974X0079Y0276R270 S2      
+327GND              CM2   -167        A01X+015384Y+019447X0079Y0276R270 S2      
+327GND              CM2   -168        A01X+014171Y+019447X0079Y0276R270 S2      
+327GND              CM2   -173        A01X+015384Y+019919X0079Y0276R270 S2      
+327GND              CM2   -174        A01X+014171Y+019919X0079Y0276R270 S2      
+327GND              CM2   -179        A01X+015384Y+020391X0079Y0276R270 S2      
+327GND              CM2   -180        A01X+014171Y+020391X0079Y0276R270 S2      
+327GND              CM2   -185        A01X+015384Y+020864X0079Y0276R270 S2      
+327GND              CM2   -186        A01X+014171Y+020864X0079Y0276R270 S2      
+327GND              CM2   -191        A01X+015384Y+021336X0079Y0276R270 S2      
+327GND              CM2   -192        A01X+014171Y+021336X0079Y0276R270 S2      
+327GND              CM2   -197        A01X+015384Y+021809X0079Y0276R270 S2      
+327GND              CM2   -198        A01X+014171Y+021809X0079Y0276R270 S2      
 327GND              C19   -2          A01X+033600Y+030451X0394Y0571R090 S2      
 327GND              U10   -2          A01X+021688Y+030701X0522Y0236R270 S2      
 327GND              R27   -2          A01X+017168Y+032683X0404Y0551R000 S2      
@@ -674,11 +704,6 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 317GND              J10   -4    D0374PA00X+011053Y+039073X0630Y0000R180 S0      
 327GND              C17   -2          A01X+032769Y+036399X0394Y0571R180 S2      
 327GND              C22   -2          A01X+037104Y+031341X0394Y0571R180 S2      
-327GND              J28   -1          A01X+047163Y+029998X0394Y2165R270 S2      
-327GND              SW10  -2          A01X+061021Y+003738X0787Y0709R000 S2      
-327GND              SW10  -2          A01X+066533Y+003738X0787Y0709R000 S2      
-327GND              U4    -4          A01X+032834Y+029506X0630Y0236R270 S2      
-327GND              C47   -2          A01X+014577Y+030947X0394Y0571R090 S2      
 327GND              CM1   -1          A01X+028738Y+014250X0079Y0276R270 S2      
 327GND              CM1   -2          A01X+027525Y+014250X0079Y0276R270 S2      
 327GND              CM1   -7          A01X+028738Y+014722X0079Y0276R270 S2      
@@ -700,36 +725,11 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 327GND              CM1   -71         A01X+028738Y+019762X0079Y0276R270 S2      
 327GND              CM1   -74         A01X+027525Y+019919X0079Y0276R270 S2      
 327GND              CM1   -98         A01X+027525Y+021809X0079Y0276R270 S2      
-327GND              CM1   -107        A01X+015384Y+014722X0079Y0276R270 S2      
-327GND              CM1   -108        A01X+014171Y+014722X0079Y0276R270 S2      
-327GND              CM1   -113        A01X+015384Y+015195X0079Y0276R270 S2      
-327GND              CM1   -114        A01X+014171Y+015195X0079Y0276R270 S2      
-327GND              CM1   -119        A01X+015384Y+015667X0079Y0276R270 S2      
-327GND              CM1   -120        A01X+014171Y+015667X0079Y0276R270 S2      
-327GND              CM1   -125        A01X+015384Y+016140X0079Y0276R270 S2      
-327GND              CM1   -126        A01X+014171Y+016140X0079Y0276R270 S2      
-327GND              CM1   -131        A01X+015384Y+016612X0079Y0276R270 S2      
-327GND              CM1   -132        A01X+014171Y+016612X0079Y0276R270 S2      
-327GND              CM1   -137        A01X+015384Y+017084X0079Y0276R270 S2      
-327GND              CM1   -138        A01X+014171Y+017084X0079Y0276R270 S2      
-327GND              CM1   -144        A01X+014171Y+017557X0079Y0276R270 S2      
-327GND              CM1   -150        A01X+014171Y+018029X0079Y0276R270 S2      
-327GND              CM1   -155        A01X+015384Y+018502X0079Y0276R270 S2      
-327GND              CM1   -156        A01X+014171Y+018502X0079Y0276R270 S2      
-327GND              CM1   -161        A01X+015384Y+018974X0079Y0276R270 S2      
-327GND              CM1   -162        A01X+014171Y+018974X0079Y0276R270 S2      
-327GND              CM1   -167        A01X+015384Y+019447X0079Y0276R270 S2      
-327GND              CM1   -168        A01X+014171Y+019447X0079Y0276R270 S2      
-327GND              CM1   -173        A01X+015384Y+019919X0079Y0276R270 S2      
-327GND              CM1   -174        A01X+014171Y+019919X0079Y0276R270 S2      
-327GND              CM1   -179        A01X+015384Y+020391X0079Y0276R270 S2      
-327GND              CM1   -180        A01X+014171Y+020391X0079Y0276R270 S2      
-327GND              CM1   -185        A01X+015384Y+020864X0079Y0276R270 S2      
-327GND              CM1   -186        A01X+014171Y+020864X0079Y0276R270 S2      
-327GND              CM1   -191        A01X+015384Y+021336X0079Y0276R270 S2      
-327GND              CM1   -192        A01X+014171Y+021336X0079Y0276R270 S2      
-327GND              CM1   -197        A01X+015384Y+021809X0079Y0276R270 S2      
-327GND              CM1   -198        A01X+014171Y+021809X0079Y0276R270 S2      
+327GND              J28   -1          A01X+047163Y+029998X0394Y2165R270 S2      
+327GND              SW10  -2          A01X+061021Y+003738X0787Y0709R000 S2      
+327GND              SW10  -2          A01X+066533Y+003738X0787Y0709R000 S2      
+327GND              U4    -4          A01X+032834Y+029506X0630Y0236R270 S2      
+327GND              C47   -2          A01X+014577Y+030947X0394Y0571R090 S2      
 327GND              SW7   -2          A01X+061021Y+024210X0787Y0709R000 S2      
 327GND              SW7   -2          A01X+066533Y+024210X0787Y0709R000 S2      
 327GND              C5    -2          A01X+054659Y+036742X0394Y0571R180 S2      
@@ -883,10 +883,10 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 317M000V            VIA        MD0157PA00X+025982Y+018856X0315Y0000R000 S3      
 327M000V            CM1   -58         A01X+027525Y+018659X0079Y0276R270 S2      
 317M000V            J27   -3    D0394PA00X+040254Y+023653X0669Y0669R180 S0      
+327M000W            CM2   -103        A01X+015384Y+014407X0079Y0276R270 S2      
 327M000W            U8    -4          A01X+015852Y+029285X0571Y0118R180 S2      
-327M000W            CM1   -103        A01X+015384Y+014407X0079Y0276R270 S2      
+327M000X            CM2   -105        A01X+015384Y+014565X0079Y0276R270 S2      
 327M000X            U8    -3          A01X+015852Y+029088X0571Y0118R180 S2      
-327M000X            CM1   -105        A01X+015384Y+014565X0079Y0276R270 S2      
 327M000Y            J9    -2          A01X+001744Y+029594X0650Y0157R000 S2      
 327M000Y            U8    -8          A01X+014159Y+029088X0571Y0118R180 S2      
 327M000Y            U11   -5          A01X+002925Y+029545X0118Y0217R270 S2      
@@ -966,8 +966,8 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 327M001J            F1    -1          A01X+059135Y+040663X0443Y1339R180 S2      
 327M001K            R23   -1          A01X+010828Y+028258X0404Y0551R090 S2      
 327M001K            R22   -1          A01X+010147Y+028259X0404Y0551R180 S2      
+327M001K            CM2   -101        A01X+015384Y+014250X0079Y0276R270 S2      
 327M001K            U8    -2          A01X+015852Y+028891X0571Y0118R180 S2      
-327M001K            CM1   -101        A01X+015384Y+014250X0079Y0276R270 S2      
 327M001L            C51   -1          A01X+015628Y+039053X0394Y0571R090 S2      
 317M001L            J10   -SH   D0906PA00X+015017Y+040140X1181Y0000R180 S0      
 317M001L            J10   -SH   D0906PA00X+009844Y+040140X1181Y0000R180 S0      
@@ -1079,73 +1079,73 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 327M0034            CM1   -73         A01X+028738Y+019919X0079Y0276R270 S2      
 327M0035            CM1   -89         A01X+028738Y+021179X0079Y0276R270 S2      
 327M0036            CM1   -93         A01X+028738Y+021494X0079Y0276R270 S2      
-327M0037            CM1   -140        A01X+014171Y+017242X0079Y0276R270 S2      
-327M0038            CM1   -142        A01X+014171Y+017399X0079Y0276R270 S2      
-327M0039            CM1   -128        A01X+014171Y+016297X0079Y0276R270 S2      
-327M003A            CM1   -130        A01X+014171Y+016454X0079Y0276R270 S2      
-327M003B            CM1   -134        A01X+014171Y+016769X0079Y0276R270 S2      
-327M003C            CM1   -136        A01X+014171Y+016927X0079Y0276R270 S2      
-327M003D            CM1   -127        A01X+015384Y+016297X0079Y0276R270 S2      
-327M003E            CM1   -129        A01X+015384Y+016454X0079Y0276R270 S2      
-327M003F            CM1   -115        A01X+015384Y+015352X0079Y0276R270 S2      
-327M003G            CM1   -117        A01X+015384Y+015510X0079Y0276R270 S2      
-327M003H            CM1   -121        A01X+015384Y+015825X0079Y0276R270 S2      
-327M003I            CM1   -123        A01X+015384Y+015982X0079Y0276R270 S2      
-327M003J            CM1   -133        A01X+015384Y+016769X0079Y0276R270 S2      
-327M003K            CM1   -135        A01X+015384Y+016927X0079Y0276R270 S2      
-327M003L            CM1   -139        A01X+015384Y+017242X0079Y0276R270 S2      
-327M003M            CM1   -141        A01X+015384Y+017399X0079Y0276R270 S2      
-327M003N            CM1   -169        A01X+015384Y+019604X0079Y0276R270 S2      
-327M003O            CM1   -171        A01X+015384Y+019762X0079Y0276R270 S2      
-327M003P            CM1   -157        A01X+015384Y+018659X0079Y0276R270 S2      
-327M003Q            CM1   -159        A01X+015384Y+018817X0079Y0276R270 S2      
-327M003R            CM1   -163        A01X+015384Y+019132X0079Y0276R270 S2      
-327M003S            CM1   -165        A01X+015384Y+019289X0079Y0276R270 S2      
-327M003T            CM1   -187        A01X+015384Y+021021X0079Y0276R270 S2      
-327M003U            CM1   -189        A01X+015384Y+021179X0079Y0276R270 S2      
-327M003V            CM1   -175        A01X+015384Y+020077X0079Y0276R270 S2      
-327M003W            CM1   -177        A01X+015384Y+020234X0079Y0276R270 S2      
-327M003X            CM1   -181        A01X+015384Y+020549X0079Y0276R270 S2      
-327M003Y            CM1   -183        A01X+015384Y+020706X0079Y0276R270 S2      
-327M003Z            CM1   -193        A01X+015384Y+021494X0079Y0276R270 S2      
-327M0040            CM1   -195        A01X+015384Y+021651X0079Y0276R270 S2      
-327M0041            CM1   -194        A01X+014171Y+021494X0079Y0276R270 S2      
-327M0042            CM1   -196        A01X+014171Y+021651X0079Y0276R270 S2      
-327M0043            CM1   -151        A01X+015384Y+018187X0079Y0276R270 S2      
-327M0044            CM1   -190        A01X+014171Y+021179X0079Y0276R270 S2      
-327M0045            CM1   -188        A01X+014171Y+021021X0079Y0276R270 S2      
-327M0046            CM1   -153        A01X+015384Y+018344X0079Y0276R270 S2      
-327M0047            CM1   -200        A01X+014171Y+021966X0079Y0276R270 S2      
-327M0048            CM1   -199        A01X+015384Y+021966X0079Y0276R270 S2      
-327M0049            CM1   -184        A01X+014171Y+020706X0079Y0276R270 S2      
-327M004A            CM1   -182        A01X+014171Y+020549X0079Y0276R270 S2      
-327M004B            CM1   -178        A01X+014171Y+020234X0079Y0276R270 S2      
-327M004C            CM1   -176        A01X+014171Y+020077X0079Y0276R270 S2      
-327M004D            CM1   -172        A01X+014171Y+019762X0079Y0276R270 S2      
-327M004E            CM1   -170        A01X+014171Y+019604X0079Y0276R270 S2      
-327M004F            CM1   -149        A01X+015384Y+018029X0079Y0276R270 S2      
-327M004G            CM1   -166        A01X+014171Y+019289X0079Y0276R270 S2      
-327M004H            CM1   -164        A01X+014171Y+019132X0079Y0276R270 S2      
-327M004I            CM1   -143        A01X+015384Y+017557X0079Y0276R270 S2      
-327M004J            CM1   -147        A01X+015384Y+017872X0079Y0276R270 S2      
-327M004K            CM1   -145        A01X+015384Y+017714X0079Y0276R270 S2      
-327M004L            CM1   -160        A01X+014171Y+018817X0079Y0276R270 S2      
-327M004M            CM1   -158        A01X+014171Y+018659X0079Y0276R270 S2      
-327M004N            CM1   -154        A01X+014171Y+018344X0079Y0276R270 S2      
-327M004O            CM1   -152        A01X+014171Y+018187X0079Y0276R270 S2      
-327M004P            CM1   -148        A01X+014171Y+017872X0079Y0276R270 S2      
-327M004Q            CM1   -146        A01X+014171Y+017714X0079Y0276R270 S2      
-327M004R            CM1   -112        A01X+014171Y+015037X0079Y0276R270 S2      
-327M004S            CM1   -110        A01X+014171Y+014880X0079Y0276R270 S2      
-327M004T            CM1   -102        A01X+014171Y+014250X0079Y0276R270 S2      
-327M004U            CM1   -118        A01X+014171Y+015510X0079Y0276R270 S2      
-327M004V            CM1   -116        A01X+014171Y+015352X0079Y0276R270 S2      
-327M004W            CM1   -124        A01X+014171Y+015982X0079Y0276R270 S2      
-327M004X            CM1   -122        A01X+014171Y+015825X0079Y0276R270 S2      
-327M004Y            CM1   -109        A01X+015384Y+014880X0079Y0276R270 S2      
-327M004Z            CM1   -104        A01X+014171Y+014407X0079Y0276R270 S2      
-327M0050            CM1   -106        A01X+014171Y+014565X0079Y0276R270 S2      
-327M0051            CM1   -111        A01X+015384Y+015037X0079Y0276R270 S2      
+327M0037            CM2   -140        A01X+014171Y+017242X0079Y0276R270 S2      
+327M0038            CM2   -142        A01X+014171Y+017399X0079Y0276R270 S2      
+327M0039            CM2   -128        A01X+014171Y+016297X0079Y0276R270 S2      
+327M003A            CM2   -130        A01X+014171Y+016454X0079Y0276R270 S2      
+327M003B            CM2   -134        A01X+014171Y+016769X0079Y0276R270 S2      
+327M003C            CM2   -136        A01X+014171Y+016927X0079Y0276R270 S2      
+327M003D            CM2   -127        A01X+015384Y+016297X0079Y0276R270 S2      
+327M003E            CM2   -129        A01X+015384Y+016454X0079Y0276R270 S2      
+327M003F            CM2   -115        A01X+015384Y+015352X0079Y0276R270 S2      
+327M003G            CM2   -117        A01X+015384Y+015510X0079Y0276R270 S2      
+327M003H            CM2   -121        A01X+015384Y+015825X0079Y0276R270 S2      
+327M003I            CM2   -123        A01X+015384Y+015982X0079Y0276R270 S2      
+327M003J            CM2   -133        A01X+015384Y+016769X0079Y0276R270 S2      
+327M003K            CM2   -135        A01X+015384Y+016927X0079Y0276R270 S2      
+327M003L            CM2   -139        A01X+015384Y+017242X0079Y0276R270 S2      
+327M003M            CM2   -141        A01X+015384Y+017399X0079Y0276R270 S2      
+327M003N            CM2   -169        A01X+015384Y+019604X0079Y0276R270 S2      
+327M003O            CM2   -171        A01X+015384Y+019762X0079Y0276R270 S2      
+327M003P            CM2   -157        A01X+015384Y+018659X0079Y0276R270 S2      
+327M003Q            CM2   -159        A01X+015384Y+018817X0079Y0276R270 S2      
+327M003R            CM2   -163        A01X+015384Y+019132X0079Y0276R270 S2      
+327M003S            CM2   -165        A01X+015384Y+019289X0079Y0276R270 S2      
+327M003T            CM2   -187        A01X+015384Y+021021X0079Y0276R270 S2      
+327M003U            CM2   -189        A01X+015384Y+021179X0079Y0276R270 S2      
+327M003V            CM2   -175        A01X+015384Y+020077X0079Y0276R270 S2      
+327M003W            CM2   -177        A01X+015384Y+020234X0079Y0276R270 S2      
+327M003X            CM2   -181        A01X+015384Y+020549X0079Y0276R270 S2      
+327M003Y            CM2   -183        A01X+015384Y+020706X0079Y0276R270 S2      
+327M003Z            CM2   -193        A01X+015384Y+021494X0079Y0276R270 S2      
+327M0040            CM2   -195        A01X+015384Y+021651X0079Y0276R270 S2      
+327M0041            CM2   -194        A01X+014171Y+021494X0079Y0276R270 S2      
+327M0042            CM2   -196        A01X+014171Y+021651X0079Y0276R270 S2      
+327M0043            CM2   -151        A01X+015384Y+018187X0079Y0276R270 S2      
+327M0044            CM2   -190        A01X+014171Y+021179X0079Y0276R270 S2      
+327M0045            CM2   -188        A01X+014171Y+021021X0079Y0276R270 S2      
+327M0046            CM2   -153        A01X+015384Y+018344X0079Y0276R270 S2      
+327M0047            CM2   -200        A01X+014171Y+021966X0079Y0276R270 S2      
+327M0048            CM2   -199        A01X+015384Y+021966X0079Y0276R270 S2      
+327M0049            CM2   -184        A01X+014171Y+020706X0079Y0276R270 S2      
+327M004A            CM2   -182        A01X+014171Y+020549X0079Y0276R270 S2      
+327M004B            CM2   -178        A01X+014171Y+020234X0079Y0276R270 S2      
+327M004C            CM2   -176        A01X+014171Y+020077X0079Y0276R270 S2      
+327M004D            CM2   -172        A01X+014171Y+019762X0079Y0276R270 S2      
+327M004E            CM2   -170        A01X+014171Y+019604X0079Y0276R270 S2      
+327M004F            CM2   -149        A01X+015384Y+018029X0079Y0276R270 S2      
+327M004G            CM2   -166        A01X+014171Y+019289X0079Y0276R270 S2      
+327M004H            CM2   -164        A01X+014171Y+019132X0079Y0276R270 S2      
+327M004I            CM2   -143        A01X+015384Y+017557X0079Y0276R270 S2      
+327M004J            CM2   -147        A01X+015384Y+017872X0079Y0276R270 S2      
+327M004K            CM2   -145        A01X+015384Y+017714X0079Y0276R270 S2      
+327M004L            CM2   -160        A01X+014171Y+018817X0079Y0276R270 S2      
+327M004M            CM2   -158        A01X+014171Y+018659X0079Y0276R270 S2      
+327M004N            CM2   -154        A01X+014171Y+018344X0079Y0276R270 S2      
+327M004O            CM2   -152        A01X+014171Y+018187X0079Y0276R270 S2      
+327M004P            CM2   -148        A01X+014171Y+017872X0079Y0276R270 S2      
+327M004Q            CM2   -146        A01X+014171Y+017714X0079Y0276R270 S2      
+327M004R            CM2   -112        A01X+014171Y+015037X0079Y0276R270 S2      
+327M004S            CM2   -110        A01X+014171Y+014880X0079Y0276R270 S2      
+327M004T            CM2   -102        A01X+014171Y+014250X0079Y0276R270 S2      
+327M004U            CM2   -118        A01X+014171Y+015510X0079Y0276R270 S2      
+327M004V            CM2   -116        A01X+014171Y+015352X0079Y0276R270 S2      
+327M004W            CM2   -124        A01X+014171Y+015982X0079Y0276R270 S2      
+327M004X            CM2   -122        A01X+014171Y+015825X0079Y0276R270 S2      
+327M004Y            CM2   -109        A01X+015384Y+014880X0079Y0276R270 S2      
+327M004Z            CM2   -104        A01X+014171Y+014407X0079Y0276R270 S2      
+327M0050            CM2   -106        A01X+014171Y+014565X0079Y0276R270 S2      
+327M0051            CM2   -111        A01X+015384Y+015037X0079Y0276R270 S2      
 317M0052            J18   -SN   D0551PA00X+067045Y+015742X1181Y0000R000 S0      
 317M0053            J19   -RN   D0551PA00X+003954Y+014183X1181Y0000R180 S0      
 317M0054            J19   -TN   D0551PA00X+006454Y+014183X1181Y0000R180 S0      
@@ -1188,6 +1188,10 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 327M0065            U9    -7          A01X+013065Y+034635X0325Y0098R090 S2      
 327M0066            U9    -9          A01X+012671Y+034635X0325Y0098R090 S2      
 367N/C              H7         MD1063UA00X+059053Y+003738X1063Y0000R000 S0      
+367N/C              MOD1       MD1063UA00X+027951Y+007675X1063Y0000R180 S0      
+367N/C              MOD1       MD1063UA00X+027951Y+026573X1063Y0000R180 S0      
+367N/C              MOD1       MD1063UA00X+014958Y+007675X1063Y0000R180 S0      
+367N/C              MOD1       MD1063UA00X+014958Y+026573X1063Y0000R180 S0      
 327N/C              FID1       M      A01X+000785Y+040549X0591Y0000R000 S2      
 367N/C              J3         MD0472UA00X+042124Y+041927X0472Y0000R180 S3      
 367N/C              J3         MD0472UA00X+040155Y+039958X0472Y0000R180 S3      
@@ -1207,10 +1211,6 @@ P  NNAMEM0066 unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)
 367N/C              H15        MD1063UA00X+059053Y+001179X1063Y0000R000 S0      
 327N/C              J28   -MP         A01X+046277Y+029053X0630Y1181R270 S2      
 327N/C              J28   -MP         A01X+046277Y+032517X0630Y1181R270 S2      
-367N/C              CM1        MD1063UA00X+027951Y+007675X1063Y0000R180 S0      
-367N/C              CM1        MD1063UA00X+027951Y+026573X1063Y0000R180 S0      
-367N/C              CM1        MD1063UA00X+014958Y+007675X1063Y0000R180 S0      
-367N/C              CM1        MD1063UA00X+014958Y+026573X1063Y0000R180 S0      
 327N/C              FID3       M      A01X+000787Y+003150X0591Y0000R000 S2      
 367N/C              H14        MD1063UA00X+009447Y+001179X1063Y0000R000 S0      
 367N/C              H3         MD1063UA00X+065748Y+042520X1063Y0000R000 S0      

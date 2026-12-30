@@ -51,7 +51,8 @@ Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 "C50","1n","C_0805_2012Metric",27.7500,-59.6500,0.0000,top
 "C51","1n","C_0805_2012Metric",57.7000,-32.7500,270.0000,top
 "C52","100n","C_0805_2012Metric",142.9000,-44.5000,270.0000,top
-"CM1","CM4","Raspberry-Pi-4-Compute-Module",89.0000,-63.5000,180.0000,top
+"CM1","DF40C-100DS-0.4V","CM-Socket_DF40C-100DS_Pins1-100",89.4600,-85.0000,180.0000,top
+"CM2","DF40C-100DS-0.4V","CM-Socket_DF40C-100DS_Pins101-200",55.5400,-85.0000,180.0000,top
 "D1","SM4007","D_SOD-123F",83.6616,-41.9214,270.0000,top
 "D2","LED Y","LED_0805_2012Metric",116.7000,-57.6800,180.0000,top
 "D6","LED Y","LED_0805_2012Metric",107.0900,-77.7525,270.0000,top
@@ -61,9 +62,6 @@ Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 "FID2","Fiducial","Fiducial_1.5mm_Mask3mm",190.0056,-27.9944,0.0000,top
 "FID3","Fiducial","Fiducial_1.5mm_Mask3mm",20.0056,-122.9944,0.0000,top
 "FID4","Fiducial","Fiducial_1.5mm_Mask3mm",190.0056,-122.9944,0.0000,top
-"J9","USB_OTG","USB_Micro-B_Amphenol_10103594-0001LF_Horizontal",20.6700,-56.5000,270.0000,top
-"J14","JST PH 4","JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical",146.2366,-52.9692,90.0000,top
-"J28","JST PH 3","JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical",137.3000,-52.8000,90.0000,top
 "L1","120_100MHz","L_0603_1608Metric",81.0216,-43.4214,0.0000,top
 "L2","120_100MHz","L_0603_1608Metric",90.0090,-43.6474,0.0000,top
 "L3","120_100MHz","L_0603_1608Metric",90.0090,-42.1742,0.0000,top
@@ -98,12 +96,6 @@ Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 "R27","36K","R_0805_2012Metric",60.7000,-47.9800,0.0000,top
 "R28","36K","R_0805_2012Metric",52.2800,-52.6744,270.0000,top
 "R29","36K","R_0805_2012Metric",72.9910,-48.1178,270.0000,top
-"SW5","Tactile Button","SW_PUSH-12mm_Wuerth",30.0000,-67.0000,0.0000,top
-"SW6","Tactile Button","SW_PUSH-12mm_Wuerth",105.0000,-67.0000,0.0000,top
-"SW7","Tactile Button","SW_PUSH-12mm_Wuerth",180.0000,-67.0000,0.0000,top
-"SW8","Tactile Button","SW_PUSH-12mm_Wuerth",30.0000,-119.0000,0.0000,top
-"SW9","Tactile Button","SW_PUSH-12mm_Wuerth",105.0000,-119.0000,0.0000,top
-"SW10","Tactile Button","SW_PUSH-12mm_Wuerth",180.0000,-119.0000,0.0000,top
 "U1","74AHCT1G32SE-7","SOT-353_SC-70-5",139.7500,-43.5000,180.0000,top
 "U2","TLP2761","SO-6L_10x3.84mm_P1.27mm",90.4616,-39.2714,270.0000,top
 "U3","RP2040","RP2040-QFN-56",107.4000,-45.6000,0.0000,top

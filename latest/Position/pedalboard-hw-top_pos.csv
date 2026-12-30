@@ -51,7 +51,8 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "C50","1n","C_0805_2012Metric",9.7444,71.3444,0.0000,top
 "C51","1n","C_0805_2012Metric",39.6944,98.2444,-90.0000,top
 "C52","100n","C_0805_2012Metric",124.8944,86.4944,-90.0000,top
-"CM1","CM4","Raspberry-Pi-4-Compute-Module",70.9944,67.4944,180.0000,top
+"CM1","DF40C-100DS-0.4V","CM-Socket_DF40C-100DS_Pins1-100",71.4544,45.9944,180.0000,top
+"CM2","DF40C-100DS-0.4V","CM-Socket_DF40C-100DS_Pins101-200",37.5344,45.9944,180.0000,top
 "D1","SM4007","D_SOD-123F",65.6560,89.0730,-90.0000,top
 "D2","LED Y","LED_0805_2012Metric",98.6944,73.3144,180.0000,top
 "D6","LED Y","LED_0805_2012Metric",89.0844,53.2419,-90.0000,top
@@ -79,16 +80,13 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "J6","Screw_Terminal_01x02","TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",157.6316,102.7958,90.0000,top
 "J7","Barrel_Jack_MountingPin","BarrelJack_Wuerth_6941xx301002",158.5316,100.6058,180.0000,top
 "J8","Jack 6.35mm","Jack_6.35mm_Horizontal",16.3944,80.9944,180.0000,top
-"J9","USB_OTG","USB_Micro-B_Amphenol_10103594-0001LF_Horizontal",2.6644,74.4944,-90.0000,top
 "J10","USB_A","USB_A_Molex_67643_Horizontal",35.0744,99.2444,180.0000,top
 "J12","Debug","PinHeader_1x03_P2.54mm_Vertical",111.3094,86.5444,90.0000,top
-"J14","JST PH 4","JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical",128.2310,78.0252,90.0000,top
 "J16","Debug","PinHeader_1x03_P2.54mm_Vertical",89.2194,49.6944,-90.0000,top
 "J18","Jack 6.35mm","Jack_6.35mm_Horizontal",157.5944,56.2144,0.0000,top
 "J19","Jack 6.35mm","Jack_6.35mm_Horizontal",16.3944,19.7944,180.0000,top
 "J20","Jack 6.35mm","Jack_6.35mm_Horizontal",16.3944,39.9944,180.0000,top
 "J22","Jack 6.35mm","Jack_6.35mm_Horizontal",157.5944,35.9994,0.0000,top
-"J28","JST PH 3","JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical",119.2944,78.1944,90.0000,top
 "JP1","SJP","SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",76.2944,55.4944,90.0000,top
 "JP2","SJP","SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",78.7944,55.4944,90.0000,top
 "JP3","SJP","SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",31.5444,28.3444,0.0000,top
@@ -134,12 +132,6 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "SW2","24P/R 24mm","RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles",117.2444,99.4944,0.0000,top
 "SW3","Micro Button","SW_SPST_B3U-1000P",73.5044,77.3444,90.0000,top
 "SW4","Micro Button","SW_SPST_B3U-1000P",106.0044,86.1344,90.0000,top
-"SW5","Tactile Button","SW_PUSH-12mm_Wuerth",11.9944,63.9944,0.0000,top
-"SW6","Tactile Button","SW_PUSH-12mm_Wuerth",86.9944,63.9944,0.0000,top
-"SW7","Tactile Button","SW_PUSH-12mm_Wuerth",161.9944,63.9944,0.0000,top
-"SW8","Tactile Button","SW_PUSH-12mm_Wuerth",11.9944,11.9944,0.0000,top
-"SW9","Tactile Button","SW_PUSH-12mm_Wuerth",86.9944,11.9944,0.0000,top
-"SW10","Tactile Button","SW_PUSH-12mm_Wuerth",161.9944,11.9944,0.0000,top
 "SYM1","Logo_Open_Hardware_Small","OSHW-Logo_7.5x8mm_SilkScreen",44.7944,8.8944,0.0000,top
 "TP1","TestPoint","TestPoint_Pad_2.0x2.0mm",135.2144,98.0644,0.0000,top
 "TP2","TestPoint","TestPoint_Pad_2.0x2.0mm",136.2244,105.0544,0.0000,top
