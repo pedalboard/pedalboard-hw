@@ -163,7 +163,7 @@
       <placement version="1.4" side="Top" id="CM2" part-id="DF40C_100DS_04V-DF40C-100DS-0.4V" type="Placement" enabled="true">
          <location units="Millimeters" x="55.540000" y="-85.000000" z="0.0" rotation="180.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="D1" part-id="D_SOD-123F-SM4007" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="D1" part-id="D_SOD123-SM4007" type="Placement" enabled="true">
          <location units="Millimeters" x="83.661600" y="-41.921400" z="0.0" rotation="-90.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="D2" part-id="LED_0805-LED Y" type="Placement" enabled="true">
@@ -175,7 +175,7 @@
       <placement version="1.4" side="Top" id="D7" part-id="LED_0805-LED R" type="Placement" enabled="true">
          <location units="Millimeters" x="105.090000" y="-77.752500" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="F1" part-id="Fuse_1812_4532Metric-Polyfuse 1.8A" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="F1" part-id="F_1812-Polyfuse 1.8A" type="Placement" enabled="true">
          <location units="Millimeters" x="166.070000" y="-27.710000" z="0.0" rotation="180.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="FID1" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
@@ -190,16 +190,16 @@
       <placement version="1.4" side="Top" id="FID4" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
          <location units="Millimeters" x="190.005615" y="-122.994385" z="0.0" rotation="0.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="L1" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="L1" part-id="L_0603-120_100MHz" type="Placement" enabled="true">
          <location units="Millimeters" x="81.021600" y="-43.421400" z="0.0" rotation="0.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="L2" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="L2" part-id="L_0603-120_100MHz" type="Placement" enabled="true">
          <location units="Millimeters" x="90.009000" y="-43.647400" z="0.0" rotation="0.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="L3" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="L3" part-id="L_0603-120_100MHz" type="Placement" enabled="true">
          <location units="Millimeters" x="90.009000" y="-42.174200" z="0.0" rotation="0.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="L4" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="L4" part-id="L_0603-120_100MHz" type="Placement" enabled="true">
          <location units="Millimeters" x="79.821600" y="-41.196400" z="0.0" rotation="-90.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="L5" part-id="IND-6045-SRN6045TA-3R3Y" type="Placement" enabled="true">
@@ -292,13 +292,13 @@
       <placement version="1.4" side="Top" id="R29" part-id="R_0805-36K" type="Placement" enabled="true">
          <location units="Millimeters" x="72.991000" y="-48.117800" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="U1" part-id="SOT-353_SC-70-5-74AHCT1G32SE-7" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="U1" part-id="SOT-353-74AHCT1G32SE-7" type="Placement" enabled="true">
          <location units="Millimeters" x="139.750000" y="-43.500000" z="0.0" rotation="0.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="U2" part-id="SO-6L_10x3.84mm_P1.27mm-TLP2761" type="Placement" enabled="true">
          <location units="Millimeters" x="90.461600" y="-39.271400" z="0.0" rotation="0.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="U3" part-id="RP2040-QFN-56-RP2040" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="U3" part-id="QFN-56-RP2040" type="Placement" enabled="true">
          <location units="Millimeters" x="107.400000" y="-45.600000" z="0.0" rotation="90.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="U4" part-id="SOIC-8_5.23x5.23mm_P1.27mm-W25Q128JVS" type="Placement" enabled="true">
@@ -310,7 +310,7 @@
       <placement version="1.4" side="Top" id="U6" part-id="SOIC-8-EP-AP64501SP-13" type="Placement" enabled="true">
          <location units="Millimeters" x="159.520000" y="-42.400000" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="U7" part-id="SOT-353_SC-70-5-74AHCT1G32SE-7" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="U7" part-id="SOT-353-74AHCT1G32SE-7" type="Placement" enabled="true">
          <location units="Millimeters" x="100.590600" y="-77.852500" z="0.0" rotation="0.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="U8" part-id="TSSOP-10_3x3mm_P0.5mm-FSUSB42MUX" type="Placement" enabled="true">
