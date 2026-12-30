@@ -1,495 +1,340 @@
-<openpnp-board version="1.1" name="pedalboard-hw.board.xml">
-   <dimensions units="Millimeters" x="0.0" y="0.0" z="0.0" rotation="0.0"/>
-   <fiducials/>
+<openpnp-board version="1.1" name="pedalboard-hw">
+   <dimensions units="Millimeters" x="174.0" y="103.3" z="1.6" rotation="0.0"/>
    <placements>
-      <placement version="1.4" id="C1" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="77.8" y="-32.2" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C2" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="164.83" y="-30.73" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C3" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="161.23" y="-33.73" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C4" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="164.17" y="-24.03" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C5" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="157.79" y="-37.67" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C6" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="157.82" y="-33.73" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C7" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="161.2" y="-37.68" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C8" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="154.42" y="-29.67" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C9" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="157.8" y="-35.69" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C10" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="161.21" y="-35.71" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C11" side="Top" part-id="C_0805_2012Metric-18p" type="Placement" enabled="true">
-         <location units="Millimeters" x="63.96" y="-46.36" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C12" side="Top" part-id="C_0805_2012Metric-1u" type="Placement" enabled="true">
-         <location units="Millimeters" x="100.73" y="-42.53" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C13" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="108.74" y="-39.46" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C14" side="Top" part-id="C_0805_2012Metric-1u" type="Placement" enabled="true">
-         <location units="Millimeters" x="102.2" y="-40.5" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C15" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="94.8875" y="-53.85" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C16" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="113.2" y="-47.7" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C17" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="102.19" y="-38.54" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C18" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="94.9112" y="-49.8958" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C19" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="103.35" y="-52.7" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C20" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="108.64" y="-52.8" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C21" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="99.44" y="-39.85" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C22" side="Top" part-id="C_0805_2012Metric-15p" type="Placement" enabled="true">
-         <location units="Millimeters" x="113.2" y="-51.3877" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C23" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="115.75" y="-44.27" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C24" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="121.81" y="-49.42" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C25" side="Top" part-id="C_0805_2012Metric-18p" type="Placement" enabled="true">
-         <location units="Millimeters" x="63.96" y="-49.76" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C26" side="Top" part-id="C_0805_2012Metric-15p" type="Placement" enabled="true">
-         <location units="Millimeters" x="117.4" y="-48.7" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C27" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="125.23" y="-49.45" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C28" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="156.65" y="-53.22" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C29" side="Top" part-id="C_0805_2012Metric-1n" type="Placement" enabled="true">
-         <location units="Millimeters" x="155.84" y="-47.16" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C30" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="163.21" y="-40.72" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C31" side="Top" part-id="C_0805_2012Metric-1.2n" type="Placement" enabled="true">
-         <location units="Millimeters" x="160.67" y="-49.82" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C32" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="160.62" y="-53.22" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C33" side="Top" part-id="CP_EIA-7343-31_Kemet-D-100u" type="Placement" enabled="true">
-         <location units="Millimeters" x="154.779" y="-57.4142" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C34" side="Top" part-id="C_0805_2012Metric-1n" type="Placement" enabled="true">
-         <location units="Millimeters" x="159.64" y="-47.11" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C35" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="155.84" y="-40.37" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C36" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="158.63" y="-53.23" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C37" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="169.13" y="-53.73" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C38" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="69.6382" y="-52.9438" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C39" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="56.31" y="-36.25" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C40" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="54.35" y="-36.25" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C41" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="39.5646" y="-24.9276" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C42" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="41.5246" y="-24.9276" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C43" side="Top" part-id="CP_EIA-7343-31_Kemet-D-100u" type="Placement" enabled="true">
-         <location units="Millimeters" x="36.415" y="-29.0424" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C44" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="49.98" y="-40.26" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C45" side="Top" part-id="C_0805_2012Metric-10u" type="Placement" enabled="true">
-         <location units="Millimeters" x="58.24" y="-43.99" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C46" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="51.52" y="-60.3" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C47" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="55.03" y="-51.44" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C48" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="47.01" y="-42.96" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C49" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="47.01" y="-47.74" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C50" side="Top" part-id="C_0805_2012Metric-1n" type="Placement" enabled="true">
-         <location units="Millimeters" x="27.75" y="-59.65" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C51" side="Top" part-id="C_0805_2012Metric-1n" type="Placement" enabled="true">
-         <location units="Millimeters" x="57.7" y="-32.75" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="C52" side="Top" part-id="C_0805_2012Metric-100n" type="Placement" enabled="true">
-         <location units="Millimeters" x="142.9" y="-44.5" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="CM1" side="Top" part-id="Raspberry-Pi-4-Compute-Module-CM4" type="Placement" enabled="false">
-         <location units="Millimeters" x="89.0" y="-63.5" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="D1" side="Top" part-id="D_SOD-123F-SM4007" type="Placement" enabled="true">
-         <location units="Millimeters" x="83.6616" y="-41.9214" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="D2" side="Top" part-id="LED_0805_2012Metric-LED_Y" type="Placement" enabled="true">
-         <location units="Millimeters" x="116.7" y="-57.68" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="D6" side="Top" part-id="LED_0805_2012Metric-LED_Y" type="Placement" enabled="true">
-         <location units="Millimeters" x="107.09" y="-77.7525" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="D7" side="Top" part-id="LED_0805_2012Metric-LED_R" type="Placement" enabled="true">
-         <location units="Millimeters" x="105.09" y="-77.7525" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="F1" side="Top" part-id="Fuse_1812_4532Metric-Polyfuse_1.8A" type="Placement" enabled="true">
-         <location units="Millimeters" x="166.07" y="-27.71" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="FID1" side="Top" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
-         <location units="Millimeters" x="20.0" y="-28.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="FID2" side="Top" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
-         <location units="Millimeters" x="190.0056" y="-27.9944" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="FID3" side="Top" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
-         <location units="Millimeters" x="20.0056" y="-122.9944" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="FID4" side="Top" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
-         <location units="Millimeters" x="190.0056" y="-122.9944" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="J9" side="Top" part-id="USB_Micro-B_Amphenol_10103594-0001LF_Horizontal-USB_OTG" type="Placement" enabled="false">
-         <location units="Millimeters" x="20.67" y="-56.5" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="J14" side="Top" part-id="JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical-JST_PH_4" type="Placement" enabled="false">
-         <location units="Millimeters" x="146.2366" y="-52.9692" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="J28" side="Top" part-id="JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical-JST_PH_3" type="Placement" enabled="false">
-         <location units="Millimeters" x="137.3" y="-52.8" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="L1" side="Top" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
-         <location units="Millimeters" x="81.0216" y="-43.4214" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="L2" side="Top" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
-         <location units="Millimeters" x="90.009" y="-43.6474" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="L3" side="Top" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
-         <location units="Millimeters" x="90.009" y="-42.1742" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="L4" side="Top" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
-         <location units="Millimeters" x="79.8216" y="-41.1964" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="L5" side="Top" part-id="L_Bourns_SRN6045TA-SRN6045TA-3R3Y" type="Placement" enabled="true">
-         <location units="Millimeters" x="164.9" y="-50.14" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="Q1" side="Top" part-id="SO08-E3-FDS4435BZ" type="Placement" enabled="true">
-         <location units="Millimeters" x="159.86" y="-28.16" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R1" side="Top" part-id="R_0805_2012Metric-1K" type="Placement" enabled="true">
-         <location units="Millimeters" x="151.1976" y="-23.7338" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R2" side="Top" part-id="R_0805_2012Metric-1K" type="Placement" enabled="true">
-         <location units="Millimeters" x="42.7" y="-47.46" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R3" side="Top" part-id="R_0805_2012Metric-220R" type="Placement" enabled="true">
-         <location units="Millimeters" x="81.5466" y="-40.9964" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R4" side="Top" part-id="R_0805_2012Metric-33R" type="Placement" enabled="true">
-         <location units="Millimeters" x="93.209" y="-42.3914" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R5" side="Top" part-id="R_0805_2012Metric-10R" type="Placement" enabled="true">
-         <location units="Millimeters" x="93.209" y="-44.2914" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R6" side="Top" part-id="R_0805_2012Metric-27R" type="Placement" enabled="true">
-         <location units="Millimeters" x="99.4" y="-46.36" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R7" side="Top" part-id="R_0805_2012Metric-220R" type="Placement" enabled="true">
-         <location units="Millimeters" x="137.12" y="-43.79" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R8" side="Top" part-id="R_0805_2012Metric-1K" type="Placement" enabled="true">
-         <location units="Millimeters" x="94.9375" y="-51.85" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R9" side="Top" part-id="R_0805_2012Metric-DNF" type="Placement" enabled="false">
-         <location units="Millimeters" x="94.9375" y="-55.85" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R10" side="Top" part-id="R_0805_2012Metric-27R" type="Placement" enabled="true">
-         <location units="Millimeters" x="99.4" y="-44.46" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R11" side="Top" part-id="R_0805_2012Metric-1K" type="Placement" enabled="true">
-         <location units="Millimeters" x="116.7" y="-51.3877" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R12" side="Top" part-id="R_0805_2012Metric-12K" type="Placement" enabled="true">
-         <location units="Millimeters" x="153.91" y="-47.13" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R13" side="Top" part-id="R_0805_2012Metric-10R" type="Placement" enabled="true">
-         <location units="Millimeters" x="163.21" y="-44.13" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R14" side="Top" part-id="R_0805_2012Metric-20K" type="Placement" enabled="true">
-         <location units="Millimeters" x="158.67" y="-49.8" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R15" side="Top" part-id="R_0805_2012Metric-2K2" type="Placement" enabled="true">
-         <location units="Millimeters" x="155.83" y="-43.77" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R16" side="Top" part-id="R_0805_2012Metric-1K" type="Placement" enabled="true">
-         <location units="Millimeters" x="109.04" y="-77.7025" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R17" side="Top" part-id="R_0805_2012Metric-2K2" type="Placement" enabled="true">
-         <location units="Millimeters" x="103.19" y="-77.7525" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R18" side="Top" part-id="R_0805_2012Metric-3K9" type="Placement" enabled="true">
-         <location units="Millimeters" x="149.85" y="-45.25" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R19" side="Top" part-id="R_0805_2012Metric-3K9" type="Placement" enabled="true">
-         <location units="Millimeters" x="149.75" y="-42.95" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R20" side="Top" part-id="R_0805_2012Metric-220R" type="Placement" enabled="true">
-         <location units="Millimeters" x="139.7676" y="-46.1366" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R21" side="Top" part-id="R_0805_2012Metric-2K2" type="Placement" enabled="true">
-         <location units="Millimeters" x="111.89" y="-54.81" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R22" side="Top" part-id="R_0805_2012Metric-2K2" type="Placement" enabled="true">
-         <location units="Millimeters" x="42.8666" y="-59.2176" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R23" side="Top" part-id="R_0805_2012Metric-2K2" type="Placement" enabled="true">
-         <location units="Millimeters" x="45.5082" y="-60.132" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R24" side="Top" part-id="R_0805_2012Metric-12K" type="Placement" enabled="true">
-         <location units="Millimeters" x="60.97" y="-44.62" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R25" side="Top" part-id="R_0805_2012Metric-36K" type="Placement" enabled="true">
-         <location units="Millimeters" x="50.38" y="-52.6644" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R26" side="Top" part-id="R_0805_2012Metric-36K" type="Placement" enabled="true">
-         <location units="Millimeters" x="48.48" y="-52.6644" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R27" side="Top" part-id="R_0805_2012Metric-36K" type="Placement" enabled="true">
-         <location units="Millimeters" x="60.7" y="-47.98" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R28" side="Top" part-id="R_0805_2012Metric-36K" type="Placement" enabled="true">
-         <location units="Millimeters" x="52.28" y="-52.6744" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="R29" side="Top" part-id="R_0805_2012Metric-36K" type="Placement" enabled="true">
-         <location units="Millimeters" x="72.991" y="-48.1178" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW3" side="Top" part-id="SW_SPST_B3U-1000P-Micro_Button" type="Placement" enabled="true">
-         <location units="Millimeters" x="91.51" y="-53.65" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW4" side="Top" part-id="SW_SPST_B3U-1000P-Micro_Button" type="Placement" enabled="true">
-         <location units="Millimeters" x="124.01" y="-44.86" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW5" side="Top" part-id="SW_PUSH-12mm_Wuerth-Tactile_Button" type="Placement" enabled="false">
-         <location units="Millimeters" x="30.0" y="-67.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW6" side="Top" part-id="SW_PUSH-12mm_Wuerth-Tactile_Button" type="Placement" enabled="false">
-         <location units="Millimeters" x="105.0" y="-67.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW7" side="Top" part-id="SW_PUSH-12mm_Wuerth-Tactile_Button" type="Placement" enabled="false">
-         <location units="Millimeters" x="180.0" y="-67.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW8" side="Top" part-id="SW_PUSH-12mm_Wuerth-Tactile_Button" type="Placement" enabled="false">
-         <location units="Millimeters" x="30.0" y="-119.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW9" side="Top" part-id="SW_PUSH-12mm_Wuerth-Tactile_Button" type="Placement" enabled="false">
-         <location units="Millimeters" x="105.0" y="-119.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="SW10" side="Top" part-id="SW_PUSH-12mm_Wuerth-Tactile_Button" type="Placement" enabled="false">
-         <location units="Millimeters" x="180.0" y="-119.0" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U1" side="Top" part-id="SOT-353_SC-70-5-74AHCT1G32SE-7" type="Placement" enabled="true">
-         <location units="Millimeters" x="139.75" y="-43.5" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U2" side="Top" part-id="SO-6L_10x3.84mm_P1.27mm-TLP2761" type="Placement" enabled="true">
-         <location units="Millimeters" x="90.4616" y="-39.2714" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U3" side="Top" part-id="RP2040-QFN-56-RP2040" type="Placement" enabled="true">
-         <location units="Millimeters" x="107.4" y="-45.6" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U4" side="Top" part-id="SOIC-8_5.23x5.23mm_P1.27mm-W25Q128JVS" type="Placement" enabled="true">
-         <location units="Millimeters" x="99.5" y="-52.45" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U5" side="Top" part-id="SOT-223-3_TabPin2-NCP1117-3.3_SOT223" type="Placement" enabled="true">
-         <location units="Millimeters" x="122.89" y="-54.05" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U6" side="Top" part-id="SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias-AP64501SP-13" type="Placement" enabled="true">
-         <location units="Millimeters" x="159.52" y="-42.4" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U7" side="Top" part-id="SOT-353_SC-70-5-74AHCT1G32SE-7" type="Placement" enabled="true">
-         <location units="Millimeters" x="100.5906" y="-77.8525" z="0.0" rotation="0.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U8" side="Top" part-id="TSSOP-10_3x3mm_P0.5mm-FSUSB42MUX" type="Placement" enabled="true">
-         <location units="Millimeters" x="56.12" y="-57.11" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U9" side="Top" part-id="QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm-USB2514B_Bi" type="Placement" enabled="true">
-         <location units="Millimeters" x="52.19" y="-45.96" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U10" side="Top" part-id="SOT-23-6-AP2553W6" type="Placement" enabled="true">
-         <location units="Millimeters" x="73.0926" y="-51.877" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U11" side="Top" part-id="USON-10_2.5x1.0mm_P0.5mm-TPD4EUSB30" type="Placement" enabled="true">
-         <location units="Millimeters" x="25.05" y="-56.95" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="U12" side="Top" part-id="SOT-23-5-AT24CS01-STUM" type="Placement" enabled="true">
-         <location units="Millimeters" x="146.0" y="-44.5" z="0.0" rotation="180.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="Y1" side="Top" part-id="Crystal_SMD_5032-2Pin_5.0x3.2mm-Crystal_Small" type="Placement" enabled="true">
-         <location units="Millimeters" x="66.84" y="-48.12" z="0.0" rotation="-90.0"/>
-         <error-handling>Alert</error-handling>
-      </placement>
-      <placement version="1.4" id="Y2" side="Top" part-id="ABM8-272-T3_ABR-ABM8-272-T3" type="Placement" enabled="true">
-         <location units="Millimeters" x="116.0" y="-54.0877" z="0.0" rotation="90.0"/>
-         <error-handling>Alert</error-handling>
+      <placement version="1.4" side="Top" id="C1" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="77.800000" y="-32.200000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C2" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="164.830000" y="-30.730000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C3" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="161.230000" y="-33.730000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C4" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="164.170000" y="-24.030000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C5" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="157.790000" y="-37.670000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C6" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="157.820000" y="-33.730000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C7" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="161.200000" y="-37.680000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C8" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="154.420000" y="-29.670000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C9" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="157.800000" y="-35.690000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C10" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="161.210000" y="-35.710000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C11" part-id="C_0805-18p" type="Placement" enabled="true">
+         <location units="Millimeters" x="63.960000" y="-46.360000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C12" part-id="C_0805-1u" type="Placement" enabled="true">
+         <location units="Millimeters" x="100.730000" y="-42.530000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C13" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="108.740000" y="-39.460000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C14" part-id="C_0805-1u" type="Placement" enabled="true">
+         <location units="Millimeters" x="102.200000" y="-40.500000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C15" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="94.887500" y="-53.850000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C16" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="113.200000" y="-47.700000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C17" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="102.190000" y="-38.540000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C18" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="94.911200" y="-49.895800" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C19" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="103.350000" y="-52.700000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C20" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="108.640000" y="-52.800000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C21" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="99.440000" y="-39.850000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C22" part-id="C_0805-15p" type="Placement" enabled="true">
+         <location units="Millimeters" x="113.200000" y="-51.387700" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C23" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="115.750000" y="-44.270000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C24" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="121.810000" y="-49.420000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C25" part-id="C_0805-18p" type="Placement" enabled="true">
+         <location units="Millimeters" x="63.960000" y="-49.760000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C26" part-id="C_0805-15p" type="Placement" enabled="true">
+         <location units="Millimeters" x="117.400000" y="-48.700000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C27" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="125.230000" y="-49.450000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C28" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="156.650000" y="-53.220000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C29" part-id="C_0805-1n" type="Placement" enabled="true">
+         <location units="Millimeters" x="155.840000" y="-47.160000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C30" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="163.210000" y="-40.720000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C31" part-id="C_0805-1.2n" type="Placement" enabled="true">
+         <location units="Millimeters" x="160.670000" y="-49.820000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C32" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="160.620000" y="-53.220000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C33" part-id="TANT-D-100u" type="Placement" enabled="true">
+         <location units="Millimeters" x="154.779000" y="-57.414200" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C34" part-id="C_0805-1n" type="Placement" enabled="true">
+         <location units="Millimeters" x="159.640000" y="-47.110000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C35" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="155.840000" y="-40.370000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C36" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="158.630000" y="-53.230000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C37" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="169.130000" y="-53.730000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C38" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="69.638200" y="-52.943800" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C39" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="56.310000" y="-36.250000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C40" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="54.350000" y="-36.250000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C41" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="39.564600" y="-24.927600" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C42" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="41.524600" y="-24.927600" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C43" part-id="TANT-D-100u" type="Placement" enabled="true">
+         <location units="Millimeters" x="36.415000" y="-29.042400" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C44" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="49.980000" y="-40.260000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C45" part-id="C_0805-10u" type="Placement" enabled="true">
+         <location units="Millimeters" x="58.240000" y="-43.990000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C46" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="51.520000" y="-60.300000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C47" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="55.030000" y="-51.440000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C48" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="47.010000" y="-42.960000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C49" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="47.010000" y="-47.740000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C50" part-id="C_0805-1n" type="Placement" enabled="true">
+         <location units="Millimeters" x="27.750000" y="-59.650000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C51" part-id="C_0805-1n" type="Placement" enabled="true">
+         <location units="Millimeters" x="57.700000" y="-32.750000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="C52" part-id="C_0805-100n" type="Placement" enabled="true">
+         <location units="Millimeters" x="142.900000" y="-44.500000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="CM1" part-id="DF40C_100DS_04V-DF40C-100DS-0.4V" type="Placement" enabled="true">
+         <location units="Millimeters" x="89.460000" y="-85.000000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="CM2" part-id="DF40C_100DS_04V-DF40C-100DS-0.4V" type="Placement" enabled="true">
+         <location units="Millimeters" x="55.540000" y="-85.000000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="D1" part-id="D_SOD-123F-SM4007" type="Placement" enabled="true">
+         <location units="Millimeters" x="83.661600" y="-41.921400" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="D2" part-id="LED_0805-LED Y" type="Placement" enabled="true">
+         <location units="Millimeters" x="116.700000" y="-57.680000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="D6" part-id="LED_0805-LED Y" type="Placement" enabled="true">
+         <location units="Millimeters" x="107.090000" y="-77.752500" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="D7" part-id="LED_0805-LED R" type="Placement" enabled="true">
+         <location units="Millimeters" x="105.090000" y="-77.752500" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="F1" part-id="Fuse_1812_4532Metric-Polyfuse 1.8A" type="Placement" enabled="true">
+         <location units="Millimeters" x="166.070000" y="-27.710000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="FID1" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
+         <location units="Millimeters" x="20.000000" y="-28.000000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="FID2" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
+         <location units="Millimeters" x="190.005615" y="-27.994385" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="FID3" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
+         <location units="Millimeters" x="20.005615" y="-122.994385" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="FID4" part-id="Fiducial_1.5mm_Mask3mm-Fiducial" type="Fiducial" enabled="true">
+         <location units="Millimeters" x="190.005615" y="-122.994385" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="L1" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+         <location units="Millimeters" x="81.021600" y="-43.421400" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="L2" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+         <location units="Millimeters" x="90.009000" y="-43.647400" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="L3" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+         <location units="Millimeters" x="90.009000" y="-42.174200" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="L4" part-id="L_0603_1608Metric-120_100MHz" type="Placement" enabled="true">
+         <location units="Millimeters" x="79.821600" y="-41.196400" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="L5" part-id="IND-6045-SRN6045TA-3R3Y" type="Placement" enabled="true">
+         <location units="Millimeters" x="164.900000" y="-50.140000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="Q1" part-id="SOIC-8-FDS4435BZ" type="Placement" enabled="true">
+         <location units="Millimeters" x="159.860000" y="-28.160000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R1" part-id="R_0805-1K" type="Placement" enabled="true">
+         <location units="Millimeters" x="151.197600" y="-23.733800" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R2" part-id="R_0805-1K" type="Placement" enabled="true">
+         <location units="Millimeters" x="42.700000" y="-47.460000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R3" part-id="R_0805-220R" type="Placement" enabled="true">
+         <location units="Millimeters" x="81.546600" y="-40.996400" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R4" part-id="R_0805-33R" type="Placement" enabled="true">
+         <location units="Millimeters" x="93.209000" y="-42.391400" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R5" part-id="R_0805-10R" type="Placement" enabled="true">
+         <location units="Millimeters" x="93.209000" y="-44.291400" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R6" part-id="R_0805-27R" type="Placement" enabled="true">
+         <location units="Millimeters" x="99.400000" y="-46.360000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R7" part-id="R_0805-220R" type="Placement" enabled="true">
+         <location units="Millimeters" x="137.120000" y="-43.790000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R8" part-id="R_0805-1K" type="Placement" enabled="true">
+         <location units="Millimeters" x="94.937500" y="-51.850000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R10" part-id="R_0805-27R" type="Placement" enabled="true">
+         <location units="Millimeters" x="99.400000" y="-44.460000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R11" part-id="R_0805-1K" type="Placement" enabled="true">
+         <location units="Millimeters" x="116.700000" y="-51.387700" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R12" part-id="R_0805-12K" type="Placement" enabled="true">
+         <location units="Millimeters" x="153.910000" y="-47.130000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R13" part-id="R_0805-10R" type="Placement" enabled="true">
+         <location units="Millimeters" x="163.210000" y="-44.130000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R14" part-id="R_0805-20K" type="Placement" enabled="true">
+         <location units="Millimeters" x="158.670000" y="-49.800000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R15" part-id="R_0805-2K2" type="Placement" enabled="true">
+         <location units="Millimeters" x="155.830000" y="-43.770000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R16" part-id="R_0805-1K" type="Placement" enabled="true">
+         <location units="Millimeters" x="109.040000" y="-77.702500" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R17" part-id="R_0805-2K2" type="Placement" enabled="true">
+         <location units="Millimeters" x="103.190000" y="-77.752500" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R18" part-id="R_0805-3K9" type="Placement" enabled="true">
+         <location units="Millimeters" x="149.850000" y="-45.250000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R19" part-id="R_0805-3K9" type="Placement" enabled="true">
+         <location units="Millimeters" x="149.750000" y="-42.950000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R20" part-id="R_0805-220R" type="Placement" enabled="true">
+         <location units="Millimeters" x="139.767600" y="-46.136600" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R21" part-id="R_0805-2K2" type="Placement" enabled="true">
+         <location units="Millimeters" x="111.890000" y="-54.810000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R22" part-id="R_0805-2K2" type="Placement" enabled="true">
+         <location units="Millimeters" x="42.866600" y="-59.217600" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R23" part-id="R_0805-2K2" type="Placement" enabled="true">
+         <location units="Millimeters" x="45.508200" y="-60.132000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R24" part-id="R_0805-12K" type="Placement" enabled="true">
+         <location units="Millimeters" x="60.970000" y="-44.620000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R25" part-id="R_0805-36K" type="Placement" enabled="true">
+         <location units="Millimeters" x="50.380000" y="-52.664400" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R26" part-id="R_0805-36K" type="Placement" enabled="true">
+         <location units="Millimeters" x="48.480000" y="-52.664400" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R27" part-id="R_0805-36K" type="Placement" enabled="true">
+         <location units="Millimeters" x="60.700000" y="-47.980000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R28" part-id="R_0805-36K" type="Placement" enabled="true">
+         <location units="Millimeters" x="52.280000" y="-52.674400" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="R29" part-id="R_0805-36K" type="Placement" enabled="true">
+         <location units="Millimeters" x="72.991000" y="-48.117800" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U1" part-id="SOT-353_SC-70-5-74AHCT1G32SE-7" type="Placement" enabled="true">
+         <location units="Millimeters" x="139.750000" y="-43.500000" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U2" part-id="SO-6L_10x3.84mm_P1.27mm-TLP2761" type="Placement" enabled="true">
+         <location units="Millimeters" x="90.461600" y="-39.271400" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U3" part-id="RP2040-QFN-56-RP2040" type="Placement" enabled="true">
+         <location units="Millimeters" x="107.400000" y="-45.600000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U4" part-id="SOIC-8_5.23x5.23mm_P1.27mm-W25Q128JVS" type="Placement" enabled="true">
+         <location units="Millimeters" x="99.500000" y="-52.450000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U5" part-id="SOT-223-NCP1117-3.3_SOT223" type="Placement" enabled="true">
+         <location units="Millimeters" x="122.890000" y="-54.050000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U6" part-id="SOIC-8-EP-AP64501SP-13" type="Placement" enabled="true">
+         <location units="Millimeters" x="159.520000" y="-42.400000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U7" part-id="SOT-353_SC-70-5-74AHCT1G32SE-7" type="Placement" enabled="true">
+         <location units="Millimeters" x="100.590600" y="-77.852500" z="0.0" rotation="0.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U8" part-id="TSSOP-10_3x3mm_P0.5mm-FSUSB42MUX" type="Placement" enabled="true">
+         <location units="Millimeters" x="56.120000" y="-57.110000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U9" part-id="QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm-USB2514B_Bi" type="Placement" enabled="true">
+         <location units="Millimeters" x="52.190000" y="-45.960000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U10" part-id="SOT-23-6-AP2553W6" type="Placement" enabled="true">
+         <location units="Millimeters" x="73.092600" y="-51.877000" z="0.0" rotation="90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U11" part-id="USON-10_2.5x1.0mm_P0.5mm-TPD4EUSB30" type="Placement" enabled="true">
+         <location units="Millimeters" x="25.050000" y="-56.950000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="U12" part-id="SOT-23-5-AT24CS01-STUM" type="Placement" enabled="true">
+         <location units="Millimeters" x="146.000000" y="-44.500000" z="0.0" rotation="180.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="Y1" part-id="Crystal_SMD_5032-2Pin_5.0x3.2mm-Crystal_Small" type="Placement" enabled="true">
+         <location units="Millimeters" x="67.040000" y="-48.120000" z="0.0" rotation="-90.000000"/>
+      </placement>
+      <placement version="1.4" side="Top" id="Y2" part-id="ABM8-272-T3_ABR-ABM8-272-T3" type="Placement" enabled="true">
+         <location units="Millimeters" x="116.053200" y="-54.146800" z="0.0" rotation="90.000000"/>
       </placement>
    </placements>
+   <fiducials/>
    <solder-paste-pads/>
 </openpnp-board>
