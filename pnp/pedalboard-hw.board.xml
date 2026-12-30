@@ -292,7 +292,7 @@
       <placement version="1.4" side="Top" id="R29" part-id="R_0805-36K" type="Placement" enabled="true">
          <location units="Millimeters" x="72.991000" y="-48.117800" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="U1" part-id="SOT-353-74AHCT1G32SE-7" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="U1" part-id="SOT-353-SN74LV1T32DCKR" type="Placement" enabled="true">
          <location units="Millimeters" x="139.750000" y="-43.500000" z="0.0" rotation="0.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="U2" part-id="SO-6L_10x3.84mm_P1.27mm-TLP2761" type="Placement" enabled="true">
@@ -310,7 +310,7 @@
       <placement version="1.4" side="Top" id="U6" part-id="SOIC-8-EP-AP64501SP-13" type="Placement" enabled="true">
          <location units="Millimeters" x="159.520000" y="-42.400000" z="0.0" rotation="-90.000000"/>
       </placement>
-      <placement version="1.4" side="Top" id="U7" part-id="SOT-353-74LVC1G32SE-7" type="Placement" enabled="true">
+      <placement version="1.4" side="Top" id="U7" part-id="SOT-353-SN74LV1T32DCKR" type="Placement" enabled="true">
          <location units="Millimeters" x="100.590600" y="-77.852500" z="0.0" rotation="0.000000"/>
       </placement>
       <placement version="1.4" side="Top" id="U8" part-id="TSSOP-10_3x3mm_P0.5mm-FSUSB42MUX" type="Placement" enabled="true">
