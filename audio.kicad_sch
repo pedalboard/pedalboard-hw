@@ -11049,7 +11049,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5eaae9d6-7a6a-4c3a-bd1c-4ae12b15d339")
