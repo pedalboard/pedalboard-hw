@@ -142,7 +142,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "59184c78")
+	(property "GIT_HASH" "2ca5ac38")
 	(property "REVISION" "dev")
 	(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm"
 		(layer "F.Cu")
