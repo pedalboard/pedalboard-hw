@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-30T23:42:50")
+		(date "2026-12-31T01:00:06")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "e7158554")
+			(name "GIT_HASH") "33f7766c")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e7158554")
+					(value "Git commit hash: 33f7766c")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e7158554")
+					(value "Git commit hash: 33f7766c")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e7158554")
+					(value "Git commit hash: 33f7766c")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e7158554")
+					(value "Git commit hash: 33f7766c")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e7158554")
+					(value "Git commit hash: 33f7766c")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: e7158554")
+					(value "Git commit hash: 33f7766c")
 				)
 				(comment
 					(number "4")
@@ -8646,6 +8646,72 @@
 			)
 		)
 		(comp
+			(ref "D3")
+			(value "SMAJ18CA")
+			(footprint "Diode_SMD:D_SMA")
+			(datasheet "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=13C2A823-03B8-4D1F-9DDC-9B44670AED9D&filename=Littelfuse-TVS-Diode-SMAJ-Datasheet")
+			(description "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
+			(fields
+				(field
+					(name "Supplier") "https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283")
+				(field
+					(name "Notes") "TVS diode bidirectional 18V 400W SMA (DO-214AC)")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=13C2A823-03B8-4D1F-9DDC-9B44670AED9D&filename=Littelfuse-TVS-Diode-SMAJ-Datasheet")
+				(field
+					(name "Description") "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
+			)
+			(libsource
+				(lib "Diode")
+				(part "SMAJ18CA")
+				(description "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
+			)
+			(property
+				(name "Supplier")
+				(value "https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283")
+			)
+			(property
+				(name "Notes")
+				(value "TVS diode bidirectional 18V 400W SMA (DO-214AC)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "psu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "bidirectional diode TVS voltage suppressor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D*SMA*")
+			)
+			(sheetpath
+				(names "/Power Supply/")
+				(tstamps "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/")
+			)
+			(tstamps "7afe3154-9731-480c-bc74-665d98c2d26b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "F1")
 			(value "Polyfuse 1.5A")
 			(footprint "Fuse:Fuse_1812_4532Metric")
@@ -13154,6 +13220,39 @@
 				(pin
 					(num "2")
 					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "SMAJ18CA")
+			(description "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
+			(docs "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet")
+			(footprints
+				(fp "D*SMA*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMAJ18CA")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet")
+				(field
+					(name "Description") "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
 					(type "passive")
 				)
 			)
@@ -17811,6 +17910,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "F1")
 				(pin "2")
 				(pintype "passive")
@@ -18491,6 +18596,12 @@
 				(ref "D2")
 				(pin "1")
 				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A2_2")
 				(pintype "passive")
 			)
 			(node
