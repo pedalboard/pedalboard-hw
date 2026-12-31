@@ -1,0 +1,51 @@
+IPN,Qty,References,Value,Manufacturer,Manufacturer part number,Description,Supplier,Supplier link
+C-001,17,C1 C13 C15 C16 C17 C18 C19 C20 C21 C23 C30 C35 C46 C47 C48 C49 C52,100n,Samsung Electro-Mechanics,CL21B104KBCNNNC,0.1 µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661
+C-002,2,C22 C26,15p,Stackpole Electronics Inc,CML0805C0G150JT50V,CAP CER 15PF 50V C0G/NP0 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046
+C-003,22,C2 C3 C4 C5 C6 C7 C8 C9 C10 C24 C27 C28 C32 C36 C37 C38 C39 C40 C41 C42 C44 C45,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,10 µF ±10% 25V Ceramic Capacitor X5R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549
+C-004,4,C29 C34 C50 C51,1n,Samsung Electro-Mechanics,CL21B102KBANNNC,1000 pF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric),DigiKey,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678
+C-005,1,C31,1.2n,Murata Electronics,GRM2165C2A122JA01D,"1200 pF ±5% 100V Ceramic Capacitor C0G, NP0 0805 (2012 Metric)",DigiKey,https://www.digikey.ch/en/products/detail/murata-electronics/GRM2165C2A122JA01D/2544699
+C-006,2,C33 C43,100u,Panasonic Electronic Components,EEF-CX0J101R,100 µF 6.3 V Aluminum - Polymer Capacitors 2917 (7343 Metric) 15mOhm 2000 Hrs @ 105°C,DigiKey,https://www.digikey.ch/en/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418
+C-010,2,C12 C14,1u,Samsung Electro-Mechanics,CL21B105KAFNNNE,CAP CER 1UF 25V X7R 0805,DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724
+C-015,2,C11 C25,18p,Stackpole Electronics Inc,CML0805C0G180JT50V,CAP CER 18PF 50V C0G/NP0 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995
+D-001,2,D2 D6,LED G,Harvatek Corporation,B1701NG--20D000314U1930,LED GREEN DIFFUSED 0805 SMD,DigiKey,https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738
+D-002,1,D7,LED R,Harvatek Corporation,B1701URO-20D000114U1930,LED RED DIFFUSED 0805 SMD,DigiKey,https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701URO-20D000114U1930/16671739
+D-009,1,D1,SM4007,Micro Commercial Co,SM4007PL-TP,DIODE GEN PURP 1KV 1A SOD123FL,DigiKey,https://www.digikey.ch/en/products/detail/micro-commercial-co/SM4007PL-TP/1793250
+D-010,1,D3,SMAJ18CA,Littelfuse Inc.,SMAJ18CA,"TVS diode, bidirectional, 18 V standoff, 29.2 V clamp, 400 W, SMA (DO-214AC)",DigiKey,https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283
+F-001,1,F1,Polyfuse 1.5A,Littelfuse Inc.,1812L150/24MR,PTC RESET FUSE 24V 1.5A 1812,DigiKey,https://www.digikey.ch/en/products/detail/littelfuse-inc/1812L150-24MR/2023969
+H-001,6,H8 H9 H10 H11 H12 H13,Spacer,Würth Elektronik,9774027151R,ROUND STANDOFF M2.5 STEEL 2.7MM,DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/9774027151R/5320625
+J-003,1,J9,USB_OTG,Amphenol ICC (FCI),10103594-0001LF,CONN RCPT USB2.0 MICRO B SMD R/A,DigiKey,https://www.digikey.ch/en/products/detail/amphenol-cs-fci/10103594-0001LF/2350351
+J-010,2,CM1 CM2,DF40C-100DS-0.4V,HIROSE,DF40C-100DS-0.4V(58),Connector: PCB to PCB; socket; female; PIN: 100; DF40C; 1.5mm stacking; with positioning bosses,TME,https://www.tme.eu/en/details/df40c-100ds-04v-58/board-to-board-connectors/hirose/df40c-100ds-0-4v-58/
+J-012,1,J10,USB_A,Molex,0676433910,CONN RCPT TYPEA 4POS R/A,DigiKey,https://www.digikey.ch/en/products/detail/molex/0676433910/3598521
+J-013,1,J28,JST PH 3,JST Sales America Inc.,B3B-PH-SM4-TB,CONN HEADER SMD 3POS 2MM,DigiKey,https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926642
+J-014,1,J14,JST PH 4,JST Sales America Inc.,B4B-PH-SM4-TB,CONN HEADER SMD 4POS 2MM,DigiKey,https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B4B-PH-SM4-TB/926643
+J-015,2,J1 J3,Jack 3.5mm,Same Sky (Formerly CUI Devices),SJ1-3525NG,CONN JACK STEREO 3.5MM R/A,DigiKey,https://www.digikey.ch/en/products/detail/same-sky-formerly-cui-devices/SJ1-3525NG/738690
+J-017,6,J5 J8 J18 J19 J20 J22,Jack 6.35mm,"Neutrik Americas, Inc.",NMJ6HCD2,"Jack 6.35 mm stereo, switched, PCB, right angle",DigiKey,https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264
+J-018,1,J6,Screw_Terminal_01x02,Würth Elektronik,691137710002,TERM BLK 2POS SIDE ENTRY 5MM PCB,DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/691137710002/6644051
+L-001,1,L5,SRN6045TA-3R3Y,Bourns Inc.,SRN6045TA-3R3Y,"3.3 µH Shielded Drum Core, Wirewound Inductor 5 A 21mOhm Nonstandard",DigiKey,https://www.digikey.ch/en/products/detail/bourns-inc/SRN6045TA-3R3Y/6155103
+L-002,4,L1 L2 L3 L4,120_100MHz,Murata Electronics,BLM18KG121TN1D,FERRITE BEAD 120 OHM 0603 1LN,DigiKey,https://www.digikey.ch/en/products/detail/murata-electronics/BLM18KG121TN1D/1982762
+Q-001,1,Q1,FDS4435BZ,onsemi,FDS4435BZ,P-Channel 30V 8.8A 2.5W Surface Mount SO-8,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/FDS4435BZ/1305763
+R-001,2,R5 R13,10R,Stackpole Electronics Inc,RNCP0805FTD10R0,"10 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197
+R-005,5,R15 R17 R21 R22 R23,2K2,Stackpole Electronics Inc,RMCF0805FT2K20,"2.2 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345
+R-006,1,R14,20K,Stackpole Electronics Inc,RMCF0805FT20K0,"20 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT20K0/1760314
+R-007,2,R12 R24,12K,Stackpole Electronics Inc,RMEF0805FT12K0,"12 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697
+R-012,2,R18 R19,3K9,Stackpole Electronics Inc,RMCF0805FT3K90,RES 3.9K OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599
+R-013,5,R25 R26 R27 R28 R29,36K,Stackpole Electronics Inc,RMCF0805FT36K0,RES 36K OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062
+R-014,5,R1 R2 R8 R11 R16,1K,Stackpole Electronics Inc,RNCP0805FTD1K00,RES 1K OHM 1% 1/4W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229
+R-015,3,R3 R7 R20,220R,Stackpole Electronics Inc,RMCF0805FT220R,RES 220 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238
+R-016,2,R6 R10,27R,Stackpole Electronics Inc,RMCF0805FT27R0,RES 27 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920
+R-017,1,R4,33R,Stackpole Electronics Inc,RMCF0805FT33R0,RES 33 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586
+SW-004,2,SW1 SW2,24P/R 24mm,Bourns Inc.,PEC11R-4225F-S0024,ROTARY ENCODER MECHANICAL 24PPR WITH PUSH SWITCH,DigiKey,https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659
+SW-005,6,SW5 SW6 SW7 SW8 SW9 SW10,Tactile Button,Würth Elektronik,430162043826,"Tactile switch SPST-NO, 12 x 12 mm, 4.3 mm high, 260 gf, SMT",DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/430162043826/9950802
+U-001,1,U6,AP64501SP-13,Diodes Incorporated,AP64501SP-13,"Buck Switching Regulator IC Positive Adjustable 0.8V 1 Output 5A 8-SOIC (0.154"", 3.90mm Width) Exposed Pad",DigiKey,https://www.digikey.ch/en/products/detail/diodes-incorporated/AP64501SP-13/10419715
+U-002,1,U5,AZ1117IH-3.3,Diodes Incorporated,AZ1117IH-3.3TRG1,Linear Voltage Regulator IC Positive Fixed 1 Output 1A SOT-223-3,DigiKey,https://www.digikey.ch/en/products/detail/diodes-incorporated/AZ1117IH-3-3TRG1/5699672
+U-004,1,U10,AP2553W6,Diodes Incorporated,AP2553W6-7,IC PWR SWITCH P-CHAN 1:1 SOT26,DigiKey,https://www.digikey.ch/en/products/detail/diodes-incorporated/AP2553W6-7/3882119
+U-005,1,U3,RP2040,Raspberry Pi,SC0914(13),IC MCU 32BIT EXT MEM 56QFN RP2040,DigiKey,https://www.digikey.ch/en/products/detail/raspberry-pi/SC0914-13/14306010
+U-006,1,U8,FSUSB42MUX,onsemi,FSUSB42MUX,IC USB SWITCH DPDT 10MSOP,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/FSUSB42MUX/2036916
+U-007,1,U9,USB2514B_Bi,Microchip Technology,USB2514BT-I/M2,IC HUB CTLR 4PORT USB 2.0 HS 36S,DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/USB2514BT-I-M2/5638486
+U-015,1,U11,TPD4EUSB30,Texas Instruments,TPD4EUSB30DQAR,TVS DIODE 5.5VWM 8VC 10USON,DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665
+U-019,1,U2,TLP2761,Toshiba Semiconductor and Storage,"TLP2761(TP,E)",HIGH SPEED LOGIC OUTPUT OPTOCOUP,DigiKey,https://www.digikey.ch/en/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713
+U-020,1,U4,W25Q128JVS,Winbond Electronics,W25Q128JVSIQ TR,IC FLASH 128MBIT SPI/QUAD 8SOIC,DigiKey,https://www.digikey.ch/en/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944
+U-021,1,U12,AT24CS01-STUM,Microchip Technology,AT24CS01-STUM-T,"IC EEPROM 1KBIT I2C 1MHZ SOT23-5, 128-bit serial number",DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/AT24CS01-STUM-T/3973063
+U-023,2,U1 U7,SN74LV1T32DCKR,Texas Instruments,SN74LV1T32DCKR,"OR Gate IC 1 Channel SC-70-5, 1.6V ~ 5.5V, 3.3 V input at 5 V supply",DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/SN74LV1T32DCKR/4515211
+Y-001,1,Y1,Crystal_Small,CTS-Frequency Controls,445C33D24M00000,CRYSTAL 24.0000MHZ 18PF SMD,DigiKey,https://www.digikey.ch/en/products/detail/cts-frequency-controls/445C33D24M00000/3135787
+Y-004,1,Y2,ABM8-272-T3,Abracon LLC,ABM8-272-T3,CRYSTAL 12.0000MHZ 10PF SMD,DigiKey,https://www.digikey.ch/en/products/detail/abracon-llc/ABM8-272-T3/22472366

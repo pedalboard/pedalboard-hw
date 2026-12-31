@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: bom test step pdf pos pnp feeders feeder-map clean
+.PHONY: bom parts test step pdf pos pnp feeders feeder-map clean
 
 GIT_HASH = $(shell git rev-parse --short HEAD)
 PROJECT_NAME = pedalboard-hw
@@ -49,13 +49,19 @@ pdf: ## export PDF (schematic and PCB)
 		--output out/$(PROJECT_NAME)-schematic.pdf \
 		$(PROJECT_NAME).kicad_sch
 
-bom: ## export BOM
+bom: ## export BOM for the import into InvenTree
 	mkdir -p out
 	kicad-cli sch export bom \
-    --preset "pedalboard" \
+		--fields 'Reference,Value,IPN,$${QUANTITY}' \
+		--labels 'References,Value,IPN,Qty' \
+		--group-by 'IPN,Value' \
+		--ref-range-delimiter '' \
+		--exclude-dnp \
 		--output out/$(PROJECT_NAME)-bom.csv \
 		$(PROJECT_NAME).kicad_sch
-	../dotgithub/scripts/bon2inventree out/$(PROJECT_NAME)-bom.csv out/$(PROJECT_NAME)-inventree-bom.csv
+
+parts: bom ## update parts.csv from InvenTree (needs access to InvenTree)
+	../dotgithub/scripts/inventree-parts out/$(PROJECT_NAME)-bom.csv parts.csv
 
 pos: ## export Position file
 	mkdir -p out

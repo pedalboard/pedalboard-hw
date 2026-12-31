@@ -17,6 +17,9 @@
 - Input voltage is 9 V to 18 V, because the fuse is rated for 24 V and the capacitors for 25 V
 - D3 (SMAJ18CA) protects the power input against voltage spikes
 - Input voltage range printed next to the power input
+- Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
+- 10 µF capacitors are X5R, J6 is a Würth terminal, as built in v4.0.0
+- J27 is only the place for the sound card, the pin headers are in the parts list of the sound card
 
 ## 4.0.0 - Pedalboard Display and USB - 2024.10.16
 
