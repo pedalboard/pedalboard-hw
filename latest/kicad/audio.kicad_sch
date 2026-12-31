@@ -8836,7 +8836,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "Notes" "Audio IN Left"
 			(at 69.85 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8847,7 +8847,7 @@
 				)
 			)
 		)
-		(property "Notes" "Audio IN Left"
+		(property "IPN" "J-017"
 			(at 69.85 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9106,9 +9106,8 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701URO-20D000114U1930/16671739"
+		(property "Sim.Pins" "1=K 2=A"
 			(at 276.86 40.64 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9117,8 +9116,9 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
+		(property "IPN" "D-002"
 			(at 276.86 40.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9285,18 +9285,7 @@
 				)
 			)
 		)
-		(property "Notes" "DF40C-100DS-0.4V(51)"
-			(at 73.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476"
+		(property "IPN" "J-010"
 			(at 73.66 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9757,7 +9746,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
+		(property "IPN" "U-023"
 			(at 255.27 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9859,18 +9848,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
-			(at 276.86 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "Resistor 2.2K 1% 63mW"
+		(property "IPN" "R-005"
 			(at 276.86 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10042,7 +10020,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "Notes" "Audio IN Right"
 			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10053,7 +10031,7 @@
 				)
 			)
 		)
-		(property "Notes" "Audio IN Right"
+		(property "IPN" "J-017"
 			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10174,7 +10152,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10234,7 +10212,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Notes" "The sound card is soldered here, its parts list has the pin headers"
 			(at 184.15 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10552,9 +10530,8 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738"
+		(property "Sim.Pins" "1=K 2=A"
 			(at 252.73 26.67 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10563,8 +10540,9 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
+		(property "IPN" "D-001"
 			(at 252.73 26.67 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10891,7 +10869,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "Notes" "Audio OUT Left"
 			(at 275.59 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10902,7 +10880,7 @@
 				)
 			)
 		)
-		(property "Notes" "Audio OUT Left"
+		(property "IPN" "J-017"
 			(at 275.59 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11006,7 +10984,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "Notes" "Audio OUT Right"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11017,7 +10995,7 @@
 				)
 			)
 		)
-		(property "Notes" "Audio OUT Right"
+		(property "IPN" "J-017"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11197,7 +11175,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+		(property "IPN" "R-014"
 			(at 260.35 26.67 0)
 			(hide yes)
 			(show_name no)

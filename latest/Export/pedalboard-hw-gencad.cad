@@ -3786,7 +3786,7 @@ PART "10u"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_1"
-PART "100n"
+PART "1n"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_2"
@@ -4026,7 +4026,7 @@ PART "Spacer"
 PACKAGE "Pedalboard Library:WA-SMSI_M2.5"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric"
-PART "220R"
+PART "2K2"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_0"
@@ -4034,11 +4034,11 @@ PART "36K"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_1"
-PART "2K2"
+PART "36K"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_2"
-PART "2K2"
+PART "220R"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Symbol:OSHW-Logo_7.5x8mm_SilkScreen"

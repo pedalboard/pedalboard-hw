@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-31T01:00:06")
+		(date "2026-12-31T01:41:01")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "33f7766c")
+			(name "GIT_HASH") "59184c78")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 33f7766c")
+					(value "Git commit hash: 59184c78")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 33f7766c")
+					(value "Git commit hash: 59184c78")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 33f7766c")
+					(value "Git commit hash: 59184c78")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 33f7766c")
+					(value "Git commit hash: 59184c78")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 33f7766c")
+					(value "Git commit hash: 59184c78")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 33f7766c")
+					(value "Git commit hash: 59184c78")
 				)
 				(comment
 					(number "4")
@@ -801,13 +801,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
-				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -822,20 +816,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
-			)
-			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -879,9 +861,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "25V/10%")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724")
+					(name "IPN") "C-010")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -896,12 +876,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "25V/10%")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724")
+				(name "IPN")
+				(value "C-010")
 			)
 			(property
 				(name "Sheetname")
@@ -945,13 +921,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -966,20 +936,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1023,9 +981,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "25V/10%")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724")
+					(name "IPN") "C-010")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1040,12 +996,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "25V/10%")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724")
+				(name "IPN")
+				(value "C-010")
 			)
 			(property
 				(name "Sheetname")
@@ -1089,13 +1041,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1110,20 +1056,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1167,13 +1101,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1188,20 +1116,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1245,13 +1161,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1266,20 +1176,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1323,13 +1221,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1344,20 +1236,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1401,13 +1281,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1422,20 +1296,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1479,13 +1341,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1500,20 +1356,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1557,13 +1401,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1578,20 +1416,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1635,9 +1461,7 @@
 			(datasheet "https://www.seielect.com/Catalog/SEI-CML.PDF")
 			(fields
 				(field
-					(name "Notes") "50V/5%")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046")
+					(name "IPN") "C-002")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1652,12 +1476,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "50V/5%")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046")
+				(name "IPN")
+				(value "C-002")
 			)
 			(property
 				(name "Sheetname")
@@ -1701,13 +1521,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1722,20 +1536,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1779,9 +1581,7 @@
 			(datasheet "https://www.seielect.com/Catalog/SEI-CML.PDF")
 			(fields
 				(field
-					(name "Notes") "50V/5%")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046")
+					(name "IPN") "C-002")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1796,12 +1596,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "50V/5%")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046")
+				(name "IPN")
+				(value "C-002")
 			)
 			(property
 				(name "Sheetname")
@@ -1845,13 +1641,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1866,20 +1656,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1923,7 +1701,7 @@
 			(datasheet "https://www.mccsemi.com/pdf/Products/SM4001PL-SM4007PL(SOD-123FL).PDF")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/micro-commercial-co/SM4007PL-TP/1793250")
+					(name "IPN") "D-009")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123F")
 				(field
@@ -1938,8 +1716,8 @@
 				(description "100V 0.15A standard switching diode, DO-35")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/micro-commercial-co/SM4007PL-TP/1793250")
+				(name "IPN")
+				(value "D-009")
 			)
 			(property
 				(name "Sheetname")
@@ -1983,9 +1761,9 @@
 			(description "Light emitting diode")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738")
-				(field
 					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "IPN") "D-001")
 				(field
 					(name "Footprint") "LED_SMD:LED_0805_2012Metric")
 				(field
@@ -2000,12 +1778,12 @@
 				(description "Light emitting diode")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738")
-			)
-			(property
 				(name "Sim.Pins")
 				(value "1=K 2=A")
+			)
+			(property
+				(name "IPN")
+				(value "D-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2099,9 +1877,9 @@
 			(datasheet "https://www.we-online.com/components/products/datasheet/9774027151R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+					(name "Notes") "Optional, on the bottom side")
 				(field
-					(name "Notes") "MIDI In")
+					(name "IPN") "H-001")
 				(field
 					(name "Footprint") "Pedalboard Library:WA-SMSI_M2.5")
 				(field
@@ -2116,12 +1894,12 @@
 				(description "Mounting Hole without connection")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+				(name "Notes")
+				(value "Optional, on the bottom side")
 			)
 			(property
-				(name "Notes")
-				(value "MIDI In")
+				(name "IPN")
+				(value "H-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2158,9 +1936,9 @@
 			(datasheet "https://www.we-online.com/components/products/datasheet/9774027151R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+					(name "Notes") "Optional, on the bottom side")
 				(field
-					(name "Notes") "MIDI In")
+					(name "IPN") "H-001")
 				(field
 					(name "Footprint") "Pedalboard Library:WA-SMSI_M2.5")
 				(field
@@ -2175,12 +1953,12 @@
 				(description "Mounting Hole without connection")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+				(name "Notes")
+				(value "Optional, on the bottom side")
 			)
 			(property
-				(name "Notes")
-				(value "MIDI In")
+				(name "IPN")
+				(value "H-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2217,9 +1995,9 @@
 			(datasheet "https://www.we-online.com/components/products/datasheet/9774027151R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+					(name "Notes") "Optional, on the bottom side")
 				(field
-					(name "Notes") "MIDI In")
+					(name "IPN") "H-001")
 				(field
 					(name "Footprint") "Pedalboard Library:WA-SMSI_M2.5")
 				(field
@@ -2234,12 +2012,12 @@
 				(description "Mounting Hole without connection")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+				(name "Notes")
+				(value "Optional, on the bottom side")
 			)
 			(property
-				(name "Notes")
-				(value "MIDI In")
+				(name "IPN")
+				(value "H-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2276,9 +2054,9 @@
 			(datasheet "https://www.we-online.com/components/products/datasheet/9774027151R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+					(name "Notes") "Optional, on the bottom side")
 				(field
-					(name "Notes") "MIDI In")
+					(name "IPN") "H-001")
 				(field
 					(name "Footprint") "Pedalboard Library:WA-SMSI_M2.5")
 				(field
@@ -2293,12 +2071,12 @@
 				(description "Mounting Hole without connection")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+				(name "Notes")
+				(value "Optional, on the bottom side")
 			)
 			(property
-				(name "Notes")
-				(value "MIDI In")
+				(name "IPN")
+				(value "H-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2335,9 +2113,9 @@
 			(datasheet "https://www.we-online.com/components/products/datasheet/9774027151R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+					(name "Notes") "Optional, on the bottom side")
 				(field
-					(name "Notes") "MIDI In")
+					(name "IPN") "H-001")
 				(field
 					(name "Footprint") "Pedalboard Library:WA-SMSI_M2.5")
 				(field
@@ -2352,12 +2130,12 @@
 				(description "Mounting Hole without connection")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+				(name "Notes")
+				(value "Optional, on the bottom side")
 			)
 			(property
-				(name "Notes")
-				(value "MIDI In")
+				(name "IPN")
+				(value "H-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2394,9 +2172,9 @@
 			(datasheet "https://www.we-online.com/components/products/datasheet/9774027151R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+					(name "Notes") "Optional, on the bottom side")
 				(field
-					(name "Notes") "MIDI In")
+					(name "IPN") "H-001")
 				(field
 					(name "Footprint") "Pedalboard Library:WA-SMSI_M2.5")
 				(field
@@ -2411,12 +2189,12 @@
 				(description "Mounting Hole without connection")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625")
+				(name "Notes")
+				(value "Optional, on the bottom side")
 			)
 			(property
-				(name "Notes")
-				(value "MIDI In")
+				(name "IPN")
+				(value "H-001")
 			)
 			(property
 				(name "Sheetname")
@@ -2453,9 +2231,9 @@
 			(datasheet "https://www.cuidevices.com/product/resource/sj1-352xng.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690")
-				(field
 					(name "Notes") "MIDI Out")
+				(field
+					(name "IPN") "J-015")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_3.5mm_CUI_SJ1-3525N_Horizontal")
 				(field
@@ -2470,12 +2248,12 @@
 				(description "Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690")
-			)
-			(property
 				(name "Notes")
 				(value "MIDI Out")
+			)
+			(property
+				(name "IPN")
+				(value "J-015")
 			)
 			(property
 				(name "Sheetname")
@@ -2606,7 +2384,7 @@
 			(datasheet "https://www.cuidevices.com/product/resource/sj1-352xng.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690")
+					(name "IPN") "J-015")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_3.5mm_CUI_SJ1-3525N_Horizontal")
 				(field
@@ -2621,8 +2399,8 @@
 				(description "Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690")
+				(name "IPN")
+				(value "J-015")
 			)
 			(property
 				(name "Sheetname")
@@ -2753,9 +2531,9 @@
 			(datasheet "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-				(field
 					(name "Notes") "EXP1")
+				(field
+					(name "IPN") "J-017")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
@@ -2770,12 +2548,12 @@
 				(description "M Series, 6.35mm (1/4in) stereo jack, switched, with chrome ferrule and straight PCB pins")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-			)
-			(property
 				(name "Notes")
 				(value "EXP1")
+			)
+			(property
+				(name "IPN")
+				(value "J-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2831,9 +2609,9 @@
 			(datasheet "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-				(field
 					(name "Notes") "EXP2")
+				(field
+					(name "IPN") "J-017")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
@@ -2848,12 +2626,12 @@
 				(description "M Series, 6.35mm (1/4in) stereo jack, switched, with chrome ferrule and straight PCB pins")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-			)
-			(property
 				(name "Notes")
 				(value "EXP2")
+			)
+			(property
+				(name "IPN")
+				(value "J-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2969,7 +2747,7 @@
 			(datasheet "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833")
+					(name "IPN") "J-014")
 				(field
 					(name "Footprint") "Pedalboard Library:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical")
 				(field
@@ -2984,8 +2762,8 @@
 				(description "Generic connector, single row, 01x04, script generated")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833")
+				(name "IPN")
+				(value "J-014")
 			)
 			(property
 				(name "Sheetname")
@@ -3040,9 +2818,6 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612")
 				(field
-					(name "Notes")
-				)
-				(field
 					(name "Footprint") "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical")
 				(field
 					(name "Datasheet") "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
@@ -3058,10 +2833,6 @@
 			(property
 				(name "Supplier")
 				(value "https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612")
-			)
-			(property
-				(name "Notes")
-				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -3113,9 +2884,6 @@
 				(field
 					(name "Supplier") "https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612")
 				(field
-					(name "Notes")
-				)
-				(field
 					(name "Footprint") "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical")
 				(field
 					(name "Datasheet") "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
@@ -3131,10 +2899,6 @@
 			(property
 				(name "Supplier")
 				(value "https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612")
-			)
-			(property
-				(name "Notes")
-				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -3298,7 +3062,7 @@
 			(datasheet "https://www.murata.com/products/productdata/8796738650142/ENFA0003.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+					(name "IPN") "L-002")
 				(field
 					(name "Footprint") "Inductor_SMD:L_0603_1608Metric")
 				(field
@@ -3313,8 +3077,8 @@
 				(description "Inductor with ferrite core")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+				(name "IPN")
+				(value "L-002")
 			)
 			(property
 				(name "Sheetname")
@@ -3358,7 +3122,7 @@
 			(datasheet "https://www.murata.com/products/productdata/8796738650142/ENFA0003.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+					(name "IPN") "L-002")
 				(field
 					(name "Footprint") "Inductor_SMD:L_0603_1608Metric")
 				(field
@@ -3373,8 +3137,8 @@
 				(description "Inductor with ferrite core")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+				(name "IPN")
+				(value "L-002")
 			)
 			(property
 				(name "Sheetname")
@@ -3418,7 +3182,7 @@
 			(datasheet "https://www.murata.com/products/productdata/8796738650142/ENFA0003.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+					(name "IPN") "L-002")
 				(field
 					(name "Footprint") "Inductor_SMD:L_0603_1608Metric")
 				(field
@@ -3433,8 +3197,8 @@
 				(description "Inductor with ferrite core")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+				(name "IPN")
+				(value "L-002")
 			)
 			(property
 				(name "Sheetname")
@@ -3478,7 +3242,7 @@
 			(datasheet "https://www.murata.com/products/productdata/8796738650142/ENFA0003.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+					(name "IPN") "L-002")
 				(field
 					(name "Footprint") "Inductor_SMD:L_0603_1608Metric")
 				(field
@@ -3493,8 +3257,8 @@
 				(description "Inductor with ferrite core")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762")
+				(name "IPN")
+				(value "L-002")
 			)
 			(property
 				(name "Sheetname")
@@ -3538,7 +3302,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "IPN") "R-014")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3553,8 +3317,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(name "IPN")
+				(value "R-014")
 			)
 			(property
 				(name "Sheetname")
@@ -3598,7 +3362,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "IPN") "R-014")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3613,8 +3377,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(name "IPN")
+				(value "R-014")
 			)
 			(property
 				(name "Sheetname")
@@ -3658,7 +3422,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238")
+					(name "IPN") "R-015")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3673,8 +3437,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238")
+				(name "IPN")
+				(value "R-015")
 			)
 			(property
 				(name "Sheetname")
@@ -3718,7 +3482,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586")
+					(name "IPN") "R-017")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3733,8 +3497,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586")
+				(name "IPN")
+				(value "R-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3778,9 +3542,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197")
-				(field
-					(name "Notes") "Resistor 10R 1% 63mW")
+					(name "IPN") "R-001")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3795,12 +3557,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197")
-			)
-			(property
-				(name "Notes")
-				(value "Resistor 10R 1% 63mW")
+				(name "IPN")
+				(value "R-001")
 			)
 			(property
 				(name "Sheetname")
@@ -3844,7 +3602,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920")
+					(name "IPN") "R-016")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3859,8 +3617,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920")
+				(name "IPN")
+				(value "R-016")
 			)
 			(property
 				(name "Sheetname")
@@ -3904,7 +3662,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "IPN") "R-014")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3919,8 +3677,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(name "IPN")
+				(value "R-014")
 			)
 			(property
 				(name "Sheetname")
@@ -4021,7 +3779,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920")
+					(name "IPN") "R-016")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -4036,8 +3794,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920")
+				(name "IPN")
+				(value "R-016")
 			)
 			(property
 				(name "Sheetname")
@@ -4081,7 +3839,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "IPN") "R-014")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -4096,8 +3854,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(name "IPN")
+				(value "R-014")
 			)
 			(property
 				(name "Sheetname")
@@ -4141,7 +3899,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599")
+					(name "IPN") "R-012")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -4156,8 +3914,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599")
+				(name "IPN")
+				(value "R-012")
 			)
 			(property
 				(name "Sheetname")
@@ -4201,7 +3959,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599")
+					(name "IPN") "R-012")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -4216,8 +3974,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599")
+				(name "IPN")
+				(value "R-012")
 			)
 			(property
 				(name "Sheetname")
@@ -4261,7 +4019,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+					(name "IPN") "R-005")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -4276,8 +4034,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+				(name "IPN")
+				(value "R-005")
 			)
 			(property
 				(name "Sheetname")
@@ -4321,9 +4079,9 @@
 			(datasheet "https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659")
-				(field
 					(name "Notes") "VOL")
+				(field
+					(name "IPN") "SW-004")
 				(field
 					(name "Footprint") "Pedalboard Library:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles")
 				(field
@@ -4338,12 +4096,12 @@
 				(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659")
-			)
-			(property
 				(name "Notes")
 				(value "VOL")
+			)
+			(property
+				(name "IPN")
+				(value "SW-004")
 			)
 			(property
 				(name "Sheetname")
@@ -4396,9 +4154,9 @@
 			(datasheet "https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659")
-				(field
 					(name "Notes") "GAIN")
+				(field
+					(name "IPN") "SW-004")
 				(field
 					(name "Footprint") "Pedalboard Library:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles")
 				(field
@@ -4413,12 +4171,12 @@
 				(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659")
-			)
-			(property
 				(name "Notes")
 				(value "GAIN")
+			)
+			(property
+				(name "IPN")
+				(value "SW-004")
 			)
 			(property
 				(name "Sheetname")
@@ -4471,9 +4229,9 @@
 			(datasheet "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338")
-				(field
 					(name "Notes") "Boot")
+				(field
+					(name "IPN") "SW-002")
 				(field
 					(name "Footprint") "Button_Switch_SMD:SW_SPST_B3U-1000P")
 				(field
@@ -4488,12 +4246,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338")
-			)
-			(property
 				(name "Notes")
 				(value "Boot")
+			)
+			(property
+				(name "IPN")
+				(value "SW-002")
 			)
 			(property
 				(name "Sheetname")
@@ -4540,9 +4298,9 @@
 			(datasheet "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338")
-				(field
 					(name "Notes") "Reset")
+				(field
+					(name "IPN") "SW-002")
 				(field
 					(name "Footprint") "Button_Switch_SMD:SW_SPST_B3U-1000P")
 				(field
@@ -4557,12 +4315,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338")
-			)
-			(property
 				(name "Notes")
 				(value "Reset")
+			)
+			(property
+				(name "IPN")
+				(value "SW-002")
 			)
 			(property
 				(name "Sheetname")
@@ -4606,16 +4364,16 @@
 			(ref "SW5")
 			(value "Tactile Button")
 			(footprint "Pedalboard Library:SW_PUSH-12mm_Wuerth")
-			(datasheet "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+			(datasheet "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 			(fields
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
 				(field
 					(name "Notes") "D")
 				(field
+					(name "IPN") "SW-005")
+				(field
 					(name "Footprint") "Pedalboard Library:SW_PUSH-12mm_Wuerth")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 				(field
 					(name "Description")
 				)
@@ -4626,12 +4384,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
-			)
-			(property
 				(name "Notes")
 				(value "D")
+			)
+			(property
+				(name "IPN")
+				(value "SW-005")
 			)
 			(property
 				(name "Sheetname")
@@ -4675,16 +4433,16 @@
 			(ref "SW6")
 			(value "Tactile Button")
 			(footprint "Pedalboard Library:SW_PUSH-12mm_Wuerth")
-			(datasheet "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+			(datasheet "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 			(fields
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
 				(field
 					(name "Notes") "E")
 				(field
+					(name "IPN") "SW-005")
+				(field
 					(name "Footprint") "Pedalboard Library:SW_PUSH-12mm_Wuerth")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 				(field
 					(name "Description")
 				)
@@ -4695,12 +4453,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
-			)
-			(property
 				(name "Notes")
 				(value "E")
+			)
+			(property
+				(name "IPN")
+				(value "SW-005")
 			)
 			(property
 				(name "Sheetname")
@@ -4744,16 +4502,16 @@
 			(ref "SW7")
 			(value "Tactile Button")
 			(footprint "Pedalboard Library:SW_PUSH-12mm_Wuerth")
-			(datasheet "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+			(datasheet "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 			(fields
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
 				(field
 					(name "Notes") "F")
 				(field
+					(name "IPN") "SW-005")
+				(field
 					(name "Footprint") "Pedalboard Library:SW_PUSH-12mm_Wuerth")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 				(field
 					(name "Description")
 				)
@@ -4764,12 +4522,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
-			)
-			(property
 				(name "Notes")
 				(value "F")
+			)
+			(property
+				(name "IPN")
+				(value "SW-005")
 			)
 			(property
 				(name "Sheetname")
@@ -4813,16 +4571,16 @@
 			(ref "SW8")
 			(value "Tactile Button")
 			(footprint "Pedalboard Library:SW_PUSH-12mm_Wuerth")
-			(datasheet "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+			(datasheet "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 			(fields
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
 				(field
 					(name "Notes") "A")
 				(field
+					(name "IPN") "SW-005")
+				(field
 					(name "Footprint") "Pedalboard Library:SW_PUSH-12mm_Wuerth")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 				(field
 					(name "Description")
 				)
@@ -4833,12 +4591,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
-			)
-			(property
 				(name "Notes")
 				(value "A")
+			)
+			(property
+				(name "IPN")
+				(value "SW-005")
 			)
 			(property
 				(name "Sheetname")
@@ -4882,16 +4640,16 @@
 			(ref "SW9")
 			(value "Tactile Button")
 			(footprint "Pedalboard Library:SW_PUSH-12mm_Wuerth")
-			(datasheet "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+			(datasheet "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 			(fields
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
 				(field
 					(name "Notes") "B")
 				(field
+					(name "IPN") "SW-005")
+				(field
 					(name "Footprint") "Pedalboard Library:SW_PUSH-12mm_Wuerth")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 				(field
 					(name "Description")
 				)
@@ -4902,12 +4660,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
-			)
-			(property
 				(name "Notes")
 				(value "B")
+			)
+			(property
+				(name "IPN")
+				(value "SW-005")
 			)
 			(property
 				(name "Sheetname")
@@ -4951,16 +4709,16 @@
 			(ref "SW10")
 			(value "Tactile Button")
 			(footprint "Pedalboard Library:SW_PUSH-12mm_Wuerth")
-			(datasheet "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+			(datasheet "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 			(fields
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
 				(field
 					(name "Notes") "C")
 				(field
+					(name "IPN") "SW-005")
+				(field
 					(name "Footprint") "Pedalboard Library:SW_PUSH-12mm_Wuerth")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430172043816.pdf")
+					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/430162043826.pdf")
 				(field
 					(name "Description")
 				)
@@ -4971,12 +4729,12 @@
 				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802")
-			)
-			(property
 				(name "Notes")
 				(value "C")
+			)
+			(property
+				(name "IPN")
+				(value "SW-005")
 			)
 			(property
 				(name "Sheetname")
@@ -5075,7 +4833,7 @@
 			(description "15-Mbps inverting photocouple,5 kVrms, 2.7 - 5.5 Vdd, push-pull output")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713")
+					(name "IPN") "U-019")
 				(field
 					(name "Footprint") "Package_SO:SO-6L_10x3.84mm_P1.27mm")
 				(field
@@ -5089,8 +4847,8 @@
 				(description "15-Mbps inverting photocouple,5 kVrms, 2.7 - 5.5 Vdd, push-pull output")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713")
+				(name "IPN")
+				(value "U-019")
 			)
 			(property
 				(name "Sheetname")
@@ -5146,7 +4904,7 @@
 			(datasheet "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/raspberry-pi/SC0914-13/14306010")
+					(name "IPN") "U-005")
 				(field
 					(name "Footprint") "Pedalboard Library:RP2040-QFN-56")
 				(field
@@ -5161,8 +4919,8 @@
 				(description "A microcontroller by Raspberry Pi")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/raspberry-pi/SC0914-13/14306010")
+				(name "IPN")
+				(value "U-005")
 			)
 			(property
 				(name "Sheetname")
@@ -5363,7 +5121,7 @@
 			(datasheet "https://www.winbond.com/resource-files/w25q128jv%20revf%2003272018%20plus.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944")
+					(name "IPN") "U-020")
 				(field
 					(name "Footprint") "Pedalboard Library:SOIC-8_5.23x5.23mm_P1.27mm")
 				(field
@@ -5378,8 +5136,8 @@
 				(description "Flash Memory")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944")
+				(name "IPN")
+				(value "U-020")
 			)
 			(property
 				(name "Sheetname")
@@ -5438,7 +5196,7 @@
 			(description "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS01-STUM-T/3973063")
+					(name "IPN") "U-021")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -5452,8 +5210,8 @@
 				(description "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS01-STUM-T/3973063")
+				(name "IPN")
+				(value "U-021")
 			)
 			(property
 				(name "Sheetname")
@@ -5506,7 +5264,7 @@
 			(datasheet "https://abracon.com/datasheets/ABM8-272-T3.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/abracon-llc/ABM8-272-T3/22472366")
+					(name "IPN") "Y-004")
 				(field
 					(name "Footprint") "Pedalboard Library:ABM8-272-T3_ABR")
 				(field
@@ -5521,8 +5279,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/abracon-llc/ABM8-272-T3/22472366")
+				(name "IPN")
+				(value "Y-004")
 			)
 			(property
 				(name "Sheetname")
@@ -5572,9 +5330,7 @@
 			(datasheet "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
 			(fields
 				(field
-					(name "Notes") "DF40C-100DS-0.4V(51)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
+					(name "IPN") "J-010")
 				(field
 					(name "Footprint") "Pedalboard Library:CM-Socket_DF40C-100DS_Pins1-100")
 				(field
@@ -5589,12 +5345,8 @@
 				(description "")
 			)
 			(property
-				(name "Notes")
-				(value "DF40C-100DS-0.4V(51)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
+				(name "IPN")
+				(value "J-010")
 			)
 			(property
 				(name "Sheetname")
@@ -5924,9 +5676,9 @@
 			(description "Light emitting diode")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738")
-				(field
 					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "IPN") "D-001")
 				(field
 					(name "Footprint") "LED_SMD:LED_0805_2012Metric")
 				(field
@@ -5941,12 +5693,12 @@
 				(description "Light emitting diode")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738")
-			)
-			(property
 				(name "Sim.Pins")
 				(value "1=K 2=A")
+			)
+			(property
+				(name "IPN")
+				(value "D-001")
 			)
 			(property
 				(name "Sheetname")
@@ -5990,9 +5742,9 @@
 			(description "Light emitting diode")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701URO-20D000114U1930/16671739")
-				(field
 					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "IPN") "D-002")
 				(field
 					(name "Footprint") "LED_SMD:LED_0805_2012Metric")
 				(field
@@ -6007,12 +5759,12 @@
 				(description "Light emitting diode")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701URO-20D000114U1930/16671739")
-			)
-			(property
 				(name "Sim.Pins")
 				(value "1=K 2=A")
+			)
+			(property
+				(name "IPN")
+				(value "D-002")
 			)
 			(property
 				(name "Sheetname")
@@ -6316,9 +6068,9 @@
 			(datasheet "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-				(field
 					(name "Notes") "Audio IN Right")
+				(field
+					(name "IPN") "J-017")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
@@ -6333,12 +6085,12 @@
 				(description "M Series, 6.35mm (1/4in) stereo jack, switched, with chrome ferrule and straight PCB pins")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-			)
-			(property
 				(name "Notes")
 				(value "Audio IN Right")
+			)
+			(property
+				(name "IPN")
+				(value "J-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6394,9 +6146,9 @@
 			(datasheet "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-				(field
 					(name "Notes") "Audio OUT Left")
+				(field
+					(name "IPN") "J-017")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
@@ -6411,12 +6163,12 @@
 				(description "M Series, 6.35mm (1/4in) stereo jack, switched, with chrome ferrule and straight PCB pins")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-			)
-			(property
 				(name "Notes")
 				(value "Audio OUT Left")
+			)
+			(property
+				(name "IPN")
+				(value "J-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6472,9 +6224,9 @@
 			(datasheet "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-				(field
 					(name "Notes") "Audio OUT Right")
+				(field
+					(name "IPN") "J-017")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
@@ -6489,12 +6241,12 @@
 				(description "M Series, 6.35mm (1/4in) stereo jack, switched, with chrome ferrule and straight PCB pins")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-			)
-			(property
 				(name "Notes")
 				(value "Audio OUT Right")
+			)
+			(property
+				(name "IPN")
+				(value "J-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6550,9 +6302,9 @@
 			(datasheet "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-				(field
 					(name "Notes") "Audio IN Left")
+				(field
+					(name "IPN") "J-017")
 				(field
 					(name "Footprint") "Pedalboard Library:Jack_6.35mm_Horizontal")
 				(field
@@ -6567,12 +6319,12 @@
 				(description "M Series, 6.35mm (1/4in) stereo jack, switched, with chrome ferrule and straight PCB pins")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264")
-			)
-			(property
 				(name "Notes")
 				(value "Audio IN Left")
+			)
+			(property
+				(name "IPN")
+				(value "J-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6627,8 +6379,7 @@
 			(footprint "Pedalboard Library:Pedalboard_Soundcard")
 			(fields
 				(field
-					(name "Supplier")
-				)
+					(name "Notes") "The sound card is soldered here, its parts list has the pin headers")
 				(field
 					(name "Footprint") "Pedalboard Library:Pedalboard_Soundcard")
 				(field
@@ -6644,8 +6395,8 @@
 				(description "Sound Card (Based on HifiBerry DAC/ADC pro)")
 			)
 			(property
-				(name "Supplier")
-				(value "")
+				(name "Notes")
+				(value "The sound card is soldered here, its parts list has the pin headers")
 			)
 			(property
 				(name "Sheetname")
@@ -6654,6 +6405,9 @@
 			(property
 				(name "Sheetfile")
 				(value "audio.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
 			)
 			(property
 				(name "ki_keywords")
@@ -7067,7 +6821,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+					(name "IPN") "R-014")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -7082,8 +6836,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229")
+				(name "IPN")
+				(value "R-014")
 			)
 			(property
 				(name "Sheetname")
@@ -7127,9 +6881,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
-				(field
-					(name "Notes") "Resistor 2.2K 1% 63mW")
+					(name "IPN") "R-005")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -7144,12 +6896,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
-			)
-			(property
-				(name "Notes")
-				(value "Resistor 2.2K 1% 63mW")
+				(name "IPN")
+				(value "R-005")
 			)
 			(property
 				(name "Sheetname")
@@ -7193,7 +6941,7 @@
 			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
+					(name "IPN") "U-023")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
 				(field
@@ -7208,8 +6956,8 @@
 				(description "Single OR Gage")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
+				(name "IPN")
+				(value "U-023")
 			)
 			(property
 				(name "Sheetname")
@@ -7254,9 +7002,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7271,12 +7017,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7320,9 +7062,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7337,12 +7077,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7386,9 +7122,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7403,12 +7137,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7452,9 +7182,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7469,12 +7197,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7518,9 +7242,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7535,12 +7257,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7584,9 +7302,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7601,12 +7317,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7650,9 +7362,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7667,12 +7377,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7716,9 +7422,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7733,12 +7437,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7782,9 +7482,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7799,12 +7497,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7848,9 +7542,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7865,12 +7557,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7914,9 +7602,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7931,12 +7617,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -7980,9 +7662,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7997,12 +7677,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -8046,9 +7722,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "1000 pF, 50 V")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+					(name "IPN") "C-004")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8063,12 +7737,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "1000 pF, 50 V")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+				(name "IPN")
+				(value "C-004")
 			)
 			(property
 				(name "Sheetname")
@@ -8112,11 +7782,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Digikey") "1276-1180-1-ND")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8131,16 +7797,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -8184,9 +7842,7 @@
 			(datasheet "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM2165C2A122JA01-01.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/murata-electronics/GRM2165C2A122JA01D/2544699")
-				(field
-					(name "Notes") "10% 10V Ceramic Capacitor X5R")
+					(name "IPN") "C-005")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8201,12 +7857,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/murata-electronics/GRM2165C2A122JA01D/2544699")
-			)
-			(property
-				(name "Notes")
-				(value "10% 10V Ceramic Capacitor X5R")
+				(name "IPN")
+				(value "C-005")
 			)
 			(property
 				(name "Sheetname")
@@ -8250,9 +7902,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8267,12 +7917,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -8316,9 +7962,7 @@
 			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C49.pdf")
 			(fields
 				(field
-					(name "Notes") "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418")
+					(name "IPN") "C-006")
 				(field
 					(name "Footprint") "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D")
 				(field
@@ -8333,12 +7977,8 @@
 				(description "Polarized capacitor")
 			)
 			(property
-				(name "Notes")
-				(value "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418")
+				(name "IPN")
+				(value "C-006")
 			)
 			(property
 				(name "Sheetname")
@@ -8382,9 +8022,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "1000 pF, 50 V")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+					(name "IPN") "C-004")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8399,12 +8037,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "1000 pF, 50 V")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+				(name "IPN")
+				(value "C-004")
 			)
 			(property
 				(name "Sheetname")
@@ -8448,11 +8082,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Digikey") "1276-1180-1-ND")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8467,16 +8097,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -8520,9 +8142,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8537,12 +8157,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -8586,9 +8202,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -8603,12 +8217,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
-			)
-			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -8653,9 +8263,7 @@
 			(description "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283")
-				(field
-					(name "Notes") "TVS diode bidirectional 18V 400W SMA (DO-214AC)")
+					(name "IPN") "D-010")
 				(field
 					(name "Footprint") "Diode_SMD:D_SMA")
 				(field
@@ -8669,12 +8277,8 @@
 				(description "400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283")
-			)
-			(property
-				(name "Notes")
-				(value "TVS diode bidirectional 18V 400W SMA (DO-214AC)")
+				(name "IPN")
+				(value "D-010")
 			)
 			(property
 				(name "Sheetname")
@@ -8718,7 +8322,7 @@
 			(datasheet "https://www.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_1812l_datasheet.pdf.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/littelfuse-inc/1812L150-24MR/2023969")
+					(name "IPN") "F-001")
 				(field
 					(name "Footprint") "Fuse:Fuse_1812_4532Metric")
 				(field
@@ -8733,8 +8337,8 @@
 				(description "Resettable fuse, polymeric positive temperature coefficient")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/littelfuse-inc/1812L150-24MR/2023969")
+				(name "IPN")
+				(value "F-001")
 			)
 			(property
 				(name "Sheetname")
@@ -8775,14 +8379,14 @@
 			(ref "J6")
 			(value "Screw_Terminal_01x02")
 			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal")
-			(datasheet "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-2-1715022?type=pdf")
+			(datasheet "https://www.we-online.com/catalog/datasheet/691137710002.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/phoenix-contact/1715022/260626")
+					(name "IPN") "J-018")
 				(field
 					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal")
 				(field
-					(name "Datasheet") "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-2-1715022?type=pdf")
+					(name "Datasheet") "https://www.we-online.com/catalog/datasheet/691137710002.pdf")
 				(field
 					(name "Description")
 				)
@@ -8793,8 +8397,8 @@
 				(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/phoenix-contact/1715022/260626")
+				(name "IPN")
+				(value "J-018")
 			)
 			(property
 				(name "Sheetname")
@@ -8904,9 +8508,7 @@
 			(datasheet "https://www.bourns.com/docs/Product-Datasheets/SRN6045TA.pdf")
 			(fields
 				(field
-					(name "Notes") "3.3µH Semi-Shielded Wirewound Inductor 7.8A 21mOhm Nonstandard")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/bourns-inc/SRN6045TA-3R3Y/6155103")
+					(name "IPN") "L-001")
 				(field
 					(name "Footprint") "Inductor_SMD:L_Bourns_SRN6045TA")
 				(field
@@ -8921,12 +8523,8 @@
 				(description "Inductor")
 			)
 			(property
-				(name "Notes")
-				(value "3.3µH Semi-Shielded Wirewound Inductor 7.8A 21mOhm Nonstandard")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/bourns-inc/SRN6045TA-3R3Y/6155103")
+				(name "IPN")
+				(value "L-001")
 			)
 			(property
 				(name "Sheetname")
@@ -8970,7 +8568,7 @@
 			(datasheet "https://www.onsemi.com/pdf/datasheet/fds4435bz_f085-d.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/onsemi/FDS4435BZ/1305763")
+					(name "IPN") "Q-001")
 				(field
 					(name "Footprint") "Pedalboard Library:SO08-E3")
 				(field
@@ -8985,8 +8583,8 @@
 				(description "P-Channel MOSFET")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/onsemi/FDS4435BZ/1305763")
+				(name "IPN")
+				(value "Q-001")
 			)
 			(property
 				(name "Sheetname")
@@ -9025,9 +8623,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Notes") "Resistor 12K 1% 63mW")
-				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
+					(name "IPN") "R-007")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9042,12 +8638,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "Resistor 12K 1% 63mW")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
+				(name "IPN")
+				(value "R-007")
 			)
 			(property
 				(name "Sheetname")
@@ -9091,9 +8683,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Notes") "Resistor 10R 1% 63mW")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197")
+					(name "IPN") "R-001")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9108,12 +8698,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "Resistor 10R 1% 63mW")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197")
+				(name "IPN")
+				(value "R-001")
 			)
 			(property
 				(name "Sheetname")
@@ -9157,9 +8743,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Notes") "Resistor 20K 1% 63mW")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT20K0/1760314")
+					(name "IPN") "R-006")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9174,12 +8758,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "Resistor 20K 1% 63mW")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT20K0/1760314")
+				(name "IPN")
+				(value "R-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9223,9 +8803,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Notes") "Resistor 2.2K 1% 63mW")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+					(name "IPN") "R-005")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9240,12 +8818,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "Resistor 2.2K 1% 63mW")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+				(name "IPN")
+				(value "R-005")
 			)
 			(property
 				(name "Sheetname")
@@ -9442,7 +9016,7 @@
 			(datasheet "https://www.diodes.com/assets/Datasheets/AZ1117I.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/diodes-incorporated/AZ1117IH-3-3TRG1/5699672")
+					(name "IPN") "U-002")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
 				(field
@@ -9457,8 +9031,8 @@
 				(description "1A Low drop-out regulator, Fixed Output 3.3V, SOT-223")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/diodes-incorporated/AZ1117IH-3-3TRG1/5699672")
+				(name "IPN")
+				(value "U-002")
 			)
 			(property
 				(name "Sheetname")
@@ -9505,7 +9079,7 @@
 			(datasheet "https://www.diodes.com/assets/Datasheets/AP64501.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/diodes-incorporated/AP64501SP-13/10419715")
+					(name "IPN") "U-001")
 				(field
 					(name "Footprint") "Pedalboard Library:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias")
 				(field
@@ -9520,8 +9094,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/diodes-incorporated/AP64501SP-13/10419715")
+				(name "IPN")
+				(value "U-001")
 			)
 			(property
 				(name "Sheetname")
@@ -9578,10 +9152,7 @@
 			(datasheet "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832")
-				(field
-					(name "Notes")
-				)
+					(name "IPN") "J-013")
 				(field
 					(name "Footprint") "Pedalboard Library:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical")
 				(field
@@ -9596,12 +9167,8 @@
 				(description "Generic connector, single row, 01x03, script generated")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832")
-			)
-			(property
-				(name "Notes")
-				(value "")
+				(name "IPN")
+				(value "J-013")
 			)
 			(property
 				(name "Sheetname")
@@ -9651,7 +9218,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238")
+					(name "IPN") "R-015")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9666,8 +9233,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238")
+				(name "IPN")
+				(value "R-015")
 			)
 			(property
 				(name "Sheetname")
@@ -9711,7 +9278,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238")
+					(name "IPN") "R-015")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9726,8 +9293,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238")
+				(name "IPN")
+				(value "R-015")
 			)
 			(property
 				(name "Sheetname")
@@ -9771,7 +9338,7 @@
 			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
+					(name "IPN") "U-023")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
 				(field
@@ -9786,8 +9353,8 @@
 				(description "Single OR Gage")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211")
+				(name "IPN")
+				(value "U-023")
 			)
 			(property
 				(name "Sheetname")
@@ -9832,9 +9399,7 @@
 			(datasheet "https://www.seielect.com/Catalog/SEI-CML.PDF")
 			(fields
 				(field
-					(name "Notes") "50V/5%")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995")
+					(name "IPN") "C-015")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -9849,12 +9414,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "50V/5%")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995")
+				(name "IPN")
+				(value "C-015")
 			)
 			(property
 				(name "Sheetname")
@@ -9898,9 +9459,7 @@
 			(datasheet "https://www.seielect.com/Catalog/SEI-CML.PDF")
 			(fields
 				(field
-					(name "Notes") "50V/5%")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995")
+					(name "IPN") "C-015")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -9915,12 +9474,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "50V/5%")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995")
+				(name "IPN")
+				(value "C-015")
 			)
 			(property
 				(name "Sheetname")
@@ -9964,9 +9519,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -9981,12 +9534,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10030,9 +9579,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10047,12 +9594,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10096,9 +9639,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10113,12 +9654,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10162,9 +9699,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10179,12 +9714,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10228,9 +9759,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10245,12 +9774,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10294,9 +9819,7 @@
 			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C49.pdf")
 			(fields
 				(field
-					(name "Notes") "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418")
+					(name "IPN") "C-006")
 				(field
 					(name "Footprint") "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D")
 				(field
@@ -10311,12 +9834,8 @@
 				(description "Polarized capacitor")
 			)
 			(property
-				(name "Notes")
-				(value "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418")
+				(name "IPN")
+				(value "C-006")
 			)
 			(property
 				(name "Sheetname")
@@ -10360,9 +9879,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10377,12 +9894,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10426,9 +9939,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+					(name "IPN") "C-003")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10443,12 +9954,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182")
+				(name "IPN")
+				(value "C-003")
 			)
 			(property
 				(name "Sheetname")
@@ -10492,13 +9999,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10513,20 +10014,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -10570,13 +10059,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10591,20 +10074,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -10648,13 +10119,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10669,20 +10134,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -10726,13 +10179,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Digikey") "1276-1180-1-ND")
-				(field
-					(name "Mouser") "581-08055C104K")
-				(field
-					(name "Notes") "10% 16V Ceramic Capacitor X7R")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+					(name "IPN") "C-001")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10747,20 +10194,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Digikey")
-				(value "1276-1180-1-ND")
-			)
-			(property
-				(name "Mouser")
-				(value "581-08055C104K")
-			)
-			(property
-				(name "Notes")
-				(value "10% 16V Ceramic Capacitor X7R")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661")
+				(name "IPN")
+				(value "C-001")
 			)
 			(property
 				(name "Sheetname")
@@ -10804,9 +10239,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "1000 pF, 50 V")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+					(name "IPN") "C-004")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10821,12 +10254,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "1000 pF, 50 V")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+				(name "IPN")
+				(value "C-004")
 			)
 			(property
 				(name "Sheetname")
@@ -10870,9 +10299,7 @@
 			(datasheet "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf")
 			(fields
 				(field
-					(name "Notes") "1000 pF, 50 V")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+					(name "IPN") "C-004")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10887,12 +10314,8 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
-				(name "Notes")
-				(value "1000 pF, 50 V")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678")
+				(name "IPN")
+				(value "C-004")
 			)
 			(property
 				(name "Sheetname")
@@ -10936,9 +10359,7 @@
 			(datasheet "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
 			(fields
 				(field
-					(name "Notes") "DF40C-100DS-0.4V(51)")
-				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
+					(name "IPN") "J-010")
 				(field
 					(name "Footprint") "Pedalboard Library:CM-Socket_DF40C-100DS_Pins101-200")
 				(field
@@ -10953,12 +10374,8 @@
 				(description "")
 			)
 			(property
-				(name "Notes")
-				(value "DF40C-100DS-0.4V(51)")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476")
+				(name "IPN")
+				(value "J-010")
 			)
 			(property
 				(name "Sheetname")
@@ -11289,6 +10706,8 @@
 			(description "USB mini/micro connector")
 			(fields
 				(field
+					(name "IPN") "J-003")
+				(field
 					(name "Footprint") "Pedalboard Library:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal")
 				(field
 					(name "Datasheet") "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10103594.pdf")
@@ -11299,6 +10718,10 @@
 				(lib "Connector")
 				(part "USB_OTG")
 				(description "USB mini/micro connector")
+			)
+			(property
+				(name "IPN")
+				(value "J-003")
 			)
 			(property
 				(name "Sheetname")
@@ -11358,6 +10781,8 @@
 			(description "USB Type A connector")
 			(fields
 				(field
+					(name "IPN") "J-012")
+				(field
 					(name "Footprint") "Connector_USB:USB_A_Molex_67643_Horizontal")
 				(field
 					(name "Datasheet") "https://www.molex.com/en-us/products/part-detail/676433910?display=pdf")
@@ -11368,6 +10793,10 @@
 				(lib "Connector")
 				(part "USB_A")
 				(description "USB Type A connector")
+			)
+			(property
+				(name "IPN")
+				(value "J-012")
 			)
 			(property
 				(name "Sheetname")
@@ -11420,7 +10849,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+					(name "IPN") "R-005")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11435,8 +10864,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+				(name "IPN")
+				(value "R-005")
 			)
 			(property
 				(name "Sheetname")
@@ -11480,7 +10909,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+					(name "IPN") "R-005")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11495,8 +10924,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345")
+				(name "IPN")
+				(value "R-005")
 			)
 			(property
 				(name "Sheetname")
@@ -11540,7 +10969,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
+					(name "IPN") "R-007")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11555,8 +10984,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697")
+				(name "IPN")
+				(value "R-007")
 			)
 			(property
 				(name "Sheetname")
@@ -11600,7 +11029,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+					(name "IPN") "R-013")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11615,8 +11044,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+				(name "IPN")
+				(value "R-013")
 			)
 			(property
 				(name "Sheetname")
@@ -11660,7 +11089,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+					(name "IPN") "R-013")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11675,8 +11104,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+				(name "IPN")
+				(value "R-013")
 			)
 			(property
 				(name "Sheetname")
@@ -11720,7 +11149,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+					(name "IPN") "R-013")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11735,8 +11164,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+				(name "IPN")
+				(value "R-013")
 			)
 			(property
 				(name "Sheetname")
@@ -11780,7 +11209,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+					(name "IPN") "R-013")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11795,8 +11224,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+				(name "IPN")
+				(value "R-013")
 			)
 			(property
 				(name "Sheetname")
@@ -11840,7 +11269,7 @@
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+					(name "IPN") "R-013")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11855,8 +11284,8 @@
 				(description "Resistor, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062")
+				(name "IPN")
+				(value "R-013")
 			)
 			(property
 				(name "Sheetname")
@@ -11901,7 +11330,7 @@
 			(description "Low-Power, Two-Port, High-Speed, USB2.0 (480Mbps) or UART Switch, MSOP-10")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/onsemi/FSUSB42MUX/2036916")
+					(name "IPN") "U-006")
 				(field
 					(name "Footprint") "Package_SO:TSSOP-10_3x3mm_P0.5mm")
 				(field
@@ -11915,8 +11344,8 @@
 				(description "Low-Power, Two-Port, High-Speed, USB2.0 (480Mbps) or UART Switch, MSOP-10")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/onsemi/FSUSB42MUX/2036916")
+				(name "IPN")
+				(value "U-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11985,7 +11414,7 @@
 			(description "USB 2.0 Hi-Speed Hub Controller")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/microchip-technology/USB2514B-I-M2/5639468")
+					(name "IPN") "U-007")
 				(field
 					(name "Footprint") "Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm")
 				(field
@@ -11999,8 +11428,8 @@
 				(description "USB 2.0 Hi-Speed Hub Controller")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/microchip-technology/USB2514B-I-M2/5639468")
+				(name "IPN")
+				(value "U-007")
 			)
 			(property
 				(name "Sheetname")
@@ -12149,11 +11578,7 @@
 			(datasheet "https://www.diodes.com/assets/Datasheets/AP255x.pdf")
 			(fields
 				(field
-					(name "Field4") "Digikey")
-				(field
-					(name "Field5") "AP2553W6-7DICT-ND")
-				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/AP2553W6-7/AP2553W6-7DICT-ND/3882112")
+					(name "IPN") "U-004")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
 				(field
@@ -12168,16 +11593,8 @@
 				(description "")
 			)
 			(property
-				(name "Field4")
-				(value "Digikey")
-			)
-			(property
-				(name "Field5")
-				(value "AP2553W6-7DICT-ND")
-			)
-			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/AP2553W6-7/AP2553W6-7DICT-ND/3882112")
+				(name "IPN")
+				(value "U-004")
 			)
 			(property
 				(name "Sheetname")
@@ -12226,7 +11643,7 @@
 			(description "4-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-10")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665")
+					(name "IPN") "U-015")
 				(field
 					(name "Footprint") "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
 				(field
@@ -12240,8 +11657,8 @@
 				(description "4-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-10")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665")
+				(name "IPN")
+				(value "U-015")
 			)
 			(property
 				(name "Sheetname")
@@ -12310,7 +11727,7 @@
 			(description "Two pin crystal, small symbol")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/cts-frequency-controls/445C33D24M00000/3135787")
+					(name "IPN") "Y-001")
 				(field
 					(name "Footprint") "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm")
 				(field
@@ -12324,8 +11741,8 @@
 				(description "Two pin crystal, small symbol")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/cts-frequency-controls/445C33D24M00000/3135787")
+				(name "IPN")
+				(value "Y-001")
 			)
 			(property
 				(name "Sheetname")

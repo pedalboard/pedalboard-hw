@@ -8731,18 +8731,7 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
-			(at 128.27 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995"
+		(property "IPN" "C-015"
 			(at 128.27 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8911,7 +8900,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 133.35 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9004,7 +8993,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/FSUSB42MUX/2036916"
+		(property "IPN" "U-006"
 			(at 189.23 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9119,7 +9108,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697"
+		(property "IPN" "R-007"
 			(at 144.78 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -9211,18 +9200,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 271.78 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 271.78 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9313,7 +9291,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
+		(property "IPN" "R-005"
 			(at 153.67 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9472,6 +9450,17 @@
 			)
 		)
 		(property "Description" "USB Type A connector"
+			(at 270.51 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-012"
 			(at 270.51 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9650,18 +9639,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 217.17 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 217.17 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -9830,7 +9808,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 128.27 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9921,29 +9899,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 237.49 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" "AP2553W6-7DICT-ND"
-			(at 237.49 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/AP2553W6-7/AP2553W6-7DICT-ND/3882112"
+		(property "IPN" "U-004"
 			(at 237.49 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -10047,18 +10003,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 62.23 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 62.23 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10149,7 +10094,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/cts-frequency-controls/445C33D24M00000/3135787"
+		(property "IPN" "Y-001"
 			(at 120.65 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10241,18 +10186,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 276.86 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 276.86 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10343,7 +10277,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 138.43 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10591,40 +10525,7 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 111.76 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 111.76 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 111.76 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+		(property "IPN" "C-001"
 			(at 111.76 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10716,18 +10617,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 281.94 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 281.94 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10818,7 +10708,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 123.19 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10911,7 +10801,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
+		(property "IPN" "R-005"
 			(at 158.75 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11003,18 +10893,7 @@
 				)
 			)
 		)
-		(property "Notes" "1000 pF, 50 V"
-			(at 238.76 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678"
+		(property "IPN" "C-004"
 			(at 238.76 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11184,40 +11063,7 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 80.01 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 80.01 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 80.01 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+		(property "IPN" "C-001"
 			(at 80.01 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11309,18 +11155,7 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
-			(at 114.3 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995"
+		(property "IPN" "C-015"
 			(at 114.3 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11412,7 +11247,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 254 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11504,18 +11339,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 71.12 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 71.12 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11606,18 +11430,7 @@
 				)
 			)
 		)
-		(property "Notes" "DF40C-100DS-0.4V(51)"
-			(at -82.55 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476"
+		(property "IPN" "J-010"
 			(at -82.55 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12081,40 +11894,7 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 100.33 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 100.33 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 100.33 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+		(property "IPN" "C-001"
 			(at 100.33 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12206,40 +11986,7 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+		(property "IPN" "C-001"
 			(at 90.17 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12331,18 +12078,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 266.7 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 266.7 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12591,7 +12327,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/USB2514B-I-M2/5639468"
+		(property "IPN" "U-007"
 			(at 185.42 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12865,7 +12601,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665"
+		(property "IPN" "U-015"
 			(at 259.08 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12981,18 +12717,7 @@
 				)
 			)
 		)
-		(property "Notes" "1000 pF, 50 V"
-			(at 278.13 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678"
+		(property "IPN" "C-004"
 			(at 278.13 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13162,18 +12887,7 @@
 				)
 			)
 		)
-		(property "Notes" "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR"
-			(at 260.35 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418"
+		(property "IPN" "C-006"
 			(at 260.35 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13331,6 +13045,17 @@
 			)
 		)
 		(property "Description" "USB mini/micro connector"
+			(at 232.41 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-003"
 			(at 232.41 39.37 0)
 			(hide yes)
 			(show_name no)

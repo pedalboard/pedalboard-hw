@@ -142,7 +142,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "33f7766c")
+	(property "GIT_HASH" "59184c78")
 	(property "REVISION" "dev")
 	(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm"
 		(layer "F.Cu")
@@ -361,15 +361,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
+		(property "IPN" "R-012"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "217ecae0-7519-4ab5-80a3-a796fcb2a72c")
+			(uuid "9d043dcf-e9bf-52f4-9e9f-49dad9fdce45")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -525,15 +524,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
+		(property "IPN" "R-005"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84ba74cb-e7b4-4302-8015-a55f41b25258")
+			(uuid "b3f409c9-06d1-5cc3-b947-4cbf93a04863")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -686,51 +685,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "af056b97-58c2-4a83-a463-8bdec92a314a")
+			(uuid "3378a98a-582e-5ec8-998b-87824561faf8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "54a06111-451f-47e0-91fc-093c9efe6d4a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5072b81a-0966-40d6-af41-bf9b87b88c42")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2f372dac-f930-4500-b95c-f6d1e7d4930d")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -885,54 +847,15 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "380fccf2-dc58-4dbb-a9db-7222f0907221")
+			(uuid "095f744e-cfdf-573e-9653-3c4614f55805")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "52e1c195-207a-424f-ba43-1896640c0dfe")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bd5adc96-b523-4351-9382-920238781ead")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0d1f96f2-ead4-49f8-b52c-f51eac4ad575")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1487,15 +1410,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920"
+		(property "IPN" "R-016"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2b6a2121-e4a5-4a2c-b12e-e56d448195e0")
+			(uuid "89a5a28c-4385-5922-b9b5-8209f89c29ec")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1649,14 +1571,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690"
-			(at 240 49 0)
+		(property "IPN" "J-015"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f517b61b-44cd-4be6-ab85-2b2a740dfaf7")
+			(uuid "b288aca3-58cc-528d-901c-bb4046793b82")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2146,51 +2068,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 139.29 -59.59 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c2179613-c8a9-4a8a-83fe-a1f98b61ae9d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 139.29 -59.59 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "43c18a9a-1bab-4674-b333-eae6d038f7ef")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 139.29 -59.59 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ef7d4b17-b8da-4768-a1ec-ca1242acd3c2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8fe910e8-5870-4367-9f62-f68f40e127f4")
+			(uuid "ee8f8e0e-6dc3-54a1-adf0-b59e82538c81")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2345,54 +2230,15 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "10e33e85-fef3-4101-9560-ef954d227c87")
+			(uuid "33ad4433-e767-5aa7-a46a-7ec16b18994e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0c7bea09-1fa8-4738-9ac4-dd0a867c3d5f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19fb41af-4bcb-4cba-9db2-0ea796234290")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7821e0c0-6322-4f43-9c96-cbf5fa1e1fde")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2545,27 +2391,14 @@
 				)
 			)
 		)
-		(property "Notes" "1000 pF, 50 V"
-			(at 203 -108.68 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "16a0df25-90c4-4619-a743-ff4257d0f18b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678"
+		(property "IPN" "C-004"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26adcfd2-f903-4bea-929e-b0be55e2dd70")
+			(uuid "5493310d-e4a3-53df-b858-c5df79302839")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3705,14 +3538,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
-			(at 68.8 100 0)
+		(property "IPN" "J-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6569d370-b5f7-43f3-a6fe-7527430f785b")
+			(uuid "19c8fae7-b2b4-5aa7-91e5-c5c522df0185")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4198,14 +4031,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
-			(at 68.8 222.4 0)
+		(property "IPN" "J-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "96545ab0-2cda-413e-aa24-9a747e1e0cc3")
+			(uuid "4e9e4273-e4ad-5383-bc76-11841588e686")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4678,27 +4511,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 209.87 -103.43 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ec57465a-d4b2-46b0-860f-1c4be15a854c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "82734a0f-29a9-44a6-8e2b-b66ec5e68cd6")
+			(uuid "1c0d934d-75ef-5d86-b679-8aa83f810a22")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5194,15 +5014,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/AZ1117IH-3-3TRG1/5699672"
+		(property "IPN" "U-002"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7a863a97-f401-4331-81e8-01b3b1945f32")
+			(uuid "4282d988-98f3-5899-8eca-a92d8d728511")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5479,15 +5299,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238"
+		(property "IPN" "R-015"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3eac03b1-37dc-4b0d-8eee-37472f65bcfd")
+			(uuid "1d881792-d6df-533b-9058-b83cda617ffb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5616,7 +5436,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-2-1715022?type=pdf"
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/691137710002.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5640,15 +5460,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/phoenix-contact/1715022/260626"
+		(property "IPN" "J-018"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ffa75399-40c0-40d4-8d63-b163f805e53b")
+			(uuid "fdcf33b1-91b6-5497-aa80-5174dc004fe4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6009,27 +5828,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 264.18 104.44 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0fa594ac-d49c-4d0d-9c28-69585d5167c3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7f01d9c6-afe7-47a9-879e-01b2388693a6")
+			(uuid "0cbc32e7-d171-5bdf-8f69-e1d5743bb6b8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6184,28 +5990,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "643d735b-7542-401b-b225-802ead7dfd04")
+			(uuid "5e725a25-230c-5916-84ed-4ae0faa47cfd")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9fd2b651-270f-4ec7-8b89-7955b13a28dc")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6360,28 +6153,15 @@
 				)
 			)
 		)
-		(property "Notes" "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR"
+		(property "IPN" "C-006"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "20f91d67-54ba-4b77-913b-a3fb114c7381")
+			(uuid "fb5986a3-c623-545b-922c-515b76034be4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "aabadbe5-91eb-4278-b5c2-da49d2586f0e")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6595,14 +6375,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338"
-			(at 168.87 -79.15 0)
+		(property "IPN" "SW-002"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9847d189-e824-42bf-9e31-e44755439df9")
+			(uuid "dadf1399-4140-5a88-a554-8da3439cd002")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6864,15 +6644,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920"
+		(property "IPN" "R-016"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05641c14-2037-497d-a70f-5f02aa5375bd")
+			(uuid "6ed89869-8a96-5012-b61a-2a689044ebb4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7027,28 +6806,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "68dbce1d-1488-4fea-b3c6-5df1fae8329d")
+			(uuid "3a5c7f25-b2d9-5723-bd61-66ecb04a5d63")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "539089af-cb9d-4de9-9a44-d8ec7d691606")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7201,51 +6967,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 189.775 107.7 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b8f7ab3b-5d69-41e0-9b3e-e68541b97b82")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 189.775 107.7 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "21744cb4-63cb-48cb-97da-50cd774b0eff")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 189.775 107.7 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a84fdc77-f218-4be0-978c-c73c4f696aa7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ecde9b5-2cb4-4052-9ee6-3c92f7752708")
+			(uuid "2d04a635-f5bf-54c1-8208-3d97d35b4241")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7400,15 +7129,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c936c7de-4790-4c72-bdc3-830edf51a910")
+			(uuid "52107610-23bf-517b-8d4c-c7d9cb32fdef")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7850,28 +7579,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2319e314-a73e-4b95-86d9-f603497b3f69")
+			(uuid "15ced216-5497-5f9b-9e15-0d5fc04ed2c9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea945649-dcfb-4383-8285-676c7d2bae27")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8025,15 +7741,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/cts-frequency-controls/445C33D24M00000/3135787"
+		(property "IPN" "Y-001"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7094bff0-22c1-47a0-afbe-d6f48beaa7f4")
+			(uuid "78a2d564-9904-5329-ba67-cf9de84ef3d8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8210,27 +7926,14 @@
 				)
 			)
 		)
-		(property "Notes" "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR"
-			(at 208.4 -98.14 90)
+		(property "IPN" "C-006"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7bd0de13-d6ef-45de-a52b-6f8f33148a44")
+			(uuid "3dad5c45-fd2e-5cc0-8c25-e47f18aea5d5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/panasonic-electronic-components/EEF-CX0J101R/816418"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6914ae91-e763-405e-a2c1-eb9b6ea95ba3")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8432,15 +8135,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+		(property "IPN" "R-014"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93b0b2d2-78dc-451b-bd99-72af8c075af5")
+			(uuid "b85c0048-4baa-5c6e-8a42-d5de5c05df76")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8606,14 +8308,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
-			(at 68.8 182 0)
+		(property "IPN" "J-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e01c4bdb-ee1f-4d8f-8066-1a9f173a43bd")
+			(uuid "a036fe92-4fa0-5c5d-aecb-998a66bab191")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9099,14 +8801,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "IPN" "J-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8b53248d-33a6-4889-ae1a-7063b643d83b")
+			(uuid "bc3ffbf0-00b0-5e39-9930-7067afeea08b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9823,15 +9525,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "720570c0-6788-4150-85c6-2c49d608f8a1")
+			(uuid "ee513049-f1ec-51d6-80c1-0af4fd82d8fa")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9984,27 +9686,14 @@
 				)
 			)
 		)
-		(property "Notes" "1000 pF, 50 V"
+		(property "IPN" "C-004"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4dc498f5-91dd-49ed-b9e1-b217a382ef86")
+			(uuid "723ab41b-8f0e-54ae-b029-b265393ab586")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8f956501-a13d-4359-93a6-93c6e01ab83e")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10159,15 +9848,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2d14014-0e86-4b16-a86a-20131c8bf058")
+			(uuid "76ad166d-6fe5-54af-8278-b06148db144d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10426,27 +10115,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
-			(at 199.6 -112.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f13649d6-943a-49ec-9c91-e892d9124f3f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "Resistor 2.2K 1% 63mW"
+		(property "IPN" "R-005"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f358119d-ef68-4ced-83af-abba074eb818")
+			(uuid "77500553-e2c4-505d-9ced-f3e86c845f00")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11268,15 +10944,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738"
+		(property "IPN" "D-001"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a66cd3c0-8be0-433d-b577-af2a222a0f38")
+			(uuid "49c777d6-77c1-5d45-b816-38a23d93198e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11457,7 +11133,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11493,14 +11169,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
+		(property "IPN" "SW-005"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "90b4b29d-35f7-40e7-8fc6-c67b48780f57")
+			(uuid "d9b3ba79-1212-55a5-abc9-6fbafb63b483")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11908,27 +11584,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 184.09 -124.75 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f8a1e00f-32c5-49d8-93a0-c01c99e5f67a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ef6b45e6-0d9c-43f3-b9f2-7fe7e120fcae")
+			(uuid "2c20e374-f865-5f15-b14b-cd59bbb3fb2d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12081,27 +11744,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 222.86 -115.4 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "26836849-eebe-4d29-b369-c417bbf43ce0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b462dcaa-dda5-4283-aa95-0f660cd3c411")
+			(uuid "ae90e46c-ebab-57a0-9991-1c74dd170a3f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12254,15 +11904,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238"
+		(property "IPN" "R-015"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e07961f-0494-404a-92d4-41ef7670cc80")
+			(uuid "bfe2a632-4746-5b72-8ff5-cbd1fcd9adea")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12428,14 +12077,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338"
-			(at 145.16 -37.86 0)
+		(property "IPN" "SW-002"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed805b01-6752-4bb3-a8c1-aa28140ae6f9")
+			(uuid "bd166938-8709-5089-9075-f136fcf4d194")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12697,27 +12346,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197"
-			(at 207.34 -119.08 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1f88d96e-a902-46c5-b2ef-bdd614b96682")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "Resistor 10R 1% 63mW"
+		(property "IPN" "R-001"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d6f2599-4ed7-45f5-b4b9-913d7879a2cc")
+			(uuid "9fddafd7-69ca-59da-86d4-3869f226f5e8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13252,27 +12888,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 213.84 -107.4 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a28b1202-9344-4a17-9733-e830d438a504")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ab0a7fc3-e200-4be7-a3f1-4995a350296c")
+			(uuid "98ef49da-2f1c-5f15-a6fc-28d7bf9cf2f6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13438,14 +13061,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "IPN" "J-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f283f597-9977-49a2-93c7-f42a9a1ba77f")
+			(uuid "33c63625-4529-57d2-b774-3e5970422d02")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13920,15 +13543,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b9d9893-dafe-486c-809c-2b0e76ae6fa9")
+			(uuid "42a81381-0c3c-5403-832a-62ef19e49ea1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14081,39 +13704,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 203.93 -122.49 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f378b4c6-8d6f-488d-b59f-0d4ca8e643a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 203.93 -122.49 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3ed952da-af4f-44c0-8fd1-b636aea8c37b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "351a98d5-087e-4b98-ac11-f3df356d15af")
+			(uuid "59dcbddc-6193-59a4-91d2-34efa2b19083")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14544,15 +14142,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
+		(property "IPN" "R-005"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bdd628fd-57ec-4cbc-8669-6a95e5b6eadd")
+			(uuid "4cd153d1-6d7d-588a-babd-a4a72516bfc8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15936,39 +15534,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 115.47 196.21 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cb6b5e26-d25d-47c5-9939-224b29e05263")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 115.47 196.21 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f5aac2cf-9b96-4c83-b4d5-1f4c7469355b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "598d9b71-cfd5-418b-ae5c-ffda4a2aa6cc")
+			(uuid "a021001d-7b65-5963-a54f-7e616c88515e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16134,14 +15707,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659"
+		(property "IPN" "SW-004"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f9b5d0b7-1b16-422e-b0d7-a295e38e7b83")
+			(uuid "6f97b446-3c8b-5c77-9e30-8f0150bbc6dd")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16567,27 +16140,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 315.6 71.38 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "df6b052c-9240-40e0-924e-bb8aaec421af")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d044c25-daf4-406a-b547-24a166fe3a76")
+			(uuid "a3820588-bbe2-5e7e-a76d-d0dec762fdd5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16740,14 +16300,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/AP64501SP-13/10419715"
-			(at 117.12 201.92 0)
+		(property "IPN" "U-001"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c03c332d-fa70-44bf-b0c0-659d629ac365")
+			(uuid "31867baf-def0-5d06-984a-40c06cda03a3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17189,51 +16749,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 138.39 -51.89 90)
+		(property "IPN" "C-001"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d0eda0ba-f1a9-4b5a-a6de-381473336333")
+			(uuid "96c1aaf2-a2e1-5626-976f-8190c781fa84")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 138.39 -51.89 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e9d14571-0dbd-4ab3-97b1-1121f6992b33")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 138.39 -51.89 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dac71774-9f89-4cbd-b38d-aadb02fa3505")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8917acd5-ca69-4999-99ed-c27d3a3b4b62")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17388,28 +16911,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "374b47f0-942e-4eb6-99fa-5cfa4919fcea")
+			(uuid "8b96b883-e02d-581b-8544-ed9a78f168bb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bbb449eb-39ca-4f0d-bf3e-7c50d93b4ddf")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17564,15 +17074,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
+		(property "IPN" "R-005"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "514d0a26-996d-4efc-a16a-89914a4235ba")
+			(uuid "f7f25950-f10e-532f-b1a8-de152eaebfd6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17725,15 +17235,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238"
+		(property "IPN" "R-015"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e633ac3a-72fa-45c7-b1c0-aba838b3ae3d")
+			(uuid "9df575a9-533b-507c-acf1-443e282f1912")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17886,26 +17395,14 @@
 				)
 			)
 		)
-		(property "Notes" "DF40C-100DS-0.4V(51)"
-			(at 178 127 0)
+		(property "IPN" "J-010"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b372c494-99bb-4c7f-8228-0e32d5caba69")
+			(uuid "d3751bf6-ca75-58fb-8a99-b7b77de67492")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476"
-			(at 178 127 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f8d4b5d9-85d3-4bc1-ac12-873340531c7b")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19029,51 +18526,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 50.75 156.15 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "14acf797-2182-44a0-8ce2-9fc586494174")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 50.75 156.15 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a82cac1d-da06-41a7-92f7-6f4e0c05af39")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 50.75 156.15 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3fbf0480-8340-4d8a-84d6-78d8da96f6f2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b8b748a-0d9f-4942-b51d-984956083a0b")
+			(uuid "3310f7a8-f5ad-5ad3-a223-51d10094b600")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19228,41 +18688,15 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "IPN" "U-004"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dcac2227-ef15-44c7-8e67-92d03b8e5436")
+			(uuid "4bed2214-bec9-5eb3-bea3-abd7368550b5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Field5" "AP2553W6-7DICT-ND"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bcdb3fc8-3d5a-4dd5-9954-9644ccbd685f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/AP2553W6-7/AP2553W6-7DICT-ND/3882112"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0cb0460e-1260-437b-bf61-2043c1553fac")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19726,15 +19160,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062"
+		(property "IPN" "R-013"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2333a958-9c6e-4c6f-938e-c9ee2d7bebdf")
+			(uuid "460f215a-35b6-568f-8cef-9e45eb2f0394")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19889,28 +19323,15 @@
 				)
 			)
 		)
-		(property "Notes" "1000 pF, 50 V"
+		(property "IPN" "C-004"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0580194e-ef25-456f-98ee-38e6459bf21c")
+			(uuid "e130d5a3-9dd5-5e29-8f4a-c73ae1d1ca99")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3acf695a-f3ab-4287-a68a-5f490f3b206c")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20062,14 +19483,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/FDS4435BZ/1305763"
+		(property "IPN" "Q-001"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0b9ebdc4-8066-4407-99b8-66843d50c725")
+			(uuid "113063fb-603f-5480-ac30-4f669d694358")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20457,15 +19878,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+		(property "IPN" "R-014"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed8febd4-5851-4dcf-8833-a409531a66ba")
+			(uuid "293f9a8b-1140-5f04-ad24-bc205c8e39b6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20620,28 +20040,15 @@
 				)
 			)
 		)
-		(property "Notes" "1000 pF, 50 V"
+		(property "IPN" "C-004"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5face262-b25d-4a35-9b0c-2313a367069f")
+			(uuid "9707b614-3838-5909-9e38-ffc31fbb543a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c75389f3-543a-4e78-b5eb-bbcb78437353")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20794,51 +20201,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 45.6 110 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cbce019f-026c-414e-9e2f-d2089dcf1e4b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 45.6 110 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2f2872c-f4b1-49dc-853f-afdae87734dd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 45.6 110 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "23c857a5-71a7-4b39-b2ea-2b1c2ed1bdfc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "650d89b5-e45a-440a-99e9-0cc50ca48552")
+			(uuid "4c49d36e-e2e5-5b30-a892-e2580c2c5f97")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20991,27 +20361,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0bae7574-3a2a-4366-988b-25ce2dcb9c54")
+			(uuid "60e6295c-1bff-54df-8869-e99fa349d522")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a306e857-b1af-42b8-824c-2b85d9e4b035")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21406,27 +20763,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 329.66 61.46 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "76a89401-4401-4870-bd57-bb2c65f0ea8b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "376520cb-e8e3-4b25-8e68-d0392af1f035")
+			(uuid "150016dd-c419-524d-a066-fd20ff182f42")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21592,14 +20936,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
+		(property "IPN" "J-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "10aea915-e9c5-40d6-b482-6d9167d6edbc")
+			(uuid "5d59fccb-b991-5c85-b15a-d90850836626")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22072,27 +21416,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 188.2 -140.14 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "455b942b-3599-4f28-b148-de5947cd413d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "da4be311-46d1-49b0-a821-8c0366d2eee9")
+			(uuid "4e165cfd-05e6-5c90-8e1b-7313f8a9ab76")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22240,6 +21571,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d2d3afd5-175a-4364-b615-1a8246b1958e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "J-003"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45abc865-7431-5ed4-953b-a7c47b7527bb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22697,27 +22041,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 211.86 -105.4 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7355c299-acc7-4d63-b7db-0bd22ff01072")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ee14c3d6-95a4-4468-8120-5394c615f39a")
+			(uuid "eed08ce3-085f-568a-b627-f87509789225")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22872,28 +22203,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b375e840-f3e5-466a-b9b8-d99a40121c4a")
+			(uuid "4338810b-a294-503a-aab7-4c8e292fed6b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2c78a55d-8273-4ff5-b4df-99b1add2e65f")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23310,7 +22628,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23346,14 +22664,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
+		(property "IPN" "SW-005"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "552dac15-6286-40ad-9446-afcdd23e24f9")
+			(uuid "fdad5bc3-a30d-5593-9328-e4fcd8f11908")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23655,15 +22973,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/USB2514B-I-M2/5639468"
+		(property "IPN" "U-007"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "06e18546-0e79-4855-87c9-0e964bba42ae")
+			(uuid "a7f827b5-2fba-532e-9a4e-5cd90fa574d2")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24499,15 +23817,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713"
+		(property "IPN" "U-019"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d6ec544c-081d-48e9-8983-d4ed64d2073d")
+			(uuid "5be2b084-aea3-5ad7-b825-de3ed56df122")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24778,15 +24096,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/FSUSB42MUX/2036916"
+		(property "IPN" "U-006"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ec823c5-f6c5-4023-af6d-eab04413a183")
+			(uuid "04de2959-c5f0-50e9-8a66-ec899e614b69")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -25183,15 +24501,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "IPN" "R-017"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8bb9fd6-519a-4ec9-8652-17a01f4bebb6")
+			(uuid "467616a8-1d23-543e-a52d-649e73a6e678")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -25344,15 +24661,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+		(property "IPN" "R-014"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91bcc021-ee96-4a28-8b9b-f4ff256768ea")
+			(uuid "40a2c6cb-5f8d-58e8-8146-75466b28e69d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26081,15 +25397,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697"
+		(property "IPN" "R-007"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "16c29399-e922-4b63-86c4-d12a027ae66e")
+			(uuid "b18c2268-f384-5313-889c-f413a7a9d3be")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26242,14 +25558,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/raspberry-pi/SC0914-13/14306010"
-			(at 153 -61.8 0)
+		(property "IPN" "U-005"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "21a2709d-7365-4cd5-9345-71c9bb57fe7e")
+			(uuid "328e54b2-9249-5cce-8df8-8ae116cfa9dd")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27205,54 +26521,15 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44a06c7e-b997-4bae-8a38-ee2ded6793b9")
+			(uuid "82beb0c7-205a-5673-aa40-610fba052284")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f6e277ac-fa74-4148-ad19-7fd396a8641f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c3aa73ff-397a-494b-a2c7-2db43543e17d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7b862270-d9b8-42c2-b127-5712230cc732")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27418,15 +26695,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701URO-20D000114U1930/16671739"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "IPN" "D-002"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e0a5722d-678b-4465-b291-a6d95547b0bc")
+			(uuid "068beb8b-7164-5257-8281-1e4efd16f28f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27632,28 +26908,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2d230cec-c596-4588-9e38-51fede15283e")
+			(uuid "fe072bb5-8daf-5b63-9b9f-d0ad499d005c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "62b0132e-238f-4446-b325-6dbf85af441b")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27806,27 +27069,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 271.02 104.5 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f01ef9e3-4323-4af9-ae4d-fb75b9c93b97")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f07fe4d7-8286-4b3d-bdc8-139d63f23a36")
+			(uuid "2ccf9550-5c89-5df1-a224-a75616aa75a6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27979,27 +27229,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "33c5b165-fdc3-4b39-b360-9f3cda02b3da")
+			(uuid "bee72d26-30fd-5143-ac60-806312f77ca5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ae1724f1-5a3e-4994-a628-8105e01159c1")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28152,15 +27389,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
+		(property "IPN" "R-012"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "690f3c18-0e5d-4d45-b730-47bc987044a0")
+			(uuid "2f3c223f-70da-5ee2-b42c-ead6276c84f6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28313,28 +27549,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697"
+		(property "IPN" "R-007"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2b54dc81-efa6-4ef9-bb37-c7f886d3d485")
+			(uuid "8e2084c8-ba44-5ca3-a61e-0429681418de")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "Resistor 12K 1% 63mW"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6dbcbd2b-69c1-490c-b896-c9c4d4f2d9e9")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28487,51 +27709,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "510ad4e3-6ba8-4c8a-a8bb-f9a0baba4e4a")
+			(uuid "85f516a4-d3ae-51e5-8649-7fa0a4f9f25a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7038a1af-9e8e-40a2-93bb-e6044c38da80")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "adbffd7d-0b1b-4ce1-bce3-3c38438d5ee9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "157a319e-37f8-4671-9851-c75bc56675f6")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28684,27 +27869,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197"
-			(at 23.89 133.57 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bd1eae10-7af0-4f01-a3f3-2211f1b26620")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "Resistor 10R 1% 63mW"
+		(property "IPN" "R-001"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b1948c1f-ffd1-4847-82cd-a21029d68bb1")
+			(uuid "a8c86f13-122f-579d-958e-5d9ae40af8e5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28857,15 +28029,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "IPN" "L-002"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "25816889-6322-4472-a01f-14e40c6fd30d")
+			(uuid "59a958f3-c283-5322-adb8-9627cb6af0c8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29020,14 +28191,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/micro-commercial-co/SM4007PL-TP/1793250"
-			(at 167.5 87.08 90)
+		(property "IPN" "D-009"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88284e18-3cc5-44fd-b3fe-38ca04a51208")
+			(uuid "78d031d5-0fa2-5889-9e11-932a8f0da060")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29315,6 +28486,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "09c555e6-3e9d-4fc9-ad8f-f02b7d6f7a9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "J-012"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "879a1d7d-0ab8-5a69-b374-5cc6333641ac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29819,51 +29003,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 204.38 77.08 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c490e539-94be-4440-9b8a-5d9ff1bc56a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 204.38 77.08 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "de242988-239e-4d06-86c8-905b90f15b61")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 204.38 77.08 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ef5cceb6-7010-4929-991f-c70018efa768")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "979217fe-c42d-44e4-a1b3-47ae21402382")
+			(uuid "d44e7a88-b878-589a-8eda-56daca6a8a1b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30016,15 +29163,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+		(property "IPN" "R-014"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8614ab4c-b57c-4258-8cbd-e367b5b527f8")
+			(uuid "6fdc9781-3d8d-5ffb-b1c7-39d9aa161206")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30177,15 +29323,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+		(property "IPN" "L-002"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd9b0cdc-fe53-4da5-8224-c176fffb9dac")
+			(uuid "2193c0d8-9b7a-5ae4-a3b9-407c2b8466d5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30342,27 +29487,14 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
-			(at 226.4 105 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8f97e1a4-662f-4a6f-a261-eac3cc6fdf3a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046"
+		(property "IPN" "C-002"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b6b5a8a5-2ac9-460f-98ad-3a9e1e909512")
+			(uuid "6096e408-d18e-5201-927a-bffbfdbce55d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30515,15 +29647,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/littelfuse-inc/1812L150-24MR/2023969"
+		(property "IPN" "F-001"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d139c63-f6e5-4106-8fac-5f3ece770f85")
+			(uuid "5bb51c81-0bfc-5c95-8fea-9eddbcf68b50")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30676,26 +29807,14 @@
 				)
 			)
 		)
-		(property "Notes" "DF40C-100DS-0.4V(51)"
-			(at 178 127 0)
+		(property "IPN" "J-010"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0932c370-41d8-45f9-b031-7df7f19ec12f")
+			(uuid "ec183a08-669d-5c5e-a513-bdc4ab2cbb46")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476"
-			(at 178 127 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb8b183f-ee7e-485a-a100-eb456bcd12a6")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31767,28 +30886,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
+		(property "IPN" "J-013"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5984e965-6612-4d73-a75d-f0940ef2dcfd")
+			(uuid "fcc93b8b-d7c1-5c20-a75e-fe37b7a355e7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "412d4604-b8d9-47b7-aceb-640852e3d2d5")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32202,7 +31308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32238,14 +31344,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
+		(property "IPN" "SW-005"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a2fe347-010b-49a8-95de-c268f242df14")
+			(uuid "266fbae4-f6b8-521e-a9b4-09993ad0baab")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32545,14 +31651,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944"
-			(at 151.95 -47.05 0)
+		(property "IPN" "U-020"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "12057f3f-d77d-49d2-b772-d91eeb3b2350")
+			(uuid "4f23497c-f1f8-557c-b32f-5bbefbd9afb9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32907,54 +32013,15 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76aadc09-6e5b-49fe-ad1f-aff914f08090")
+			(uuid "a77a5f43-d557-59b6-9b42-89e191a9714a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "840247e0-5f36-402b-9cfb-d97e028b6cb2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b57c4251-b0ae-4b87-bb36-61b9ecbaef75")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "058341f2-d56e-40ac-80da-7ba6edf90eb9")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33192,7 +32259,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33228,14 +32295,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
+		(property "IPN" "SW-005"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b3b43d7b-4039-4dac-b62d-fa06898ca48f")
+			(uuid "2bc354ab-4213-5c3c-8c6c-ac2399370b41")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33535,27 +32602,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 315.58 75.34 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fac3d444-028f-44ad-b902-de8bb39db6da")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c214cc43-1df5-4283-8619-9af0d7740166")
+			(uuid "a04f2395-de33-533c-8b45-9f88e4736f2b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33814,27 +32868,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
-			(at 315.64 67.46 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fa1f9edd-6ca4-4db0-afaf-87847073aad4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "IPN" "C-003"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de1adaa7-54f7-49fd-87f9-42db7e4c400a")
+			(uuid "7acf4316-1f5c-545b-b719-fd28963d0c0a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33964,7 +33005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34000,14 +33041,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
+		(property "IPN" "SW-005"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dda14346-f342-4084-913d-fc215161d25a")
+			(uuid "c9610315-9e88-5932-bef0-630e876d0c20")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34307,27 +33348,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "daf41e63-4723-48d1-b611-4bc5a1d7b1b7")
+			(uuid "0700e0db-4c10-5333-a178-711c8c3941de")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "05b8d45b-a979-494a-9b9c-f5dca52e3716")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34480,27 +33508,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
+		(property "IPN" "R-005"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb68fb80-641d-490b-8690-43877f1ee628")
+			(uuid "712ed94e-2747-5f2c-a6f9-52e95e604a98")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "Resistor 2.2K 1% 63mW"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e4000590-0008-4350-8acf-585a5c3534cb")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34653,51 +33668,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 65.35 160.75 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dc03a670-b1b0-4333-a832-a9821fe4cd4d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 65.35 160.75 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "845337b6-5bd9-42f4-865c-5b4d5fea4e67")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 65.35 160.75 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "04f60b45-b402-4979-baee-80b4af84f9ff")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d7e5f48-da12-414c-83f2-50c1895d44af")
+			(uuid "ac89cad8-8f39-59b6-b9df-d1e611d5659c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34850,27 +33828,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT20K0/1760314"
-			(at 108.87 208.47 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5e9550ae-94b0-4817-bfae-835b3591157a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "Resistor 20K 1% 63mW"
+		(property "IPN" "R-006"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "21e86004-c70f-49fd-94c1-f8258026caef")
+			(uuid "e68b9e67-ed76-5dc3-8bd2-e07bb262201e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35142,15 +34107,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "IPN" "D-001"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26e43d81-f8fc-4df9-98da-e87774695a82")
+			(uuid "821d77ba-0518-5ecb-961c-55bd88716fa0")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35354,27 +34318,14 @@
 				)
 			)
 		)
-		(property "Notes" "25V/10%"
-			(at 204.4 81 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "20e43ef3-2668-4cad-8d56-66b243bcdfdc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+		(property "IPN" "C-010"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b66fe7cf-f830-4bfd-8385-a9e9f5c2ab92")
+			(uuid "4a8b2cc2-4d7e-53c1-b2f3-22213c6fd523")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35527,15 +34478,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+		(property "IPN" "L-002"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "962d3d23-dd75-4aeb-9e01-dd0b38939146")
+			(uuid "ed45d5c5-1491-5e32-b01f-93402d60e2ed")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35692,15 +34642,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665"
+		(property "IPN" "U-015"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6db864ab-80be-4d66-b6e0-a19328b37e30")
+			(uuid "61b1aed0-ecd4-5207-9bcc-12c47338a6d5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36181,11 +35131,11 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/abracon-llc/ABM8-272-T3/22472366"
+		(property "IPN" "Y-004"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a34bd34f-9bba-4cc8-9513-6eb944edadd9")
+			(uuid "7f820822-5576-5e94-af3d-9fc083297462")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36467,28 +35417,15 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
+		(property "IPN" "C-015"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a018d620-1fb5-4251-802f-636ce3e848b5")
+			(uuid "eadabf78-6737-565e-b035-83f5d0fd92e0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "63efffe5-f711-4e1e-90fe-506ac8fb36cb")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36641,15 +35578,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+		(property "IPN" "R-014"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b72727ae-afbf-452a-8f2a-35d4e783d95d")
+			(uuid "def5613b-ce83-5dcb-a82e-f81e1f90b3fe")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36804,15 +35740,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
+		(property "IPN" "U-023"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a313f460-9279-458e-9ec1-3c8c541fa97f")
+			(uuid "0d3dcc06-6d62-5b92-bdd7-b0af16956bf6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37210,25 +36146,12 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283"
+		(property "IPN" "D-010"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "38d24e23-a114-440f-ad2f-c835c89b9c74")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "TVS diode bidirectional 18V 400W SMA (DO-214AC)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7d9b4f8f-61fa-4da6-a33a-dd86b3a32518")
+			(uuid "d75b28a4-ff7d-5ba2-b3db-cb84fd1a8ab4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37527,14 +36450,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659"
+		(property "IPN" "SW-004"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "10fb0db8-0552-459f-81e3-170a49e9fc1f")
+			(uuid "25e3438e-9f9b-5d2b-859c-6cb7723f06c5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38045,7 +36968,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38081,14 +37004,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
+		(property "IPN" "SW-005"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e3b01a4-03ca-4ec2-b563-57382521382e")
+			(uuid "a4890b96-df43-552b-970c-2abf6ef6bdfc")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38390,15 +37313,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
+		(property "IPN" "U-023"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fc558cb7-7999-4934-8aa7-68767379d1ba")
+			(uuid "04e87d4a-9fdf-51df-b43e-9232174f1fd3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38794,51 +37717,14 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 55.84 161.44 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80e540d5-4b53-4950-a129-0b03cb5db1f8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 55.84 161.44 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5cbf92d8-d92c-4aed-bff2-a8e0862144e9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 55.84 161.44 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "196a16a0-ae24-4204-b94c-e75ff5025baf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+		(property "IPN" "C-001"
 			(at 0 0 270)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a9a416f-c091-4af1-a4b0-18ca22b6c537")
+			(uuid "1bc3804a-0c35-5f96-acb7-8e98c0223c5f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38991,27 +37877,14 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
+		(property "IPN" "C-002"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2ee57d2f-246e-41bc-8c47-0d77e3b0ffe7")
+			(uuid "7f7c44cf-3002-5620-86c3-17af6969e710")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59b343dc-1be9-4c63-94dd-cc98596fe5a2")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -39164,27 +38037,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/GRM2165C2A122JA01D/2544699"
-			(at 210.49 -110.85 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c5da14b2-633b-48d5-bb60-7608427434de")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 10V Ceramic Capacitor X5R"
+		(property "IPN" "C-005"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0f4e10fd-8130-4a55-8c70-9ba0aed25da5")
+			(uuid "34286ff1-fe57-5b10-92e3-86b4413d87eb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40521,26 +39381,14 @@
 				)
 			)
 		)
-		(property "Notes" "3.3µH Semi-Shielded Wirewound Inductor 7.8A 21mOhm Nonstandard"
-			(at 114.76 215.04 0)
+		(property "IPN" "L-001"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "db602733-e921-4a1e-87c7-8284e62586e6")
+			(uuid "43145779-09b5-5f17-8852-a00ed592eb67")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/bourns-inc/SRN6045TA-3R3Y/6155103"
-			(at 114.76 215.04 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea22dc8a-6a9a-4262-9f0d-ec6901cce488")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40793,15 +39641,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS01-STUM-T/3973063"
+		(property "IPN" "U-021"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3ec7dd65-c718-4412-8b87-d18f292bbf8f")
+			(uuid "24dc8c99-9769-547b-aa0c-2b543dd9a5cf")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41200,28 +40048,15 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
+		(property "IPN" "C-015"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "495c04ea-771a-411f-b4dd-df510d9c7f2e")
+			(uuid "a9245d11-157a-5f8a-86f5-0b5fc04ac236")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G180JT50V/10659995"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "71a04bdf-90f6-4a99-bc59-2b65f6df5696")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41374,27 +40209,14 @@
 				)
 			)
 		)
-		(property "Notes" "25V/10%"
-			(at 201.46 85.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b8a2c0c2-c99a-47be-b2f2-3dd79a175157")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+		(property "IPN" "C-010"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "451f9278-e5f8-46e9-983b-4a7cea42dbe5")
+			(uuid "dc5003d9-6b02-5ecd-8d33-eb2888e71f05")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41549,54 +40371,15 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
+		(property "IPN" "C-001"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29a0abe8-7076-42f7-8c52-c0aebf7f746d")
+			(uuid "cffc5a8e-0af7-5c33-92d3-de5d89c83f8c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cede198a-385e-4c39-9ce5-e4c6780d7117")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3190b53b-db53-457e-96f0-9160a8301473")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b7d9b728-4242-4572-93ce-de3a668c1e33")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41749,14 +40532,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833"
-			(at 199.68 -92.06 0)
+		(property "IPN" "J-014"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b05e5393-28a8-42c6-9279-634305eaefdd")
+			(uuid "52d7320e-7007-52d3-b877-d2929801c71b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -42243,15 +41026,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+		(property "IPN" "L-002"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c520c91d-be55-4025-9ed2-87df60d35f6d")
+			(uuid "e7e0408a-3b68-55e5-9ba2-5e411174052c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -42419,14 +41201,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690"
-			(at 179.989 49 0)
+		(property "IPN" "J-015"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "82cef865-e054-4f11-ac21-10a38846829b")
+			(uuid "6aa39de9-aaef-5024-8c8d-53eeb23277b4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -42918,28 +41700,15 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "IPN" "C-003"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7c6a765b-88ca-4115-81d7-d502075cb59c")
+			(uuid "cba0c17c-702d-59c2-bacb-22fbff6de78d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "866b91f6-b315-4f64-95ec-9674a8baa539")
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43095,7 +41864,7 @@
 				)
 			)
 		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 60 238 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -43108,17 +41877,16 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 60 238 0)
-			(layer "B.Fab")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "297793ac-dfd3-4a6e-8678-b75bde7d1a21")
+			(uuid "3bf639dc-7db1-5dbf-8780-7e2d81fb41c9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
@@ -43242,7 +42010,7 @@
 				)
 			)
 		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 210 134 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -43255,17 +42023,16 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 210 134 0)
-			(layer "B.Fab")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "9adfc3c6-2f53-40a7-acc9-0583384e6119")
+			(uuid "c4e882c0-d3e8-5272-86d0-5ecbf1c00655")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
@@ -43389,7 +42156,7 @@
 				)
 			)
 		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 60 134 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -43402,17 +42169,16 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 60 134 0)
-			(layer "B.Fab")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "89d5732a-1c10-49e8-b479-b11aff0f83fd")
+			(uuid "7c16bf1a-0409-5f23-a3c7-d44657e2169d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
@@ -43536,7 +42302,7 @@
 				)
 			)
 		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 360 134 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -43549,17 +42315,16 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 360 134 0)
-			(layer "B.Fab")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "92feaf62-5abf-40be-93d7-858728b551ef")
+			(uuid "70df08d8-f5d9-5667-90b0-3a0941488020")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
@@ -43683,7 +42448,7 @@
 				)
 			)
 		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 210 238 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -43696,17 +42461,16 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 210 238 0)
-			(layer "B.Fab")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d58f986-395a-4e52-b060-83c4891301be")
+			(uuid "92877b39-bba6-5de8-996b-f5b372fa2be5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
@@ -43828,20 +42592,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Notes" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e50ba34b-4c22-4178-b7d8-6aec0067b1ed")
-			(effects
-				(font
-					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -44290,7 +43040,7 @@
 				)
 			)
 		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 360 238 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -44303,17 +43053,16 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 360 238 0)
-			(layer "B.Fab")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "d4cec3ad-6f16-4093-b16b-452dda7f330f")
+			(uuid "a3f92e84-c26a-5eeb-a967-8a322af95726")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
@@ -44436,18 +43185,16 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Notes" "The sound card is soldered here, its parts list has the pin headers"
 			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "30a5c57d-853e-47a2-93a5-e69484c7944e")
+			(uuid "12be95d1-551e-5c0d-be8f-21248a8f97ad")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "PinHeader*2x20*P2.54mm*Vertical* PinSocket*2x20*P2.54mm*Vertical*")
@@ -44464,7 +43211,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 -25.4)
@@ -45980,20 +44727,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Notes" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8ab93f96-8982-4992-8c81-36c4ef953c4d")
-			(effects
-				(font
-					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
