@@ -21,7 +21,6 @@ J-014,1,J14,JST PH 4,JST Sales America Inc.,B4B-PH-SM4-TB,CONN HEADER SMD 4POS 2
 J-015,2,J1 J3,Jack 3.5mm,Same Sky (Formerly CUI Devices),SJ1-3525NG,CONN JACK STEREO 3.5MM R/A,DigiKey,https://www.digikey.ch/en/products/detail/same-sky-formerly-cui-devices/SJ1-3525NG/738690
 J-017,6,J5 J8 J18 J19 J20 J22,Jack 6.35mm,"Neutrik Americas, Inc.",NMJ6HCD2,"Jack 6.35 mm stereo, switched, PCB, right angle",DigiKey,https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264
 J-018,1,J6,Screw_Terminal_01x02,Würth Elektronik,691137710002,TERM BLK 2POS SIDE ENTRY 5MM PCB,DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/691137710002/6644051
-J-020,1,J27,Pedalboard Soundcard,Würth Elektronik,61304021121,CONN HEADER VERT 40POS 2.54MM,DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/61304021121/4846886
 L-001,1,L5,SRN6045TA-3R3Y,Bourns Inc.,SRN6045TA-3R3Y,"3.3 µH Shielded Drum Core, Wirewound Inductor 5 A 21mOhm Nonstandard",DigiKey,https://www.digikey.ch/en/products/detail/bourns-inc/SRN6045TA-3R3Y/6155103
 L-002,4,L1 L2 L3 L4,120_100MHz,Murata Electronics,BLM18KG121TN1D,FERRITE BEAD 120 OHM 0603 1LN,DigiKey,https://www.digikey.ch/en/products/detail/murata-electronics/BLM18KG121TN1D/1982762
 Q-001,1,Q1,FDS4435BZ,onsemi,FDS4435BZ,P-Channel 30V 8.8A 2.5W Surface Mount SO-8,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/FDS4435BZ/1305763

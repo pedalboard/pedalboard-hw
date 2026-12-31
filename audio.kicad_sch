@@ -10152,7 +10152,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10212,18 +10212,7 @@
 				)
 			)
 		)
-		(property "IPN" "J-020"
-			(at 184.15 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "2x20 pin header, plus 2x J-019 (2x3 pin header) for audio. Soldered to both boards, no sockets"
+		(property "Notes" "The sound card is soldered here, its parts list has the pin headers"
 			(at 184.15 80.01 0)
 			(hide yes)
 			(show_name no)

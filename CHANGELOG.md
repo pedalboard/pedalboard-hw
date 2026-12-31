@@ -19,7 +19,7 @@
 - Input voltage range printed next to the power input
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
 - 10 µF capacitors are X5R, J6 is a Würth terminal, as built in v4.0.0
-- J27: pin headers soldered to both boards, no sockets
+- J27 is only the place for the sound card, the pin headers are in the parts list of the sound card
 
 ## 4.0.0 - Pedalboard Display and USB - 2024.10.16
 

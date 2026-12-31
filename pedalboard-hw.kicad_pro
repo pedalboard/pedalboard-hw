@@ -948,7 +948,7 @@
     ]
   ],
   "text_variables": {
-    "GIT_HASH": "9348242",
+    "GIT_HASH": "unknown",
     "REVISION": "dev"
   },
   "tuning_profiles": {
