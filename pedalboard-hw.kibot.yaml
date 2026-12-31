@@ -26,6 +26,14 @@ preflight:
     name: GIT_HASH
     command: git rev-parse --short HEAD
 
+filters:
+  - name: quote_parts_only
+    comment: Symbols without a part, spacers stay in the list
+    type: generic
+    exclude_any:
+      - column: References
+        regex: '^(TP|FID|JP|SYM|MOD)[0-9]'
+
 outputs:
   - name: basic_blender_export
     comment: 3D renders (Blender)
@@ -394,6 +402,12 @@ outputs:
       - layer: Edge.Cuts
         suffix: Edge_Cuts
         description: Board shape
+      - layer: F.Paste
+        suffix: F_Paste
+        description: Front solder paste
+      - layer: B.Paste
+        suffix: B_Paste
+        description: Bottom solder paste
   - name: Elecrow_drill
     comment: Drill files compatible with Elecrow
     type: excellon
@@ -987,3 +1001,59 @@ outputs:
     comment: PCB in VRML format
     type: vrml
     dir: 3D
+  # Files for assembly quotes, collected by `make quote` in dotgithub
+  - name: quote_positions
+    comment: Positions of all fitted parts, including hand fitted ones
+    type: position
+    dir: Quote
+    options:
+      output: "%f-positions.%x"
+      format: CSV
+      units: millimeters
+      only_smd: false
+      include_virtual: true
+      use_aux_axis_as_origin: false
+      separate_files_for_front_and_back: false
+      dnf_filter: _kibom_dnf_Config
+  - name: quote_bom
+    comment: Parts list of all fitted parts
+    type: bom
+    dir: Quote
+    options:
+      output: "%f-parts.%x"
+      format: CSV
+      ignore_dnf: true
+      exclude_filter: quote_parts_only
+      ref_separator: " "
+      columns:
+        - field: Row
+          name: Item
+        - field: Quantity Per PCB
+          name: Qty
+        - References
+        - Value
+        - Footprint
+        - field: Footprint Type
+          name: Mounting
+        - IPN
+        - Datasheet
+        - Notes
+      csv:
+        hide_pcb_info: true
+        hide_stats_info: true
+        quote_all: false
+  - name: quote_assembly
+    comment: Assembly drawings, top and bottom
+    type: pcb_print
+    dir: Quote
+    options:
+      output: "%f-assembly.%x"
+      format: PDF
+      plot_sheet_reference: false
+      scaling: 1.4
+      pages:
+        - layers: [{layer: F.Fab}, {layer: F.Silkscreen}, {layer: Edge.Cuts}]
+          sheet: Top
+        - layers: [{layer: B.Fab}, {layer: B.Silkscreen}, {layer: Edge.Cuts}]
+          sheet: Bottom
+          mirror: true

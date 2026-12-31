@@ -14,6 +14,8 @@ on:
     paths:
       - "*.kicad_sch"
       - "*.kicad_pcb"
+      - "*.kibot.yaml"
+      - ".github/workflows/ci.yml"
 
 permissions:
   contents: write

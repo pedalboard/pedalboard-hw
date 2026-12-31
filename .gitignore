@@ -11,6 +11,7 @@
 *.bck
 *.kicad_pcb-bak
 *.kicad_sch-bak
+*.kicad_pro-bak
 *-backups
 *.kicad_prl
 *.sch-bak
@@ -37,6 +38,9 @@ bom/
 
 # Gerber export output
 out/
+
+# KiBot output
+generated/
 
 ### Vim ###
 # Swap
