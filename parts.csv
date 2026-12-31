@@ -1,5 +1,5 @@
 IPN,Qty,References,Value,Manufacturer,Manufacturer part number,Description,Supplier,Supplier link
-C-001,17,C1 C13 C15 C16 C17 C18 C19 C20 C21 C23 C30 C35 C46 C47 C48 C49 C52,100n,Samsung Electro-Mechanics,CL21B104KBCNNNC,0.1 µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661
+C-001,19,C1 C13 C15 C16 C17 C18 C19 C20 C21 C23 C30 C35 C46 C47 C48 C49 C52 C53 C54,100n,Samsung Electro-Mechanics,CL21B104KBCNNNC,0.1 µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661
 C-002,2,C22 C26,15p,Stackpole Electronics Inc,CML0805C0G150JT50V,CAP CER 15PF 50V C0G/NP0 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046
 C-003,22,C2 C3 C4 C5 C6 C7 C8 C9 C10 C24 C27 C28 C32 C36 C37 C38 C39 C40 C41 C42 C44 C45,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,10 µF ±10% 25V Ceramic Capacitor X5R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549
 C-004,4,C29 C34 C50 C51,1n,Samsung Electro-Mechanics,CL21B102KBANNNC,1000 pF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric),DigiKey,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B102KBANNNC/3886678
@@ -30,7 +30,7 @@ R-006,1,R14,20K,Stackpole Electronics Inc,RMCF0805FT20K0,"20 kOhms ±1% 0.125W, 
 R-007,2,R12 R24,12K,Stackpole Electronics Inc,RMEF0805FT12K0,"12 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMEF0805FT12K0/16839697
 R-012,2,R18 R19,3K9,Stackpole Electronics Inc,RMCF0805FT3K90,RES 3.9K OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599
 R-013,5,R25 R26 R27 R28 R29,36K,Stackpole Electronics Inc,RMCF0805FT36K0,RES 36K OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT36K0/1713062
-R-014,5,R1 R2 R8 R11 R16,1K,Stackpole Electronics Inc,RNCP0805FTD1K00,RES 1K OHM 1% 1/4W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229
+R-014,7,R1 R2 R8 R11 R16 R30 R32,1K,Stackpole Electronics Inc,RNCP0805FTD1K00,RES 1K OHM 1% 1/4W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229
 R-015,3,R3 R7 R20,220R,Stackpole Electronics Inc,RMCF0805FT220R,RES 220 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238
 R-016,2,R6 R10,27R,Stackpole Electronics Inc,RMCF0805FT27R0,RES 27 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920
 R-017,1,R4,33R,Stackpole Electronics Inc,RMCF0805FT33R0,RES 33 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586
@@ -42,6 +42,7 @@ U-004,1,U10,AP2553W6,Diodes Incorporated,AP2553W6-7,IC PWR SWITCH P-CHAN 1:1 SOT
 U-005,1,U3,RP2040,Raspberry Pi,SC0914(13),IC MCU 32BIT EXT MEM 56QFN RP2040,DigiKey,https://www.digikey.ch/en/products/detail/raspberry-pi/SC0914-13/14306010
 U-006,1,U8,FSUSB42MUX,onsemi,FSUSB42MUX,IC USB SWITCH DPDT 10MSOP,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/FSUSB42MUX/2036916
 U-007,1,U9,USB2514B_Bi,Microchip Technology,USB2514BT-I/M2,IC HUB CTLR 4PORT USB 2.0 HS 36S,DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/USB2514BT-I-M2/5638486
+U-011,2,D4 D5,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,12VC Clamp 6A Ipp ESD DIODE SOT-23-6,DigiKey,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
 U-015,1,U11,TPD4EUSB30,Texas Instruments,TPD4EUSB30DQAR,TVS DIODE 5.5VWM 8VC 10USON,DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665
 U-019,1,U2,TLP2761,Toshiba Semiconductor and Storage,"TLP2761(TP,E)",HIGH SPEED LOGIC OUTPUT OPTOCOUP,DigiKey,https://www.digikey.ch/en/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713
 U-020,1,U4,W25Q128JVS,Winbond Electronics,W25Q128JVSIQ TR,IC FLASH 128MBIT SPI/QUAD 8SOIC,DigiKey,https://www.digikey.ch/en/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944
