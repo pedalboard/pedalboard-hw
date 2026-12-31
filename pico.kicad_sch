@@ -10983,17 +10983,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
-			(at 276.86 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "EXP2"
 			(at 276.86 152.4 0)
 			(hide yes)
@@ -11177,50 +11166,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 167.64 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 167.64 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 167.64 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 167.64 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 167.64 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -11490,50 +11435,6 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 217.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 217.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 217.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 217.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-001"
 			(at 217.17 25.4 0)
 			(hide yes)
@@ -11633,18 +11534,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 120.65 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 120.65 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -11729,17 +11619,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 121.92 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
 			(at 121.92 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11915,17 +11794,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.26 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
 			(at 48.26 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12508,17 +12376,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
-			(at 102.87 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "A"
 			(at 102.87 181.61 0)
 			(hide yes)
@@ -12700,18 +12557,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 120.65 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 120.65 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -12799,17 +12645,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 262.89 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
 			(at 262.89 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -13065,17 +12900,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
-			(at 132.08 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "B"
 			(at 132.08 181.61 0)
 			(hide yes)
@@ -13190,17 +13014,6 @@
 				)
 			)
 		)
-		(property "Notes" ""
-			(at 62.23 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "267d3ba3-d9be-474f-82ef-734a21c70c04")
 		)
@@ -13275,28 +13088,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 90.17 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "50V/5%"
-			(at 90.17 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046"
 			(at 90.17 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13395,17 +13186,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 54.61 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690"
 			(at 54.61 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13526,17 +13306,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
-			(at 102.87 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "D"
 			(at 102.87 166.37 0)
 			(hide yes)
@@ -13640,50 +13409,6 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 267.97 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 267.97 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 267.97 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 267.97 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-001"
 			(at 267.97 25.4 0)
 			(hide yes)
@@ -13772,50 +13497,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 39.37 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 39.37 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 39.37 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
 			(at 39.37 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14079,17 +13760,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586"
-			(at 17.78 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-017"
 			(at 17.78 21.59 0)
 			(hide yes)
@@ -14258,7 +13928,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338"
+		(property "Notes" "Reset"
 			(at 152.4 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -14269,8 +13939,8 @@
 				)
 			)
 		)
-		(property "Notes" "Reset"
-			(at 152.4 134.62 0)
+		(property "IPN" "SW-002"
+			(at 147.32 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14352,17 +14022,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/abracon-llc/ABM8-272-T3/22472366"
 			(at 104.14 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14554,17 +14213,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/micro-commercial-co/SM4007PL-TP/1793250"
-			(at 54.61 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "D-009"
 			(at 54.61 80.01 0)
 			(hide yes)
@@ -14724,50 +14372,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 237.49 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 237.49 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 237.49 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 237.49 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -15036,28 +14640,6 @@
 				)
 			)
 		)
-		(property "Notes" "25V/10%"
-			(at 167.64 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 167.64 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-010"
 			(at 167.64 40.64 0)
 			(hide yes)
@@ -15146,50 +14728,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 156.21 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 156.21 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 156.21 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 156.21 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 156.21 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -15298,17 +14836,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833"
-			(at 102.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "J-014"
 			(at 102.87 74.93 0)
 			(hide yes)
@@ -15405,17 +14932,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
-			(at 121.92 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-012"
 			(at 121.92 72.39 0)
 			(hide yes)
@@ -15502,17 +15018,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
 			(at 132.08 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -15701,28 +15206,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD10R0/2240197"
-			(at 45.72 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "Resistor 10R 1% 63mW"
-			(at 45.72 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-001"
 			(at 45.72 20.32 0)
 			(hide yes)
@@ -15803,17 +15286,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 27.94 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
 			(at 27.94 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -16024,17 +15496,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT2K20/1760345"
-			(at 247.65 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-005"
 			(at 247.65 96.52 0)
 			(hide yes)
@@ -16117,50 +15578,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 227.33 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 227.33 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 227.33 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 227.33 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 227.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -16336,17 +15753,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 57.15 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690"
 			(at 57.15 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -16541,50 +15947,6 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 247.65 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 247.65 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 247.65 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 247.65 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-001"
 			(at 247.65 25.4 0)
 			(hide yes)
@@ -16760,17 +16122,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
-			(at 158.75 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "C"
 			(at 158.75 180.34 0)
 			(hide yes)
@@ -16864,50 +16215,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 257.81 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 257.81 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 257.81 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 257.81 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 257.81 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17180,17 +16487,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS01-STUM-T/3973063"
-			(at 120.65 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "U-021"
 			(at 120.65 95.25 0)
 			(hide yes)
@@ -17370,28 +16666,6 @@
 				)
 			)
 		)
-		(property "Notes" "50V/5%"
-			(at 90.17 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/CML0805C0G150JT50V/10660046"
-			(at 90.17 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-002"
 			(at 90.17 124.46 0)
 			(hide yes)
@@ -17479,17 +16753,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/430162043826/9950802"
 			(at 158.75 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -17687,17 +16950,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
-			(at 262.89 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-014"
 			(at 262.89 118.11 0)
 			(hide yes)
@@ -17780,28 +17032,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "25V/10%"
-			(at 222.25 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
 			(at 222.25 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -17911,18 +17141,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 148.59 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 148.59 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -18019,50 +17238,6 @@
 				)
 			)
 		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 127 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 127 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 127 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 127 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-001"
 			(at 127 29.21 0)
 			(hide yes)
@@ -18149,17 +17324,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944"
 			(at 120.65 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18441,17 +17605,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920"
-			(at 243.84 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-016"
 			(at 243.84 55.88 0)
 			(hide yes)
@@ -18551,18 +17704,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 97.79 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 97.79 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -18648,17 +17790,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 40.64 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238"
 			(at 40.64 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -18827,17 +17958,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 196.85 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/raspberry-pi/SC0914-13/14306010"
 			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19109,17 +18229,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659"
-			(at 43.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "GAIN"
 			(at 43.18 165.1 0)
 			(hide yes)
@@ -19313,17 +18422,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659"
-			(at 43.18 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "VOL"
 			(at 43.18 142.24 0)
 			(hide yes)
@@ -19437,17 +18535,6 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612"
-			(at 58.42 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" ""
 			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -19622,17 +18709,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713"
-			(at 68.58 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "U-019"
 			(at 68.58 80.01 0)
 			(hide yes)
@@ -19725,17 +18801,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 95.25 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
 			(at 95.25 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19925,17 +18990,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701NG-20D000314U1930/16671738"
-			(at 266.7 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 266.7 100.33 0)
 			(show_name no)
@@ -20113,7 +19167,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/omron-electronics-inc-emc-div/B3U-1000P/1534338"
+		(property "Notes" "Boot"
 			(at 85.09 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20124,8 +19178,8 @@
 				)
 			)
 		)
-		(property "Notes" "Boot"
-			(at 85.09 33.02 0)
+		(property "IPN" "SW-002"
+			(at 80.01 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20217,18 +19271,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 148.59 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 148.59 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -20316,17 +19359,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
 			(at 39.37 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -20494,17 +19526,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 137.16 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
 			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20697,17 +19718,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/neutrik-americas-inc/NMJ6HCD2/29371264"
-			(at 275.59 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Notes" "EXP1"
 			(at 275.59 127 0)
 			(hide yes)
@@ -20813,50 +19823,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "1276-1180-1-ND"
-			(at 101.6 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" "581-08055C104K"
-			(at 101.6 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "10% 16V Ceramic Capacitor X7R"
-			(at 101.6 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 101.6 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -21040,17 +20006,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920"
-			(at 243.84 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-016"
 			(at 243.84 63.5 0)
 			(hide yes)
@@ -21139,17 +20094,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 17.78 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
 			(at 17.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21519,18 +20463,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/w%C3%BCrth-elektronik/9774027151R/5320625"
-			(at 97.79 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "MIDI In"
+		(property "Notes" "Optional, on the bottom side"
 			(at 97.79 170.18 0)
 			(hide yes)
 			(show_name no)

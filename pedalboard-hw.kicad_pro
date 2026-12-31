@@ -753,26 +753,14 @@
           },
           {
             "group_by": false,
-            "label": "Digikey",
-            "name": "Digikey",
-            "show": false
-          },
-          {
-            "group_by": false,
-            "label": "Mouser",
-            "name": "Mouser",
-            "show": false
-          },
-          {
-            "group_by": false,
             "label": "Notes",
             "name": "Notes",
             "show": false
           },
           {
             "group_by": false,
-            "label": "Supplier",
-            "name": "Supplier",
+            "label": "IPN",
+            "name": "IPN",
             "show": true
           },
           {
@@ -785,18 +773,6 @@
             "group_by": false,
             "label": "Description",
             "name": "Description",
-            "show": false
-          },
-          {
-            "group_by": false,
-            "label": "Field4",
-            "name": "Field4",
-            "show": false
-          },
-          {
-            "group_by": false,
-            "label": "Field5",
-            "name": "Field5",
             "show": false
           },
           {
@@ -849,26 +825,14 @@
         },
         {
           "group_by": false,
-          "label": "Digikey",
-          "name": "Digikey",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser",
-          "name": "Mouser",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Notes",
           "name": "Notes",
           "show": false
         },
         {
           "group_by": false,
-          "label": "Supplier",
-          "name": "Supplier",
+          "label": "IPN",
+          "name": "IPN",
           "show": true
         },
         {
@@ -881,18 +845,6 @@
           "group_by": false,
           "label": "Description",
           "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field4",
-          "name": "Field4",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field5",
-          "name": "Field5",
           "show": false
         },
         {
@@ -996,7 +948,7 @@
     ]
   ],
   "text_variables": {
-    "GIT_HASH": "unknown",
+    "GIT_HASH": "9348242",
     "REVISION": "dev"
   },
   "tuning_profiles": {

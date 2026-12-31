@@ -126,7 +126,7 @@ outputs:
         - Build Quantity
         - Status
         - Datasheet
-        - Supplier
+        - IPN
         - Sheetpath
         - Source BoM
         - Footprint X
