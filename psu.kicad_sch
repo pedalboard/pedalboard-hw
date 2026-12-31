@@ -4651,7 +4651,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4662,7 +4662,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 212.09 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4866,6 +4877,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-001"
+			(at 129.54 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6bead670-b8fa-4729-a8e5-1259f9c6f98e")
 		)
@@ -4975,6 +4997,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-005"
+			(at 172.72 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "66e9008c-ddcb-4b92-a07c-9864e5a4a210")
 		)
@@ -5072,6 +5105,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/bourns-inc/SRN6045TA-3R3Y/6155103"
+			(at 163.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "L-001"
 			(at 163.83 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5285,6 +5329,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-006"
+			(at 245.11 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61ebebec-b475-4c21-b774-04be0c95f041")
 		)
@@ -5372,7 +5427,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 58.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -5383,7 +5438,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 58.42 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 58.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -5575,6 +5641,17 @@
 				)
 			)
 		)
+		(property "IPN" "Q-001"
+			(at 87.63 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1-3"
 			(uuid "d0005ea1-5023-4ca4-b6ee-d19a0638255e")
 		)
@@ -5659,7 +5736,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 113.03 127 0)
 			(hide yes)
 			(show_name no)
@@ -5670,7 +5747,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 113.03 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 113.03 127 0)
 			(hide yes)
 			(show_name no)
@@ -5768,7 +5856,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 222.25 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5779,7 +5867,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 222.25 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 222.25 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5937,7 +6036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-2-1715022?type=pdf"
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/691137710002.pdf"
 			(at 30.48 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5959,7 +6058,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/phoenix-contact/1715022/260626"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/w%C3%BCrth-elektronik/691137710002/6644051"
+			(at 30.48 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-018"
 			(at 30.48 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -6234,6 +6344,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-004"
+			(at 182.88 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "414a6c52-fe8f-407f-a3f7-d87a26683893")
 		)
@@ -6320,6 +6441,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/AP64501SP-13/10419715"
+			(at 135.89 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "U-001"
 			(at 135.89 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6460,6 +6592,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-010"
+			(at 67.31 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ca70f685-a1a2-44b1-b386-3ed0bf2f298f")
 		)
@@ -6541,7 +6684,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 80.01 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6552,7 +6695,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 80.01 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 80.01 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6755,6 +6909,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-007"
+			(at 172.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea0f4851-90ac-4522-b702-2d176366a0b9")
 		)
@@ -6842,7 +7007,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 96.52 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6853,7 +7018,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 96.52 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 96.52 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6953,6 +7129,17 @@
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/littelfuse-inc/1812L150-24MR/2023969"
 			(at 60.96 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "F-001"
+			(at 60.96 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,7 +7313,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 231.14 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7137,7 +7324,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 231.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 231.14 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7340,6 +7538,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-006"
+			(at 162.56 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c2d630a-c1f3-437f-a9d6-7dbd3bc4f172")
 		)
@@ -7505,7 +7714,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 201.93 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7516,7 +7725,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 201.93 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 201.93 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7714,6 +7934,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-005"
+			(at 162.56 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7aecb574-59ea-40c0-a11c-9dfcbc43910e")
 		)
@@ -7800,6 +8031,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/diodes-incorporated/AZ1117IH-3-3TRG1/5699672"
+			(at 223.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "U-002"
 			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7983,7 +8225,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 69.85 127 0)
 			(hide yes)
 			(show_name no)
@@ -7994,7 +8236,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 69.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 69.85 127 0)
 			(hide yes)
 			(show_name no)
@@ -8125,6 +8378,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 125.73 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f7eb27fb-edc6-433b-bafe-8818ef585dde")
 		)
@@ -8234,6 +8498,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-004"
+			(at 153.67 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "047a6718-5d4b-4e47-be3d-923974cb6f85")
 		)
@@ -8321,7 +8596,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 101.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -8332,7 +8607,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 101.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -8513,7 +8799,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 241.3 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8524,7 +8810,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
+			(at 241.3 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 241.3 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8622,7 +8919,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 80.01 127 0)
 			(hide yes)
 			(show_name no)
@@ -8633,7 +8930,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 80.01 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 80.01 127 0)
 			(hide yes)
 			(show_name no)
@@ -8898,7 +9206,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 90.17 127 0)
 			(hide yes)
 			(show_name no)
@@ -8909,7 +9217,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 90.17 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 90.17 127 0)
 			(hide yes)
 			(show_name no)
@@ -9118,6 +9437,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 121.92 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cf812d9c-826c-4ef0-8fdf-446cba78b06a")
 		)
@@ -9289,7 +9619,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 205.74 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9300,7 +9630,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
+			(at 205.74 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 205.74 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9398,7 +9739,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9409,7 +9750,18 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-003"
 			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)

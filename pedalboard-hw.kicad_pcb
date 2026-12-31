@@ -375,6 +375,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-012"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d043dcf-e9bf-52f4-9e9f-49dad9fdce45")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/6f6067f4-03d6-4b76-97f2-0f6f6c6a0eb6")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -539,6 +551,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-005"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3f409c9-06d1-5cc3-b947-4cbf93a04863")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/7e5feb4b-8d73-49b0-be29-c69b8804885d")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -736,6 +761,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3378a98a-582e-5ec8-998b-87824561faf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/515036e8-8e62-45a7-a13e-0dcdef60fa17")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -938,6 +975,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "095f744e-cfdf-573e-9653-3c4614f55805")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/a40209ec-551c-4f50-8d61-ca24e5bbe13d")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -1501,6 +1551,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-016"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89a5a28c-4385-5922-b9b5-8209f89c29ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/ee99ea39-648c-4572-b343-6791859515bd")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -1662,6 +1724,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-015"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b288aca3-58cc-528d-901c-bb4046793b82")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/837bcae8-dd78-4ba4-beb4-7807e1ac6f67")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -2196,6 +2270,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee8f8e0e-6dc3-54a1-adf0-b59e82538c81")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/6f064ee0-ecbe-450d-8048-7f644b82705b")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -2398,6 +2484,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33ad4433-e767-5aa7-a46a-7ec16b18994e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/5c693e64-2c11-46b3-9d4b-32e3ab3e71fd")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -2571,6 +2670,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-004"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5493310d-e4a3-53df-b858-c5df79302839")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/501f1b28-6380-4ef7-8335-ae33f290565d")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -3718,6 +3829,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19c8fae7-b2b4-5aa7-91e5-c5c522df0185")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/05f5e8fa-5483-4a2e-804c-3e936e2dac8c")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -4211,6 +4334,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e9e4273-e4ad-5383-bc76-11841588e686")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/c0df36e6-eec1-4ca8-a7c1-1f712688dc39")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -4678,7 +4813,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 209.87 -103.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4690,7 +4825,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4704,6 +4839,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c0d934d-75ef-5d86-b679-8aa83f810a22")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/83524c1c-03a5-4256-852b-bb0eea84dfcc")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -5208,6 +5355,19 @@
 			)
 		)
 		(property ki_fp_filters "SOT?223*TabPin2*")
+		(property "IPN" "U-002"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4282d988-98f3-5899-8eca-a92d8d728511")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/afdbebe4-b617-4501-a5ed-dc69dbb16dc9")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -5493,6 +5653,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-015"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d881792-d6df-533b-9058-b83cda617ffb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/539b926e-3ef4-477a-b921-49e2b2b26dfc/3f302681-7bd8-4a3f-adca-c4f6c4dbabee")
 		(sheetname "/LEDs/")
 		(sheetfile "leds.kicad_sch")
@@ -5616,7 +5789,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-2-1715022?type=pdf"
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/691137710002.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5640,7 +5813,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/phoenix-contact/1715022/260626"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/w%C3%BCrth-elektronik/691137710002/6644051"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5654,6 +5827,18 @@
 			)
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
+		(property "IPN" "J-018"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdcf33b1-91b6-5497-aa80-5174dc004fe4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/4e33789a-2c69-4baa-87a3-cb2cc51063bc")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -6009,7 +6194,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 264.18 104.44 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6021,7 +6206,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6035,6 +6220,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cbc32e7-d171-5bdf-8f69-e1d5743bb6b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/cc8ebe1b-90a4-4985-af9b-ab92e0155e04")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -6184,7 +6381,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6197,7 +6394,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6211,6 +6408,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e725a25-230c-5916-84ed-4ae0faa47cfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/5188b7ef-11d5-4b57-9123-194ea959d713")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -6387,6 +6597,19 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
+		(property "IPN" "C-006"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb5986a3-c623-545b-922c-515b76034be4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/e53c350d-b4a1-4353-b00c-3af6dfdcff16")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -6878,6 +7101,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-016"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ed89869-8a96-5012-b61a-2a689044ebb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/ab279558-b7ee-4f9a-87cb-ab62f70c40f7")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -7027,7 +7262,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7040,7 +7275,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7054,6 +7289,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a5c7f25-b2d9-5723-bd61-66ecb04a5d63")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/991ac3ac-5048-45be-88c7-afaae49a6934")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -7251,6 +7499,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d04a635-f5bf-54c1-8208-3d97d35b4241")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/9dce29f0-6da6-4e35-b816-72b40387b282")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -7414,6 +7674,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-013"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52107610-23bf-517b-8d4c-c7d9cb32fdef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/9264232b-de39-4689-8ef2-54e2fb7383ef")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -7850,7 +8123,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7863,7 +8136,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7877,6 +8150,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15ced216-5497-5f9b-9e15-0d5fc04ed2c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/62d720c9-0c4b-4e3d-b0ca-d3cb3ccb8b83")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -8039,6 +8325,19 @@
 			)
 		)
 		(property ki_fp_filters "Crystal*")
+		(property "IPN" "Y-001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78a2d564-9904-5329-ba67-cf9de84ef3d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/5688cfc9-32d5-42a1-8a87-0053ae7490ba")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -8236,6 +8535,18 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
+		(property "IPN" "C-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dad5c45-fd2e-5cc0-8c25-e47f18aea5d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/323f9b91-049f-428a-9613-08ac85f724ae")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -8446,6 +8757,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-014"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b85c0048-4baa-5c6e-8a42-d5de5c05df76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/c7799dc2-5284-489c-a6ab-232ab586ebf4")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -8619,6 +8942,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a036fe92-4fa0-5c5d-aecb-998a66bab191")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/c1a555d5-fd51-4bb2-a83b-0b8411133b91")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -9112,6 +9447,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc3ffbf0-00b0-5e39-9930-7067afeea08b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/1b2cae1f-5649-41cc-9298-64b03e9c1b0a")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -9837,6 +10184,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-013"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee513049-f1ec-51d6-80c1-0af4fd82d8fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/57bbe4f2-1386-4797-9609-7c147497aa61")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -10010,6 +10370,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "723ab41b-8f0e-54ae-b029-b265393ab586")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/c285ff59-4073-4485-840d-db1aec3ba715")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -10173,6 +10545,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-013"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76ad166d-6fe5-54af-8278-b06148db144d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/74e25654-faf7-4873-afcd-41d75fe354b6")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -10452,6 +10837,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-005"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77500553-e2c4-505d-9ced-f3e86c845f00")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/26a7875e-7b64-43e5-8dfd-16975c804993")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -11282,6 +11679,19 @@
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property "IPN" "D-001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49c777d6-77c1-5d45-b816-38a23d93198e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/cb24435f-0d1f-4bcc-8a10-ea1289ac90e8")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -11457,7 +11867,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11506,6 +11916,18 @@
 			)
 		)
 		(property ki_fp_filters "SW*Omron*B3FS*")
+		(property "IPN" "SW-005"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9b3ba79-1212-55a5-abc9-6fbafb63b483")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/716f6730-535b-4d35-a2f6-c669318ef25b")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -11908,7 +12330,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 184.09 -124.75 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11920,7 +12342,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11934,6 +12356,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c20e374-f865-5f15-b14b-cd59bbb3fb2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/702e5f8a-2a96-466a-9ffc-c20888b5987b")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -12081,7 +12515,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 222.86 -115.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12093,7 +12527,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12107,6 +12541,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae90e46c-ebab-57a0-9991-1c74dd170a3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/03da276b-6fcf-4c12-b2a1-2a41f0cc2240")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -12268,6 +12714,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-015"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfe2a632-4746-5b72-8ff5-cbd1fcd9adea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/539b926e-3ef4-477a-b921-49e2b2b26dfc/93af4dc3-b59a-4079-bf23-ff90fea425f8")
 		(sheetname "/LEDs/")
 		(sheetfile "leds.kicad_sch")
@@ -12723,6 +13181,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fddafd7-69ca-59da-86d4-3869f226f5e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/1a8434ed-822d-4d56-9c5c-5c90831dc839")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -13252,7 +13722,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 213.84 -107.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13264,7 +13734,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13278,6 +13748,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98ef49da-2f1c-5f15-a6fc-28d7bf9cf2f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/4218c0b5-4eae-463c-9787-3273cf1cf530")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -13451,6 +13933,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33c63625-4529-57d2-b774-3e5970422d02")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/e3b01da3-b68a-4679-9df8-5ffc35c241f7")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -13934,6 +14428,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-013"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42a81381-0c3c-5403-832a-62ef19e49ea1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/22fc99c0-9c47-438c-b515-40aede7547b4")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -14119,6 +14626,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59dcbddc-6193-59a4-91d2-34efa2b19083")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/e997081e-3802-4af0-8ee9-1b39b0bab5f9")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -14558,6 +15077,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-005"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cd153d1-6d7d-588a-babd-a4a72516bfc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/3b154c5d-548d-4695-8f38-645e5544cbc6")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -15974,6 +16506,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a021001d-7b65-5963-a54f-7e616c88515e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/be05abba-107a-4af5-816a-ba5dd9d0b96f")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -16147,6 +16691,18 @@
 			)
 		)
 		(property ki_fp_filters "RotaryEncoder*Switch*")
+		(property "IPN" "SW-004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f97b446-3c8b-5c77-9e30-8f0150bbc6dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/bd29f98c-2393-406a-a7f5-1e04e30ba1fe")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -16567,7 +17123,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 315.6 71.38 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16579,7 +17135,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16593,6 +17149,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3820588-bbe2-5e7e-a76d-d0dec762fdd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/e3336546-d60c-4cff-95cb-e7691d6fb62c")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -16748,6 +17316,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "U-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31867baf-def0-5d06-984a-40c06cda03a3")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17239,6 +17819,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96c1aaf2-a2e1-5626-976f-8190c781fa84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/8dc51025-25ea-4762-9f0f-7c939c0176a6")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -17388,7 +17980,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17401,7 +17993,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17415,6 +18007,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b96b883-e02d-581b-8544-ed9a78f168bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/573fed1d-7426-4eb2-bd19-1ea9661e21c6")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -17578,6 +18183,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-005"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7f25950-f10e-532f-b1a8-de152eaebfd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/819900d7-f664-4799-ac97-72f101de3755")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -17739,6 +18357,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-015"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9df575a9-533b-507c-acf1-443e282f1912")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/ae0661ab-839a-47f3-933d-4be69259bd02")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -17906,6 +18536,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "J-010"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3751bf6-ca75-58fb-8a99-b7b77de67492")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19079,6 +19721,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3310f7a8-f5ad-5ad3-a223-51d10094b600")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/0c30d371-3180-4aa9-badf-394e402411da")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -19263,6 +19917,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "U-004"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bed2214-bec9-5eb3-bea3-abd7368550b5")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19740,6 +20407,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-013"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "460f215a-35b6-568f-8cef-9e45eb2f0394")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/4c10f650-fa74-473b-8e27-338832733308")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -19916,6 +20596,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-004"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e130d5a3-9dd5-5e29-8f4a-c73ae1d1ca99")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/83eb4771-3c6e-4eff-827d-afea9db99341")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -20070,6 +20763,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "Q-001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "113063fb-603f-5480-ac30-4f669d694358")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20471,6 +21176,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-014"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "293f9a8b-1140-5f04-ad24-bc205c8e39b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/dcbc5a3e-6afb-4711-88d6-81526586fa3f")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -20647,6 +21364,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-004"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9707b614-3838-5909-9e38-ffc31fbb543a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/da9cd1e6-c9fd-493c-852d-828c2734db2e")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -20844,6 +21574,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c49d36e-e2e5-5b30-a892-e2580c2c5f97")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/51e486ac-a02e-4c0a-815a-ad7bf3284a86")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -20991,7 +21733,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21003,7 +21745,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21017,6 +21759,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60e6295c-1bff-54df-8869-e99fa349d522")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/35dc1018-a294-49b5-a3eb-26baf43d4747")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -21406,7 +22160,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 329.66 61.46 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21418,7 +22172,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21432,6 +22186,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "150016dd-c419-524d-a066-fd20ff182f42")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/5ff9f5d0-a94c-421f-9252-ba83d5caa8ab")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -21605,6 +22371,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d59fccb-b991-5c85-b15a-d90850836626")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/81af83f0-ec6c-48b4-9f66-c645c3893aae")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -22072,7 +22850,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 188.2 -140.14 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22084,7 +22862,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22098,6 +22876,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e165cfd-05e6-5c90-8e1b-7313f8a9ab76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/f9986029-a6e8-4747-98c0-273dd07a9eeb")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -22248,6 +23038,32 @@
 			)
 		)
 		(property ki_fp_filters "USB*")
+		(property "IPN" "J-003"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45abc865-7431-5ed4-953b-a7c47b7527bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "https://www.mouser.com/ProductDetail/Amphenol-FCI/10103594-0001LF"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1d070cf-54cf-5aaa-bc97-998f3f38ccfa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/eaba7cb2-60ea-4a3e-aadb-92fd5689b007")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -22697,7 +23513,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 211.86 -105.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22709,7 +23525,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22723,6 +23539,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eed08ce3-085f-568a-b627-f87509789225")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/9c1b775a-7f69-45b6-9346-c8654e4fb739")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -22872,7 +23700,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22885,7 +23713,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22899,6 +23727,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4338810b-a294-503a-aab7-4c8e292fed6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/394c80a4-923a-49db-bb32-a386d4bd3ffa")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -23310,7 +24151,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23359,6 +24200,18 @@
 			)
 		)
 		(property ki_fp_filters "SW*Omron*B3FS*")
+		(property "IPN" "SW-005"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdad5bc3-a30d-5593-9328-e4fcd8f11908")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/4e9fb43c-2c15-4cce-939a-cdea65d79332")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -23655,7 +24508,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/USB2514B-I-M2/5639468"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/microchip-technology/USB2514BT-I-M2/5638486"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23669,6 +24522,19 @@
 			)
 		)
 		(property ki_fp_filters "QFN*6x6mm*P0.5mm*")
+		(property "IPN" "U-007"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7f827b5-2fba-532e-9a4e-5cd90fa574d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/bcd511a5-fb89-4689-ac8e-faa69f24e79a")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -24513,6 +25379,19 @@
 			)
 		)
 		(property ki_fp_filters "SO*6L*10x3.84mm*P1.27mm*")
+		(property "IPN" "U-019"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5be2b084-aea3-5ad7-b825-de3ed56df122")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/c6a3d7c5-f42e-4df9-9164-2ff6c0432b69")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -24792,6 +25671,19 @@
 			)
 		)
 		(property ki_fp_filters "MSOP*3x3mm*P0.5mm*")
+		(property "IPN" "U-006"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04de2959-c5f0-50e9-8a66-ec899e614b69")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/300bfe0d-ff36-4361-9473-444c67dd2cab")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -25197,6 +26089,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "467616a8-1d23-543e-a52d-649e73a6e678")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/56d1c6ab-18cf-4dc2-8c30-eab8cb4b184c")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -25358,6 +26262,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-014"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40a2c6cb-5f8d-58e8-8146-75466b28e69d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/d9207788-0949-4cfb-b9a1-3cc22176409c")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -26095,6 +27011,19 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-007"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b18c2268-f384-5313-889c-f413a7a9d3be")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/33912eb3-e53d-4187-a665-ef3d07706654")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -26250,6 +27179,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "U-005"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "328e54b2-9249-5cce-8df8-8ae116cfa9dd")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27258,6 +28199,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82beb0c7-205a-5673-aa40-610fba052284")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/8e702f25-9349-4ef2-875f-1200a829a730")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -27432,6 +28386,18 @@
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property "IPN" "D-002"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "068beb8b-7164-5257-8281-1e4efd16f28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/4f7b5c05-f2f9-474a-951a-e7b5232cacbf")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -27632,7 +28598,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27645,7 +28611,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27659,6 +28625,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe072bb5-8daf-5b63-9b9f-d0ad499d005c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/40f65923-1ffd-470e-8f47-d6efe87bbfcf")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -27806,7 +28785,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 271.02 104.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27818,7 +28797,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27832,6 +28811,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ccf9550-5c89-5df1-a224-a75616aa75a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/f59ac3d5-4f8e-4c72-a32b-8b48391ee34b")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -27979,7 +28970,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27991,7 +28982,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28005,6 +28996,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bee72d26-30fd-5143-ac60-806312f77ca5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/bb59ae2c-f3ea-4a8f-9675-1edd0743e060")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -28166,6 +29169,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-012"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f3c223f-70da-5ee2-b42c-ead6276c84f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/0eb05ec5-8fcb-434f-8b2f-1d2595d954ef")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -28340,6 +29355,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-007"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e2084c8-ba44-5ca3-a61e-0429681418de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/6433db8d-44a4-4dcb-b698-dd85bb11ce46")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -28537,6 +29564,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85f516a4-d3ae-51e5-8649-7fa0a4f9f25a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/819205cc-78d9-4155-845f-d654bc6f95ae")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -28710,6 +29749,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8c86f13-122f-579d-958e-5d9ae40af8e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/76bb0224-9809-453f-abd9-b0e1b5d93eaf")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -28871,6 +29922,18 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "L-002"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59a958f3-c283-5322-adb8-9627cb6af0c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/7bda87b1-83a2-4e58-8c39-fd6637cea02b")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -29033,6 +30096,18 @@
 			)
 		)
 		(property ki_fp_filters "D*DO?35*")
+		(property "IPN" "D-009"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78d031d5-0fa2-5889-9e11-932a8f0da060")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/6563c559-d28a-489e-a1cc-06d098bee909")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -29323,6 +30398,32 @@
 			)
 		)
 		(property ki_fp_filters "USB*")
+		(property "IPN" "J-012"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "879a1d7d-0ab8-5a69-b374-5cc6333641ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/molex/0676433910/3598521"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aae22b28-64d9-547b-a820-137b8c60a659")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/3e56d942-6828-4296-924e-42606ecbe9fa")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -29869,6 +30970,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d44e7a88-b878-589a-8eda-56daca6a8a1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/88a5d57d-8018-4e09-a9ab-1008ef67e9f4")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -30030,6 +31143,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-014"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fdc9781-3d8d-5ffb-b1c7-39d9aa161206")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/973889a2-4d55-4631-9dc0-dc6800006f38")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -30191,6 +31316,18 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "L-002"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2193c0d8-9b7a-5ae4-a3b9-407c2b8466d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/141b6fdf-01fe-4402-aeff-782f8accadf9")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -30368,6 +31505,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-002"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6096e408-d18e-5201-927a-bffbfdbce55d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/48ff8304-f2d0-4177-955d-58809003b3d2")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -30529,6 +31678,18 @@
 			)
 		)
 		(property ki_fp_filters "*polyfuse* *PTC*")
+		(property "IPN" "F-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bb51c81-0bfc-5c95-8fea-9eddbcf68b50")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/7fc062c8-6441-4bfc-b7a5-c2f88fb6cc13")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -30696,6 +31857,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "J-010"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec183a08-669d-5c5e-a513-bdc4ab2cbb46")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31794,6 +32967,19 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "IPN" "J-013"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcc93b8b-d7c1-5c20-a75e-fe37b7a355e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/539b926e-3ef4-477a-b921-49e2b2b26dfc/79bfc858-1bd6-4981-9684-0cc9fcba5eea")
 		(sheetname "/LEDs/")
 		(sheetfile "leds.kicad_sch")
@@ -32202,7 +33388,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32251,6 +33437,18 @@
 			)
 		)
 		(property ki_fp_filters "SW*Omron*B3FS*")
+		(property "IPN" "SW-005"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "266fbae4-f6b8-521e-a9b4-09993ad0baab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/8a66db3c-d7b7-4caa-8ae7-0515d08d00f7")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -32558,6 +33756,18 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*5.23x5.23mm*P1.27mm*")
+		(property "IPN" "U-020"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f23497c-f1f8-557c-b32f-5bbefbd9afb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/9fe72f52-ae74-40ec-9e5c-c5a5ef7a0380")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -32960,6 +34170,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a77a5f43-d557-59b6-9b42-89e191a9714a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/ac21f32a-25a1-4d49-ba3b-616f62b28f44")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -33192,7 +34415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33241,6 +34464,18 @@
 			)
 		)
 		(property ki_fp_filters "SW*Omron*B3FS*")
+		(property "IPN" "SW-005"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bc354ab-4213-5c3c-8c6c-ac2399370b41")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/95ba0cce-bc42-409b-8e0b-3e41042db0ef")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -33535,7 +34770,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 315.58 75.34 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33547,7 +34782,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33561,6 +34796,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a04f2395-de33-533c-8b45-9f88e4736f2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/3e0feac9-b188-4be1-8724-c8f4ee3568e2")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -33814,7 +35061,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 315.64 67.46 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33826,7 +35073,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33840,6 +35087,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7acf4316-1f5c-545b-b719-fd28963d0c0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/d8aa24da-d51c-4709-90ae-baa67ba224a8")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -33964,7 +35223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34013,6 +35272,18 @@
 			)
 		)
 		(property ki_fp_filters "SW*Omron*B3FS*")
+		(property "IPN" "SW-005"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9610315-9e88-5932-bef0-630e876d0c20")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/327fb511-7a13-4a6c-9e20-4a221c1a9432")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -34307,7 +35578,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34319,7 +35590,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34333,6 +35604,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0700e0db-4c10-5333-a178-711c8c3941de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/c2bf1357-2f5d-45af-85ff-08a7962e35be")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -34506,6 +35789,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-005"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "712ed94e-2747-5f2c-a6f9-52e95e604a98")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/6f7de14e-6837-4623-ba70-c7d48f23d032")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -34703,6 +35998,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac89cad8-8f39-59b6-b9df-d1e611d5659c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/0a178af0-1690-4330-a118-f02dfa9d93ea")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -34876,6 +36183,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e68b9e67-ed76-5dc3-8bd2-e07bb262201e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/8766ab91-2fbb-4d6e-bc16-d2b11d5556bf")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -35156,6 +36475,18 @@
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property "IPN" "D-001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "821d77ba-0518-5ecb-961c-55bd88716fa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/a18a4738-d9f4-4a17-b9cd-ab479bed626f")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
@@ -35380,6 +36711,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-010"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a8b2cc2-4d7e-53c1-b2f3-22213c6fd523")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/995839c2-377f-4b05-a2f0-24dd07099ee9")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -35541,6 +36884,18 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "L-002"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed45d5c5-1491-5e32-b01f-93402d60e2ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/db1c8a8c-9ea3-45d7-8c23-17c95511e6bb")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -35706,6 +37061,19 @@
 			)
 		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*")
+		(property "IPN" "U-015"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61b1aed0-ecd4-5207-9bcc-12c47338a6d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/d126f885-e437-42fd-8cb1-f1689dfaf21c")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -36194,6 +37562,18 @@
 			)
 		)
 		(property ki_fp_filters "ABM8-272-T3_ABR")
+		(property "IPN" "Y-004"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f820822-5576-5e94-af3d-9fc083297462")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/63285645-e961-474e-9751-faad9b77493e")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -36494,6 +37874,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-015"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eadabf78-6737-565e-b035-83f5d0fd92e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/8fe6ed2f-2bca-4fb2-a3a6-e11fb9f4ee1f")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -36655,6 +38048,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-014"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "def5613b-ce83-5dcb-a82e-f81e1f90b3fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/3ef0a4f8-16a8-45ac-9c4e-cbee60ee9940")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -36813,6 +38218,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "U-023"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d3dcc06-6d62-5b92-bdd7-b0af16956bf6")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37237,6 +38655,19 @@
 			)
 		)
 		(property ki_fp_filters "D*SMA*")
+		(property "IPN" "D-010"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d75b28a4-ff7d-5ba2-b3db-cb84fd1a8ab4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/7afe3154-9731-480c-bc74-665d98c2d26b")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -37540,6 +38971,18 @@
 			)
 		)
 		(property ki_fp_filters "RotaryEncoder*Switch*")
+		(property "IPN" "SW-004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25e3438e-9f9b-5d2b-859c-6cb7723f06c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/bb5b798c-1834-4420-a1b7-233d6852de33")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -38045,7 +39488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38094,6 +39537,18 @@
 			)
 		)
 		(property ki_fp_filters "SW*Omron*B3FS*")
+		(property "IPN" "SW-005"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4890b96-df43-552b-970c-2abf6ef6bdfc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/44ede4b1-5ce6-41be-a910-4e3a731e938a")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -38399,6 +39854,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "U-023"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04e87d4a-9fdf-51df-b43e-9232174f1fd3")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38844,6 +40312,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bc3804a-0c35-5f96-acb7-8e98c0223c5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/673932b7-9533-4a74-a350-9d78655a1194")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -39017,6 +40497,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-002"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f7c44cf-3002-5620-86c3-17af6969e710")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/93b9e474-a83b-485f-a00f-fea05d00d79f")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -39190,6 +40682,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-005"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34286ff1-fe57-5b10-92e3-86b4413d87eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/acb4429c-b314-4a66-b8cb-a571e73dcf64")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -40546,6 +42050,18 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "L-001"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43145779-09b5-5f17-8852-a00ed592eb67")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0d7c87b0-1309-475f-a9d7-edcf3dee5e4e/2798db92-52a2-404f-8d27-5633b52c17c8")
 		(sheetname "/Power Supply/")
 		(sheetfile "psu.kicad_sch")
@@ -40807,6 +42323,19 @@
 			)
 		)
 		(property ki_fp_filters "SOT?23*")
+		(property "IPN" "U-021"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24dc8c99-9769-547b-aa0c-2b543dd9a5cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/8ea7278d-7a89-41b6-82d8-bb1284a6ecea")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -41227,6 +42756,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-015"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9245d11-157a-5f8a-86f5-0b5fc04ac236")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/12f9503e-1391-4208-873e-8f1b89a52ce0")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -41400,6 +42942,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-010"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc5003d9-6b02-5ecd-8d33-eb2888e71f05")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/6d5193e8-0cdf-4880-b520-d1814accf1ce")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -41602,6 +43156,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cffc5a8e-0af7-5c33-92d3-de5d89c83f8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/e6164abb-74cb-4ed8-b793-58b88eb46a0e")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -41762,6 +43329,18 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "IPN" "J-014"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52d7320e-7007-52d3-b877-d2929801c71b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/6f5d31d9-39a7-48e3-aca4-2e69e44523cf")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -42257,6 +43836,18 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "L-002"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7e0408a-3b68-55e5-9ba2-5e411174052c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/f2bab053-51d7-4c87-8986-196f61f27035")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -42432,6 +44023,18 @@
 			)
 		)
 		(property ki_fp_filters "Jack*")
+		(property "IPN" "J-015"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aa39de9-aaef-5024-8c8d-53eeb23277b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/4a27659c-364b-4484-98fa-a9d42873fc6f")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -42918,7 +44521,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21X106KAYNNNE/5961182"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42931,7 +44534,7 @@
 				)
 			)
 		)
-		(property "Notes" "10% 25V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Notes" "10% 25V Ceramic Capacitor X5R 0805 (2012 Metric)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42945,6 +44548,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-003"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cba0c17c-702d-59c2-bacb-22fbff6de78d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e8ab7a61-8d57-4690-876b-f6a417060d03/aef842a7-bade-4a8f-b4e5-e2fe9c0be2e1")
 		(sheetname "/Connectivity/")
 		(sheetfile "connect.kicad_sch")
@@ -43122,6 +44738,18 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bf639dc-7db1-5dbf-8780-7e2d81fb41c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/ade341ee-109f-4bf5-a76c-582a50fc32f3")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -43269,6 +44897,18 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4e882c0-d3e8-5272-86d0-5ecbf1c00655")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/3d147519-6fb5-4812-b1ab-8fc292238a6b")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -43416,6 +45056,18 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c16bf1a-0409-5f23-a3c7-d44657e2169d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/ff81d90c-29a8-4500-bda1-67000507dcb2")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -43563,6 +45215,18 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70df08d8-f5d9-5667-90b0-3a0941488020")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/d091f5bb-5aef-4d63-b582-62ea1e4a7005")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -43710,6 +45374,18 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92877b39-bba6-5de8-996b-f5b372fa2be5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/0e62d24a-c192-46c4-92eb-1793a8c7b1c3")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -44317,6 +45993,18 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
+		(property "IPN" "H-001"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3f92e84-c26a-5eeb-a967-8a322af95726")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d36964e5-9373-47ae-95a7-088f8df77199/9a1d4f35-57fa-4bc1-b818-bd38fb99c125")
 		(sheetname "/MIDI/")
 		(sheetfile "pico.kicad_sch")
@@ -44436,7 +46124,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/w%C3%BCrth-elektronik/61304021121/4846886"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -44451,6 +46139,30 @@
 			)
 		)
 		(property ki_fp_filters "PinHeader*2x20*P2.54mm*Vertical* PinSocket*2x20*P2.54mm*Vertical*")
+		(property "IPN" "J-020"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0fbe272-a532-5a68-8962-2f1e3693e604")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Notes" "2x20 pin header, plus 2x J-019 (2x3 pin header) for audio. Soldered to both boards, no sockets"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12be95d1-551e-5c0d-be8f-21248a8f97ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/8e935323-ac75-4d1b-bd3e-ce98e35f2d91")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")

@@ -11005,6 +11005,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-017"
+			(at 276.86 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "R"
 			(uuid "7800a897-fb44-46d9-8fd8-b0c3e54aac55")
 		)
@@ -11210,6 +11221,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 167.64 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 167.64 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -11512,6 +11534,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 217.17 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3f0fe2a4-11b9-4a96-bda0-98739adc063f")
 		)
@@ -11622,6 +11655,17 @@
 				)
 			)
 		)
+		(property "IPN" "H-001"
+			(at 120.65 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pedalboard-hw"
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/d36964e5-9373-47ae-95a7-088f8df77199"
@@ -11696,6 +11740,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-012"
 			(at 121.92 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11871,6 +11926,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+			(at 48.26 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "L-002"
 			(at 48.26 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12420,7 +12486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 102.87 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12454,6 +12520,17 @@
 			)
 		)
 		(property "Notes" "A"
+			(at 102.87 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-005"
 			(at 102.87 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -12645,6 +12722,17 @@
 				)
 			)
 		)
+		(property "IPN" "H-001"
+			(at 120.65 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pedalboard-hw"
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/d36964e5-9373-47ae-95a7-088f8df77199"
@@ -12722,6 +12810,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+			(at 262.89 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-014"
 			(at 262.89 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12944,7 +13043,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 132.08 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12978,6 +13077,17 @@
 			)
 		)
 		(property "Notes" "B"
+			(at 132.08 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-005"
 			(at 132.08 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -13197,6 +13307,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-002"
+			(at 90.17 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8213397a-984f-4664-887a-3185c60bb7f0")
 		)
@@ -13306,6 +13427,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-015"
+			(at 54.61 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "R"
 			(uuid "0c39ea32-2d21-429b-a6d5-830c4ca98f36")
 		)
@@ -13372,7 +13504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 102.87 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13406,6 +13538,17 @@
 			)
 		)
 		(property "Notes" "D"
+			(at 102.87 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-005"
 			(at 102.87 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -13541,6 +13684,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 267.97 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b47e8bd0-69ce-4860-ad00-15c64dbac4e3")
 		)
@@ -13662,6 +13816,17 @@
 			)
 		)
 		(property "Notes" "10% 16V Ceramic Capacitor X7R"
+			(at 39.37 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 39.37 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -13915,6 +14080,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586"
+			(at 17.78 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-017"
 			(at 17.78 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -14197,6 +14373,17 @@
 				)
 			)
 		)
+		(property "IPN" "Y-004"
+			(at 104.14 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "8fa17d7a-fdf8-46b7-a6d9-458809094a6a")
 		)
@@ -14368,6 +14555,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/micro-commercial-co/SM4007PL-TP/1793250"
+			(at 54.61 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-009"
 			(at 54.61 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14570,6 +14768,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 237.49 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 237.49 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -14849,6 +15058,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-010"
+			(at 167.64 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d67750f1-0e81-4c5f-9551-cfb566713719")
 		)
@@ -14980,6 +15200,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 156.21 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ffbf78a1-69d0-4dee-8ef2-ae5d31676f19")
 		)
@@ -15068,6 +15299,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833"
+			(at 102.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-014"
 			(at 102.87 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -15174,6 +15416,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-012"
+			(at 121.92 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "63257028-678e-4ccb-9ad4-9a281454103b")
 		)
@@ -15237,7 +15490,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 132.08 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -15271,6 +15524,17 @@
 			)
 		)
 		(property "Notes" "E"
+			(at 132.08 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-005"
 			(at 132.08 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -15459,6 +15723,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-001"
+			(at 45.72 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5a4dc359-f3c2-4af2-a3e7-d6a5518c2adc")
 		)
@@ -15539,6 +15814,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+			(at 27.94 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "L-002"
 			(at 27.94 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -15749,6 +16035,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-005"
+			(at 247.65 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "769ba0c8-8805-4663-93be-a9bb33315e3d")
 		)
@@ -15864,6 +16161,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 227.33 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 227.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -16039,6 +16347,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/cui-devices/SJ1-3525NG/738690"
+			(at 57.15 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-015"
 			(at 57.15 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -16266,6 +16585,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 247.65 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4999f8a5-b36b-47a7-b742-ee16fc1077bb")
 		)
@@ -16408,7 +16738,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 158.75 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16442,6 +16772,17 @@
 			)
 		)
 		(property "Notes" "C"
+			(at 158.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-005"
 			(at 158.75 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16567,6 +16908,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 257.81 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 257.81 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -16839,6 +17191,17 @@
 				)
 			)
 		)
+		(property "IPN" "U-021"
+			(at 120.65 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "0f7458e2-dcae-488e-8d25-f7097f65c363")
 		)
@@ -17029,6 +17392,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-002"
+			(at 90.17 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "acb0c55a-db0f-41d5-9885-ef5996b6baf3")
 		)
@@ -17093,7 +17467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430172043816.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430162043826.pdf"
 			(at 158.75 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -17127,6 +17501,17 @@
 			)
 		)
 		(property "Notes" "F"
+			(at 158.75 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-005"
 			(at 158.75 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -17313,6 +17698,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-014"
+			(at 262.89 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b5d0a9d7-05a1-4313-9c81-1090de64cb09")
 		)
@@ -17406,6 +17802,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 222.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-010"
 			(at 222.25 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -17516,6 +17923,17 @@
 			)
 		)
 		(property "Notes" "MIDI In"
+			(at 148.59 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "H-001"
 			(at 148.59 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -17645,6 +18063,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 127 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "95132035-2016-424b-96a2-9f5cd6fab2ef")
 		)
@@ -17731,6 +18160,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944"
+			(at 120.65 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "U-020"
 			(at 120.65 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18012,6 +18452,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-016"
+			(at 243.84 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0240ef28-0176-4ebf-aa63-10f3e909597d")
 		)
@@ -18122,6 +18573,17 @@
 				)
 			)
 		)
+		(property "IPN" "H-001"
+			(at 97.79 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pedalboard-hw"
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/d36964e5-9373-47ae-95a7-088f8df77199"
@@ -18197,6 +18659,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238"
+			(at 40.64 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-015"
 			(at 40.64 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -18365,6 +18838,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/raspberry-pi/SC0914-13/14306010"
+			(at 196.85 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "U-005"
 			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -18647,6 +19131,17 @@
 				)
 			)
 		)
+		(property "IPN" "SW-004"
+			(at 43.18 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A"
 			(uuid "7016bf72-9a3a-42ba-b8e7-8ac8ec4485c5")
 		)
@@ -18830,6 +19325,17 @@
 			)
 		)
 		(property "Notes" "VOL"
+			(at 43.18 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "SW-004"
 			(at 43.18 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -19127,6 +19633,17 @@
 				)
 			)
 		)
+		(property "IPN" "U-019"
+			(at 68.58 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bceecbe-96ef-4691-bf91-b9d8f4888f23")
 		)
@@ -19219,6 +19736,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+			(at 95.25 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-014"
 			(at 95.25 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19410,6 +19938,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 266.7 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-001"
+			(at 266.7 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19700,6 +20239,17 @@
 				)
 			)
 		)
+		(property "IPN" "H-001"
+			(at 148.59 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pedalboard-hw"
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/d36964e5-9373-47ae-95a7-088f8df77199"
@@ -19777,6 +20327,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+			(at 39.37 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "L-002"
 			(at 39.37 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -19944,6 +20505,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+			(at 137.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-014"
 			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20147,6 +20719,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-017"
+			(at 275.59 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "R"
 			(uuid "a36c98ce-20c2-4d8a-80fb-1daf21e5b844")
 		)
@@ -20274,6 +20857,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 101.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 101.6 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -20457,6 +21051,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-016"
+			(at 243.84 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bb1a8bf8-d751-4d58-8de2-16258916028c")
 		)
@@ -20545,6 +21150,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/murata-electronics/BLM18KG121TN1D/1982762"
+			(at 17.78 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "L-002"
 			(at 17.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -20915,6 +21531,17 @@
 			)
 		)
 		(property "Notes" "MIDI In"
+			(at 97.79 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "H-001"
 			(at 97.79 170.18 0)
 			(hide yes)
 			(show_name no)

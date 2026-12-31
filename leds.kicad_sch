@@ -1186,6 +1186,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-015"
+			(at 139.7 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b30a1216-d39c-4865-aa95-58e89fd0bb3c")
 		)
@@ -1277,6 +1288,17 @@
 			)
 		)
 		(property "Notes" ""
+			(at 201.93 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-013"
 			(at 201.93 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -1459,6 +1481,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-015"
+			(at 66.04 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0d4e7568-6a5a-445d-8e5e-e468f4e8fa38")
 		)
@@ -1541,6 +1574,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/SN74LV1T32DCKR/4515211"
+			(at 100.33 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "U-023"
 			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)

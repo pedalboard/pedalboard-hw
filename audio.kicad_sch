@@ -8858,6 +8858,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-017"
+			(at 69.85 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "R"
 			(uuid "6d1ce8e3-7d98-4bb2-8a9e-9bb648e7e1ee")
 		)
@@ -9127,6 +9138,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-002"
+			(at 276.86 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1734d34a-db7c-481c-9410-15b61e00c108")
 		)
@@ -9297,6 +9319,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/hirose-electric-co-ltd/DF40C-100DS-0-4V-51/1969476"
+			(at 73.66 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-010"
 			(at 73.66 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9768,6 +9801,17 @@
 				)
 			)
 		)
+		(property "IPN" "U-023"
+			(at 255.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "26081231-fdac-47aa-952f-77c27e47a091")
 		)
@@ -9871,6 +9915,17 @@
 			)
 		)
 		(property "Notes" "Resistor 2.2K 1% 63mW"
+			(at 276.86 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-005"
 			(at 276.86 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10064,6 +10119,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-017"
+			(at 69.85 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "R"
 			(uuid "73ba5124-9a68-45d3-a713-de49072f4578")
 		)
@@ -10234,7 +10300,29 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/w%C3%BCrth-elektronik/61304021121/4846886"
+			(at 184.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-020"
+			(at 184.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "2x20 pin header, plus 2x J-019 (2x3 pin header) for audio. Soldered to both boards, no sockets"
 			(at 184.15 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10565,6 +10653,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 252.73 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-001"
+			(at 252.73 26.67 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10913,6 +11012,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-017"
+			(at 275.59 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "R"
 			(uuid "2d6bf7a8-dd4d-4052-8b9b-1e9da4fdfde3")
 		)
@@ -11018,6 +11128,17 @@
 			)
 		)
 		(property "Notes" "Audio OUT Right"
+			(at 275.59 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-017"
 			(at 275.59 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11198,6 +11319,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RNCP0805FTD1K00/2240229"
+			(at 260.35 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-014"
 			(at 260.35 26.67 0)
 			(hide yes)
 			(show_name no)
