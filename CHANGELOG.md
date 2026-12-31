@@ -3,7 +3,6 @@
 ## TODO
 
 - 2nd USB out
-- Input protection
 - Bypass USB for MIDI-only controller
 - SMD Debug connectors (angled)
 - Consistent clearance around mounting holes
@@ -16,6 +15,8 @@
 - U1, U7: SN74LV1T32 instead of 74AHCT1G32, because U7 is supplied with 3.3 V and U1 with 5 V
 - Corrected labels to match the linked parts: F1 (1.5 A), 10 µF capacitors (25 V), U5 (AZ1117IH-3.3), D2 and D6 (green)
 - Input voltage is 9 V to 18 V, because the fuse is rated for 24 V and the capacitors for 25 V
+- D3 (SMAJ18CA) protects the power input against voltage spikes
+- Input voltage range printed next to the power input
 
 ## 4.0.0 - Pedalboard Display and USB - 2024.10.16
 
