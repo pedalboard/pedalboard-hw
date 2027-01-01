@@ -39,7 +39,7 @@ Item,Qty,References,Value,Footprint,Mounting,IPN,Datasheet,Notes
 38,1,R14,20K,R_0805_2012Metric,SMD,R-006,,
 39,5,R25 R26 R27 R28 R29,36K,R_0805_2012Metric,SMD,R-013,,
 40,2,SW1 SW2,24P/R 24mm,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,THT,SW-004,https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf,VOL GAIN
-41,1,SW11,Micro Button,SW_SPST_B3U-1000P,SMD,SW-002,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,rpiboot
+41,3,SW3 SW4 SW11,Micro Button,SW_SPST_B3U-1000P,SMD,SW-002,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,Boot Reset rpiboot
 42,6,SW5 SW6 SW7 SW8 SW9 SW10,Tactile Button,SW_PUSH-12mm_Wuerth,SMD,SW-005,https://www.we-online.com/components/products/datasheet/430162043826.pdf,D E F A B C
 43,1,U10,AP2553W6,SOT-23-6,SMD,U-004,https://www.diodes.com/assets/Datasheets/AP255x.pdf,
 44,1,U6,AP64501SP-13,SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias,SMD,U-001,https://www.diodes.com/assets/Datasheets/AP64501.pdf,

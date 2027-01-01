@@ -142,7 +142,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "171a61f9")
+	(property "GIT_HASH" "86715a80")
 	(property "REVISION" "dev")
 	(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm"
 		(layer "F.Cu")
@@ -6982,7 +6982,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.65 -1.4)
@@ -13541,7 +13541,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.65 -1.4)

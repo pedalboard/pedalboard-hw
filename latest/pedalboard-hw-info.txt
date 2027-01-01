@@ -1,7 +1,7 @@
 KiBot installation checker
 
 Core:
-Linux:  7.0.0.1024 (Linux 887922443a36 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
+Linux:  7.0.0.1024 (Linux fb79da2b1a13 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
   /usr/bin/uname
 OS:     Ubuntu 26.04.1 LTS
 Arch:   x86_64
@@ -21,11 +21,11 @@ CPU
   Sockets:        1
   Physical cores: 2
   Logical CPUs:   4
-  Current freq:   3.24 GHz
+  Current freq:   3.04 GHz
   Max freq:       unknown
 Memory
   RAM total:      15.6 GiB
-  RAM available:  14.0 GiB
+  RAM available:  13.9 GiB
   Swap total:     3.0 GiB
   Swap free:      3.0 GiB
 Disk

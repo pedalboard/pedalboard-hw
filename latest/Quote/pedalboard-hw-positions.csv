@@ -150,6 +150,8 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "R35","5K1","R_0805_2012Metric",31.8000,-59.4000,180.0000,top
 "SW1","24P/R 24mm","RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles",60.2500,-31.5000,0.0000,top
 "SW2","24P/R 24mm","RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles",135.2500,-31.5000,0.0000,top
+"SW3","Micro Button","SW_SPST_B3U-1000P",91.5100,-53.6500,90.0000,top
+"SW4","Micro Button","SW_SPST_B3U-1000P",124.0100,-44.8600,90.0000,top
 "SW5","Tactile Button","SW_PUSH-12mm_Wuerth",30.0000,-67.0000,0.0000,top
 "SW6","Tactile Button","SW_PUSH-12mm_Wuerth",105.0000,-67.0000,0.0000,top
 "SW7","Tactile Button","SW_PUSH-12mm_Wuerth",180.0000,-67.0000,0.0000,top

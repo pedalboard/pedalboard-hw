@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-01T13:57:43")
+		(date "2027-01-01T14:22:08")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "171a61f9")
+			(name "GIT_HASH") "86715a80")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 171a61f9")
+					(value "Git commit hash: 86715a80")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 171a61f9")
+					(value "Git commit hash: 86715a80")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 171a61f9")
+					(value "Git commit hash: 86715a80")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 171a61f9")
+					(value "Git commit hash: 86715a80")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 171a61f9")
+					(value "Git commit hash: 86715a80")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 171a61f9")
+					(value "Git commit hash: 86715a80")
 				)
 				(comment
 					(number "4")
@@ -4942,9 +4942,6 @@
 				(value "pico.kicad_sch")
 			)
 			(property
-				(name "dnp")
-			)
-			(property
 				(name "ki_keywords")
 				(value "switch normally-open pushbutton push-button")
 			)
@@ -5009,9 +5006,6 @@
 			(property
 				(name "Sheetfile")
 				(value "pico.kicad_sch")
-			)
-			(property
-				(name "dnp")
 			)
 			(property
 				(name "ki_keywords")
