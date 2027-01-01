@@ -3503,7 +3503,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "27R"
 			(at 57.15 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,7 +3547,7 @@
 				)
 			)
 		)
-		(property "IPN" "R-015"
+		(property "IPN" "R-016"
 			(at 58.42 132.08 0)
 			(hide yes)
 			(show_name no)

@@ -22605,7 +22605,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "27R"
 			(at 0 1.65 180)
 			(layer "F.Fab")
 			(uuid "42587294-fcb4-4f35-966b-4c44cbcf64dc")
@@ -22650,7 +22650,7 @@
 				)
 			)
 		)
-		(property "IPN" "R-015"
+		(property "IPN" "R-016"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -43772,7 +43772,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "27R"
 			(at 0 1.65 180)
 			(layer "F.Fab")
 			(uuid "84501b75-0e4f-4a2d-964b-0c1b3ee058fb")
@@ -43817,7 +43817,7 @@
 				)
 			)
 		)
-		(property "IPN" "R-015"
+		(property "IPN" "R-016"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
