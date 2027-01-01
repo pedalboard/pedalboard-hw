@@ -42,7 +42,7 @@ U-004,1,U10,AP2553W6,Diodes Incorporated,AP2553W6-7,IC PWR SWITCH P-CHAN 1:1 SOT
 U-005,1,U3,RP2040,Raspberry Pi,SC0914(13),IC MCU 32BIT EXT MEM 56QFN RP2040,DigiKey,https://www.digikey.ch/en/products/detail/raspberry-pi/SC0914-13/14306010
 U-006,1,U8,FSUSB42MUX,onsemi,FSUSB42MUX,IC USB SWITCH DPDT 10MSOP,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/FSUSB42MUX/2036916
 U-007,1,U9,USB2514B_Bi,Microchip Technology,USB2514BT-I/M2,IC HUB CTLR 4PORT USB 2.0 HS 36S,DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/USB2514BT-I-M2/5638486
-U-011,2,D4 D5,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,12VC Clamp 6A Ipp ESD DIODE SOT-23-6,DigiKey,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
+U-011,3,D4 D5 D8,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,12VC Clamp 6A Ipp ESD DIODE SOT-23-6,DigiKey,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
 U-015,1,U11,TPD4EUSB30,Texas Instruments,TPD4EUSB30DQAR,TVS DIODE 5.5VWM 8VC 10USON,DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665
 U-019,1,U2,TLP2761,Toshiba Semiconductor and Storage,"TLP2761(TP,E)",HIGH SPEED LOGIC OUTPUT OPTOCOUP,DigiKey,https://www.digikey.ch/en/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713
 U-020,1,U4,W25Q128JVS,Winbond Electronics,W25Q128JVSIQ TR,IC FLASH 128MBIT SPI/QUAD 8SOIC,DigiKey,https://www.digikey.ch/en/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944
