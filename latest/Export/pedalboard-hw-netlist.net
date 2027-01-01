@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-01T05:03:36")
+		(date "2027-01-01T13:57:43")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "12d715ad")
+			(name "GIT_HASH") "171a61f9")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12d715ad")
+					(value "Git commit hash: 171a61f9")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12d715ad")
+					(value "Git commit hash: 171a61f9")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12d715ad")
+					(value "Git commit hash: 171a61f9")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12d715ad")
+					(value "Git commit hash: 171a61f9")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12d715ad")
+					(value "Git commit hash: 171a61f9")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12d715ad")
+					(value "Git commit hash: 171a61f9")
 				)
 				(comment
 					(number "4")
@@ -7659,6 +7659,72 @@
 				(tstamps "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/")
 			)
 			(tstamps "6f7de14e-6837-4623-ba70-c7d48f23d032")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW11")
+			(value "Micro Button")
+			(footprint "Button_Switch_SMD:SW_SPST_B3U-1000P")
+			(datasheet "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf")
+			(fields
+				(field
+					(name "Notes") "rpiboot")
+				(field
+					(name "IPN") "SW-002")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_SPST_B3U-1000P")
+				(field
+					(name "Datasheet") "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Omron_B3FS")
+				(description "Omron B3FS 6x6mm single pole normally-open tactile switch")
+			)
+			(property
+				(name "Notes")
+				(value "rpiboot")
+			)
+			(property
+				(name "IPN")
+				(value "SW-002")
+			)
+			(property
+				(name "Sheetname")
+				(value "Audio")
+			)
+			(property
+				(name "Sheetfile")
+				(value "audio.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SW*Omron*B3FS*")
+			)
+			(sheetpath
+				(names "/Audio/")
+				(tstamps "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/")
+			)
+			(tstamps "f0a46834-e41b-4e1c-9935-99cae3711ee2")
 			(units
 				(unit
 					(name "A")
@@ -19679,6 +19745,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "SW11")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "SW2")
 				(pin "C")
 				(pinfunction "C_C")
@@ -19912,6 +19984,23 @@
 		)
 		(net
 			(code "102")
+			(name "Net-(CM1-nRPIBOOT)")
+			(class "Default")
+			(node
+				(ref "CM1")
+				(pin "93")
+				(pinfunction "nRPIBOOT_93")
+				(pintype "input")
+			)
+			(node
+				(ref "SW11")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "103")
 			(name "Net-(CM2-USB_OTG_ID)")
 			(class "Default")
 			(node
@@ -19938,7 +20027,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "104")
 			(name "Net-(D1-A)")
 			(class "Default")
 			(node
@@ -19961,7 +20050,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "105")
 			(name "Net-(D1-K)")
 			(class "Default")
 			(node
@@ -19983,7 +20072,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "106")
 			(name "Net-(D2-A)")
 			(class "Default")
 			(node
@@ -20005,7 +20094,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "107")
 			(name "Net-(D6-A)")
 			(class "Default")
 			(node
@@ -20021,7 +20110,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "108")
 			(name "Net-(D7-A)")
 			(class "Default")
 			(node
@@ -20037,7 +20126,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "109")
 			(name "Net-(D7-K)")
 			(class "Default")
 			(node
@@ -20054,7 +20143,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "110")
 			(name "Net-(J9-CC1)")
 			(class "Default")
 			(node
@@ -20070,7 +20159,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "111")
 			(name "Net-(J9-CC2)")
 			(class "Default")
 			(node
@@ -20086,7 +20175,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "112")
 			(name "Net-(J9-SHIELD)")
 			(class "Default")
 			(node
@@ -20102,7 +20191,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "113")
 			(name "Net-(J9-VBUS-PadA4)")
 			(class "Power")
 			(node
@@ -20136,7 +20225,7 @@
 			)
 		)
 		(net
-			(code "113")
+			(code "114")
 			(name "Net-(J10-Shield)")
 			(class "Default")
 			(node
@@ -20152,7 +20241,7 @@
 			)
 		)
 		(net
-			(code "114")
+			(code "115")
 			(name "Net-(J25-Pin_1)")
 			(class "Default")
 			(node
@@ -20184,7 +20273,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "116")
 			(name "Net-(J25-Pin_2)")
 			(class "Default")
 			(node
@@ -20210,7 +20299,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "117")
 			(name "Net-(J25-Pin_3)")
 			(class "Default")
 			(node
@@ -20242,7 +20331,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "118")
 			(name "Net-(J28-Pin_3)")
 			(class "Default")
 			(node
@@ -20258,7 +20347,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "119")
 			(name "Net-(JP1-B)")
 			(class "Default")
 			(node
@@ -20275,7 +20364,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "120")
 			(name "Net-(JP2-B)")
 			(class "Default")
 			(node
@@ -20292,7 +20381,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "121")
 			(name "Net-(JP3-A)")
 			(class "Default")
 			(node
@@ -20308,7 +20397,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "122")
 			(name "Net-(JP4-A)")
 			(class "Default")
 			(node
@@ -20324,7 +20413,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "123")
 			(name "Net-(JP5-A)")
 			(class "Default")
 			(node
@@ -20341,7 +20430,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "124")
 			(name "Net-(JP5-B)")
 			(class "Default")
 			(node
@@ -20357,7 +20446,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "125")
 			(name "Net-(JP6-A)")
 			(class "Default")
 			(node
@@ -20374,7 +20463,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "126")
 			(name "Net-(JP6-B)")
 			(class "Default")
 			(node
@@ -20390,7 +20479,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "127")
 			(name "Net-(L2-Pad2)")
 			(class "Default")
 			(node
@@ -20406,7 +20495,7 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "128")
 			(name "Net-(L3-Pad2)")
 			(class "Default")
 			(node
@@ -20422,7 +20511,7 @@
 			)
 		)
 		(net
-			(code "128")
+			(code "129")
 			(name "Net-(L4-Pad2)")
 			(class "Default")
 			(node
@@ -20438,7 +20527,7 @@
 			)
 		)
 		(net
-			(code "129")
+			(code "130")
 			(name "Net-(U1-A)")
 			(class "Default")
 			(node
@@ -20454,7 +20543,7 @@
 			)
 		)
 		(net
-			(code "130")
+			(code "131")
 			(name "Net-(U1-Y)")
 			(class "Default")
 			(node
@@ -20470,7 +20559,7 @@
 			)
 		)
 		(net
-			(code "131")
+			(code "132")
 			(name "Net-(U3-GPIO10)")
 			(class "Default")
 			(node
@@ -20486,7 +20575,7 @@
 			)
 		)
 		(net
-			(code "132")
+			(code "133")
 			(name "Net-(U3-RUN)")
 			(class "Default")
 			(node
@@ -20503,7 +20592,7 @@
 			)
 		)
 		(net
-			(code "133")
+			(code "134")
 			(name "Net-(U3-USB_DM)")
 			(class "Default")
 			(node
@@ -20519,7 +20608,7 @@
 			)
 		)
 		(net
-			(code "134")
+			(code "135")
 			(name "Net-(U3-USB_DP)")
 			(class "Default")
 			(node
@@ -20535,7 +20624,7 @@
 			)
 		)
 		(net
-			(code "135")
+			(code "136")
 			(name "Net-(U6-BST)")
 			(class "Default")
 			(node
@@ -20551,7 +20640,7 @@
 			)
 		)
 		(net
-			(code "136")
+			(code "137")
 			(name "Net-(U6-COMP)")
 			(class "Default")
 			(node
@@ -20572,7 +20661,7 @@
 			)
 		)
 		(net
-			(code "137")
+			(code "138")
 			(name "Net-(U6-FB)")
 			(class "Default")
 			(node
@@ -20598,7 +20687,7 @@
 			)
 		)
 		(net
-			(code "138")
+			(code "139")
 			(name "Net-(U6-SS)")
 			(class "Default")
 			(node
@@ -20614,7 +20703,7 @@
 			)
 		)
 		(net
-			(code "139")
+			(code "140")
 			(name "Net-(U9-HS_IND{slash}CFG_SEL1)")
 			(class "Default")
 			(node
@@ -20630,7 +20719,7 @@
 			)
 		)
 		(net
-			(code "140")
+			(code "141")
 			(name "Net-(U9-RBIAS)")
 			(class "Default")
 			(node
@@ -20646,7 +20735,7 @@
 			)
 		)
 		(net
-			(code "141")
+			(code "142")
 			(name "Net-(U9-SCL{slash}SMBCLK{slash}CFG_SEL0)")
 			(class "Default")
 			(node
@@ -20662,7 +20751,7 @@
 			)
 		)
 		(net
-			(code "142")
+			(code "143")
 			(name "Net-(U9-SDA{slash}SMBDATA{slash}NON_REM1)")
 			(class "Default")
 			(node
@@ -20678,7 +20767,7 @@
 			)
 		)
 		(net
-			(code "143")
+			(code "144")
 			(name "Net-(U9-SUSP_IND{slash}LOCAL_PWR{slash}NON_REM0)")
 			(class "Default")
 			(node
@@ -20694,7 +20783,7 @@
 			)
 		)
 		(net
-			(code "144")
+			(code "145")
 			(name "Net-(U9-XTALIN{slash}CLKIN)")
 			(class "Default")
 			(node
@@ -20716,7 +20805,7 @@
 			)
 		)
 		(net
-			(code "145")
+			(code "146")
 			(name "Net-(U9-XTALOUT)")
 			(class "Default")
 			(node
@@ -20738,7 +20827,7 @@
 			)
 		)
 		(net
-			(code "146")
+			(code "147")
 			(name "Net-(U10-ILIM)")
 			(class "Default")
 			(node
@@ -20754,7 +20843,7 @@
 			)
 		)
 		(net
-			(code "147")
+			(code "148")
 			(name "unconnected-(CM1-+1.8v_(Output)-Pad88)")
 			(class "Default")
 			(node
@@ -20765,7 +20854,7 @@
 			)
 		)
 		(net
-			(code "148")
+			(code "149")
 			(name "unconnected-(CM1-+1.8v_(Output)-Pad90)")
 			(class "Default")
 			(node
@@ -20776,7 +20865,7 @@
 			)
 		)
 		(net
-			(code "149")
+			(code "150")
 			(name "unconnected-(CM1-AnalogIP0-Pad96)")
 			(class "Default")
 			(node
@@ -20787,7 +20876,7 @@
 			)
 		)
 		(net
-			(code "150")
+			(code "151")
 			(name "unconnected-(CM1-AnalogIP1-Pad94)")
 			(class "Default")
 			(node
@@ -20798,7 +20887,7 @@
 			)
 		)
 		(net
-			(code "151")
+			(code "152")
 			(name "unconnected-(CM1-BT_nDisable-Pad91)")
 			(class "Default")
 			(node
@@ -20809,7 +20898,7 @@
 			)
 		)
 		(net
-			(code "152")
+			(code "153")
 			(name "unconnected-(CM1-Camera_GPIO-Pad97)")
 			(class "Default")
 			(node
@@ -20820,7 +20909,7 @@
 			)
 		)
 		(net
-			(code "153")
+			(code "154")
 			(name "unconnected-(CM1-EEPROM_nWP-Pad20)")
 			(class "Default")
 			(node
@@ -20831,7 +20920,7 @@
 			)
 		)
 		(net
-			(code "154")
+			(code "155")
 			(name "unconnected-(CM1-Ethernet_Pair0_N-Pad10)")
 			(class "Default")
 			(node
@@ -20842,7 +20931,7 @@
 			)
 		)
 		(net
-			(code "155")
+			(code "156")
 			(name "unconnected-(CM1-Ethernet_Pair0_P-Pad12)")
 			(class "Default")
 			(node
@@ -20853,7 +20942,7 @@
 			)
 		)
 		(net
-			(code "156")
+			(code "157")
 			(name "unconnected-(CM1-Ethernet_Pair1_N-Pad6)")
 			(class "Default")
 			(node
@@ -20864,7 +20953,7 @@
 			)
 		)
 		(net
-			(code "157")
+			(code "158")
 			(name "unconnected-(CM1-Ethernet_Pair1_P-Pad4)")
 			(class "Default")
 			(node
@@ -20875,7 +20964,7 @@
 			)
 		)
 		(net
-			(code "158")
+			(code "159")
 			(name "unconnected-(CM1-Ethernet_Pair2_N-Pad9)")
 			(class "Default")
 			(node
@@ -20886,7 +20975,7 @@
 			)
 		)
 		(net
-			(code "159")
+			(code "160")
 			(name "unconnected-(CM1-Ethernet_Pair2_P-Pad11)")
 			(class "Default")
 			(node
@@ -20897,7 +20986,7 @@
 			)
 		)
 		(net
-			(code "160")
+			(code "161")
 			(name "unconnected-(CM1-Ethernet_Pair3_N-Pad5)")
 			(class "Default")
 			(node
@@ -20908,7 +20997,7 @@
 			)
 		)
 		(net
-			(code "161")
+			(code "162")
 			(name "unconnected-(CM1-Ethernet_Pair3_P-Pad3)")
 			(class "Default")
 			(node
@@ -20919,7 +21008,7 @@
 			)
 		)
 		(net
-			(code "162")
+			(code "163")
 			(name "unconnected-(CM1-Ethernet_SYNC_IN(1.8v)-Pad16)")
 			(class "Default")
 			(node
@@ -20930,7 +21019,7 @@
 			)
 		)
 		(net
-			(code "163")
+			(code "164")
 			(name "unconnected-(CM1-Ethernet_SYNC_OUT(1.8v)-Pad18)")
 			(class "Default")
 			(node
@@ -20941,7 +21030,7 @@
 			)
 		)
 		(net
-			(code "164")
+			(code "165")
 			(name "unconnected-(CM1-Ethernet_nLED1(3.3v)-Pad19)")
 			(class "Default")
 			(node
@@ -20952,7 +21041,7 @@
 			)
 		)
 		(net
-			(code "165")
+			(code "166")
 			(name "unconnected-(CM1-Ethernet_nLED2(3.3v)-Pad17)")
 			(class "Default")
 			(node
@@ -20963,7 +21052,7 @@
 			)
 		)
 		(net
-			(code "166")
+			(code "167")
 			(name "unconnected-(CM1-Ethernet_nLED3(3.3v)-Pad15)")
 			(class "Default")
 			(node
@@ -20974,7 +21063,7 @@
 			)
 		)
 		(net
-			(code "167")
+			(code "168")
 			(name "unconnected-(CM1-Global_EN-Pad99)")
 			(class "Default")
 			(node
@@ -20985,7 +21074,7 @@
 			)
 		)
 		(net
-			(code "168")
+			(code "169")
 			(name "unconnected-(CM1-RUN_PG-Pad92)")
 			(class "Default")
 			(node
@@ -20996,7 +21085,7 @@
 			)
 		)
 		(net
-			(code "169")
+			(code "170")
 			(name "unconnected-(CM1-Reserved-Pad76)")
 			(class "Default")
 			(node
@@ -21007,7 +21096,7 @@
 			)
 		)
 		(net
-			(code "170")
+			(code "171")
 			(name "unconnected-(CM1-SCL0-Pad80)")
 			(class "Default")
 			(node
@@ -21018,7 +21107,7 @@
 			)
 		)
 		(net
-			(code "171")
+			(code "172")
 			(name "unconnected-(CM1-SDA0-Pad82)")
 			(class "Default")
 			(node
@@ -21029,7 +21118,7 @@
 			)
 		)
 		(net
-			(code "172")
+			(code "173")
 			(name "unconnected-(CM1-SD_CLK-Pad57)")
 			(class "Default")
 			(node
@@ -21040,7 +21129,7 @@
 			)
 		)
 		(net
-			(code "173")
+			(code "174")
 			(name "unconnected-(CM1-SD_CMD-Pad62)")
 			(class "Default")
 			(node
@@ -21051,7 +21140,7 @@
 			)
 		)
 		(net
-			(code "174")
+			(code "175")
 			(name "unconnected-(CM1-SD_DAT0-Pad63)")
 			(class "Default")
 			(node
@@ -21062,7 +21151,7 @@
 			)
 		)
 		(net
-			(code "175")
+			(code "176")
 			(name "unconnected-(CM1-SD_DAT1-Pad67)")
 			(class "Default")
 			(node
@@ -21073,7 +21162,7 @@
 			)
 		)
 		(net
-			(code "176")
+			(code "177")
 			(name "unconnected-(CM1-SD_DAT2-Pad69)")
 			(class "Default")
 			(node
@@ -21084,7 +21173,7 @@
 			)
 		)
 		(net
-			(code "177")
+			(code "178")
 			(name "unconnected-(CM1-SD_DAT3-Pad61)")
 			(class "Default")
 			(node
@@ -21095,7 +21184,7 @@
 			)
 		)
 		(net
-			(code "178")
+			(code "179")
 			(name "unconnected-(CM1-SD_DAT4-Pad68)")
 			(class "Default")
 			(node
@@ -21106,7 +21195,7 @@
 			)
 		)
 		(net
-			(code "179")
+			(code "180")
 			(name "unconnected-(CM1-SD_DAT5-Pad64)")
 			(class "Default")
 			(node
@@ -21117,7 +21206,7 @@
 			)
 		)
 		(net
-			(code "180")
+			(code "181")
 			(name "unconnected-(CM1-SD_DAT6-Pad72)")
 			(class "Default")
 			(node
@@ -21128,7 +21217,7 @@
 			)
 		)
 		(net
-			(code "181")
+			(code "182")
 			(name "unconnected-(CM1-SD_DAT7-Pad70)")
 			(class "Default")
 			(node
@@ -21139,7 +21228,7 @@
 			)
 		)
 		(net
-			(code "182")
+			(code "183")
 			(name "unconnected-(CM1-SD_PWR_ON-Pad75)")
 			(class "Default")
 			(node
@@ -21150,7 +21239,7 @@
 			)
 		)
 		(net
-			(code "183")
+			(code "184")
 			(name "unconnected-(CM1-SD_VDD_Override-Pad73)")
 			(class "Default")
 			(node
@@ -21161,7 +21250,7 @@
 			)
 		)
 		(net
-			(code "184")
+			(code "185")
 			(name "unconnected-(CM1-WiFi_nDisable-Pad89)")
 			(class "Default")
 			(node
@@ -21169,17 +21258,6 @@
 				(pin "89")
 				(pinfunction "WiFi_nDisable_89")
 				(pintype "power_in+no_connect")
-			)
-		)
-		(net
-			(code "185")
-			(name "unconnected-(CM1-nRPIBOOT-Pad93)")
-			(class "Default")
-			(node
-				(ref "CM1")
-				(pin "93")
-				(pinfunction "nRPIBOOT_93")
-				(pintype "input+no_connect")
 			)
 		)
 		(net

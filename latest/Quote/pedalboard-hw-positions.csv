@@ -156,6 +156,7 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "SW8","Tactile Button","SW_PUSH-12mm_Wuerth",30.0000,-119.0000,0.0000,top
 "SW9","Tactile Button","SW_PUSH-12mm_Wuerth",105.0000,-119.0000,0.0000,top
 "SW10","Tactile Button","SW_PUSH-12mm_Wuerth",180.0000,-119.0000,0.0000,top
+"SW11","Micro Button","SW_SPST_B3U-1000P",94.5000,-68.0000,90.0000,top
 "SYM1","Logo_Open_Hardware_Small","OSHW-Logo_7.5x8mm_SilkScreen",62.8000,-122.1000,0.0000,top
 "TP1","TestPoint","TestPoint_Pad_2.0x2.0mm",153.2200,-32.9300,0.0000,top
 "TP2","TestPoint","TestPoint_Pad_2.0x2.0mm",154.2300,-25.9400,0.0000,top

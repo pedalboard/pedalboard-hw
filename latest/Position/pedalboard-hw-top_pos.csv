@@ -150,6 +150,7 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "SW2","24P/R 24mm","RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles",117.2444,99.4944,0.0000,top
 "SW3","Micro Button","SW_SPST_B3U-1000P",73.5044,77.3444,90.0000,top
 "SW4","Micro Button","SW_SPST_B3U-1000P",106.0044,86.1344,90.0000,top
+"SW11","Micro Button","SW_SPST_B3U-1000P",76.4944,62.9944,90.0000,top
 "SYM1","Logo_Open_Hardware_Small","OSHW-Logo_7.5x8mm_SilkScreen",44.7944,8.8944,0.0000,top
 "TP1","TestPoint","TestPoint_Pad_2.0x2.0mm",135.2144,98.0644,0.0000,top
 "TP2","TestPoint","TestPoint_Pad_2.0x2.0mm",136.2244,105.0544,0.0000,top

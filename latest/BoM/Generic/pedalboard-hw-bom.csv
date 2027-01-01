@@ -38,19 +38,20 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 37,"Resistor, small symbol",R_Small,R14,20K,R_0805_2012Metric,1, ,,R-006,,,
 38,"Resistor, small symbol",R_Small,R25 R26 R27 R28 R29,36K,R_0805_2012Metric,5, ,,R-013,,,
 39,,RotaryEncoder_Switch_MP,SW1 SW2,24P/R 24mm,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,2, ,https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf,SW-004,,VOL GAIN,
-40,,SW_Omron_B3FS,SW5 SW6 SW7 SW8 SW9 SW10,Tactile Button,SW_PUSH-12mm_Wuerth,6, ,https://www.we-online.com/components/products/datasheet/430162043826.pdf,SW-005,,D E F A B C,
-41,,AP2553W6,U10,AP2553W6,SOT-23-6,1, ,https://www.diodes.com/assets/Datasheets/AP255x.pdf,U-004,,,
-42,,AP64351,U6,AP64501SP-13,SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias,1, ,https://www.diodes.com/assets/Datasheets/AP64501.pdf,U-001,,,
-43,"I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5",AT24CS01-STUM,U12,AT24CS01-STUM,SOT-23-5,1, ,http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8815-SEEPROM-AT24CS01-02-Datasheet.pdf,U-021,,,
-44,,NCP1117-3.3_SOT223,U5,AZ1117IH-3.3,SOT-223-3_TabPin2,1, ,https://www.diodes.com/assets/Datasheets/AZ1117I.pdf,U-002,,,
-45,"Low-Power, Two-Port, High-Speed, USB2.0 (480Mbps) or UART Switch, MSOP-10",FSUSB42MUX,U8,FSUSB42MUX,TSSOP-10_3x3mm_P0.5mm,1, ,https://www.onsemi.com/pub/Collateral/FSUSB42-D.PDF,U-006,,,
-46,,RP2040,U3,RP2040,RP2040-QFN-56,1, ,https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf,U-005,,,
-47,,SN74LV1T32DCKR,U1 U7,SN74LV1T32DCKR,SOT-353_SC-70-5,2, ,https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf,U-023,,,
-48,"15-Mbps inverting photocouple,5 kVrms, 2.7 - 5.5 Vdd, push-pull output",TLP2761,U2,TLP2761,SO-6L_10x3.84mm_P1.27mm,1, ,https://toshiba.semicon-storage.com/info/docget.jsp?did=28819&prodName=TLP2761,U-019,,,
-49,USB 2.0 Hi-Speed Hub Controller,USB2514B_Bi,U9,USB2514B_Bi,QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm,1, ,http://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf,U-007,,,
-50,,W25Q128JVS-Memory_Flash,U4,W25Q128JVS,SOIC-8_5.23x5.23mm_P1.27mm,1, ,https://www.winbond.com/resource-files/w25q128jv%20revf%2003272018%20plus.pdf,U-020,,,
-51,,ABM8-272-T3,Y2,ABM8-272-T3,ABM8-272-T3_ABR,1, ,https://abracon.com/datasheets/ABM8-272-T3.pdf,Y-004,,,
-52,"Two pin crystal, small symbol",Crystal_Small,Y1,Crystal_Small,Crystal_SMD_5032-2Pin_5.0x3.2mm,1, ,https://www.ctscorp.com/Files/DataSheets/Passives/FCP/Crystals/crystals-445-datasheet.pdf,Y-001,,,
+40,,SW_Omron_B3FS,SW11,Micro Button,SW_SPST_B3U-1000P,1, ,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,SW-002,,rpiboot,
+41,,SW_Omron_B3FS,SW5 SW6 SW7 SW8 SW9 SW10,Tactile Button,SW_PUSH-12mm_Wuerth,6, ,https://www.we-online.com/components/products/datasheet/430162043826.pdf,SW-005,,D E F A B C,
+42,,AP2553W6,U10,AP2553W6,SOT-23-6,1, ,https://www.diodes.com/assets/Datasheets/AP255x.pdf,U-004,,,
+43,,AP64351,U6,AP64501SP-13,SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias,1, ,https://www.diodes.com/assets/Datasheets/AP64501.pdf,U-001,,,
+44,"I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5",AT24CS01-STUM,U12,AT24CS01-STUM,SOT-23-5,1, ,http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8815-SEEPROM-AT24CS01-02-Datasheet.pdf,U-021,,,
+45,,NCP1117-3.3_SOT223,U5,AZ1117IH-3.3,SOT-223-3_TabPin2,1, ,https://www.diodes.com/assets/Datasheets/AZ1117I.pdf,U-002,,,
+46,"Low-Power, Two-Port, High-Speed, USB2.0 (480Mbps) or UART Switch, MSOP-10",FSUSB42MUX,U8,FSUSB42MUX,TSSOP-10_3x3mm_P0.5mm,1, ,https://www.onsemi.com/pub/Collateral/FSUSB42-D.PDF,U-006,,,
+47,,RP2040,U3,RP2040,RP2040-QFN-56,1, ,https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf,U-005,,,
+48,,SN74LV1T32DCKR,U1 U7,SN74LV1T32DCKR,SOT-353_SC-70-5,2, ,https://www.ti.com/lit/ds/symlink/sn74lv1t32.pdf,U-023,,,
+49,"15-Mbps inverting photocouple,5 kVrms, 2.7 - 5.5 Vdd, push-pull output",TLP2761,U2,TLP2761,SO-6L_10x3.84mm_P1.27mm,1, ,https://toshiba.semicon-storage.com/info/docget.jsp?did=28819&prodName=TLP2761,U-019,,,
+50,USB 2.0 Hi-Speed Hub Controller,USB2514B_Bi,U9,USB2514B_Bi,QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm,1, ,http://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf,U-007,,,
+51,,W25Q128JVS-Memory_Flash,U4,W25Q128JVS,SOIC-8_5.23x5.23mm_P1.27mm,1, ,https://www.winbond.com/resource-files/w25q128jv%20revf%2003272018%20plus.pdf,U-020,,,
+52,,ABM8-272-T3,Y2,ABM8-272-T3,ABM8-272-T3_ABR,1, ,https://abracon.com/datasheets/ABM8-272-T3.pdf,Y-004,,,
+53,"Two pin crystal, small symbol",Crystal_Small,Y1,Crystal_Small,Crystal_SMD_5032-2Pin_5.0x3.2mm,1, ,https://www.ctscorp.com/Files/DataSheets/Passives/FCP/Crystals/crystals-445-datasheet.pdf,Y-001,,,
 
 
 
@@ -63,8 +64,8 @@ Revision:,4.0.1-RC
 Date:,2024-10-16
 KiCad Version:,10.0.9-10.0.9~ubuntu26.04.1
 Statistics:
-Component Groups:,59
-Component Count:,152 (133 SMD/ 19 THT)
-Fitted Components:,140 (128 SMD/ 12 THT)
+Component Groups:,60
+Component Count:,153 (134 SMD/ 19 THT)
+Fitted Components:,141 (129 SMD/ 12 THT)
 Number of PCBs:,1
-Total Components:,140
+Total Components:,141
