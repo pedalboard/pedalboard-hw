@@ -3391,7 +3391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "737d1114-7b65-40fd-a314-b9cc6461e924")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR083"
 			(at 50.8 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3451,11 +3451,11 @@
 		(instances
 			(project "pedalboard-hw"
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/1cef8fe6-4554-413f-8a2c-4e6d479f978e"
-					(reference "#PWR027")
+					(reference "#PWR083")
 					(unit 1)
 				)
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/94759e5b-54b4-404a-a477-6595567623ea"
-					(reference "#PWR035")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
