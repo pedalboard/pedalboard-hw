@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-01T04:39:34")
+		(date "2027-01-01T05:03:36")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "c12bd5f4")
+			(name "GIT_HASH") "12d715ad")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: c12bd5f4")
+					(value "Git commit hash: 12d715ad")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: c12bd5f4")
+					(value "Git commit hash: 12d715ad")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: c12bd5f4")
+					(value "Git commit hash: 12d715ad")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: c12bd5f4")
+					(value "Git commit hash: 12d715ad")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: c12bd5f4")
+					(value "Git commit hash: 12d715ad")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: c12bd5f4")
+					(value "Git commit hash: 12d715ad")
 				)
 				(comment
 					(number "4")
@@ -745,6 +745,106 @@
 				(tstamps "/")
 			)
 			(tstamps "c1ce04f0-bbac-4e71-9766-a400782c86ae")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H17")
+			(value "Jig Hole")
+			(footprint "Pedalboard Library:Jig_Hole_1.6mm")
+			(fields
+				(field
+					(name "Footprint") "Pedalboard Library:Jig_Hole_1.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "pedalboard-hw")
+			)
+			(property
+				(name "Sheetfile")
+				(value "pedalboard-hw.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "03464ba8-baba-485a-b24a-bcdf4532e1f0")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H18")
+			(value "Jig Hole")
+			(footprint "Pedalboard Library:Jig_Hole_1.6mm")
+			(fields
+				(field
+					(name "Footprint") "Pedalboard Library:Jig_Hole_1.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "pedalboard-hw")
+			)
+			(property
+				(name "Sheetfile")
+				(value "pedalboard-hw.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "387e5a99-71b5-4a6a-ad26-afb0f78a4dd9")
 			(units
 				(unit
 					(name "A")

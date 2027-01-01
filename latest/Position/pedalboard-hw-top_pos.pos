@@ -1,4 +1,4 @@
-### Module positions - created on Fri 01 Jan 2027 04:42:00  ###
+### Module positions - created on Fri 01 Jan 2027 05:05:12  ###
 ### Printed by KiBot
 ## Unit = mm, Angle = deg.
 ## Side : top
@@ -85,6 +85,8 @@ H7       MountingHole               MountingHole_2.7mm_M2.5_DIN965              
 H14      MountingHole               MountingHole_2.7mm_M2.5_DIN965                                         23.9944    2.9944     0.0000     top   
 H15      MountingHole               MountingHole_2.7mm_M2.5_DIN965                                         149.9944   2.9944     0.0000     top   
 H16      MountingHole               MountingHole_2.7mm_M2.5_DIN965                                         86.9944    32.9944    0.0000     top   
+H17      Jig Hole                   Jig_Hole_1.6mm                                                         66.9944    66.9944    0.0000     top   
+H18      Jig Hole                   Jig_Hole_1.6mm                                                         41.9944    24.9944    0.0000     top   
 J1       Jack 3.5mm                 Jack_3.5mm_CUI_SJ1-3525N_Horizontal                                    71.9889    106.4944   180.0000   top   
 J2       DIN5                       CP-2350                                                                71.9944    108.9944   180.0000   top   
 J3       Jack 3.5mm                 Jack_3.5mm_CUI_SJ1-3525N_Horizontal                                    101.9944   106.4944   180.0000   top   

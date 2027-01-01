@@ -87,6 +87,8 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "H14","MountingHole","MountingHole_2.7mm_M2.5_DIN965",42.0000,-128.0000,0.0000,top
 "H15","MountingHole","MountingHole_2.7mm_M2.5_DIN965",168.0000,-128.0000,0.0000,top
 "H16","MountingHole","MountingHole_2.7mm_M2.5_DIN965",105.0000,-98.0000,0.0000,top
+"H17","Jig Hole","Jig_Hole_1.6mm",85.0000,-64.0000,0.0000,top
+"H18","Jig Hole","Jig_Hole_1.6mm",60.0000,-106.0000,0.0000,top
 "J1","Jack 3.5mm","Jack_3.5mm_CUI_SJ1-3525N_Horizontal",89.9945,-24.5000,180.0000,top
 "J3","Jack 3.5mm","Jack_3.5mm_CUI_SJ1-3525N_Horizontal",120.0000,-24.5000,180.0000,top
 "J5","Jack 6.35mm","Jack_6.35mm_Horizontal",175.6150,-33.8000,0.0000,top

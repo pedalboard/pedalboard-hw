@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.9-10.0.9~ubuntu26.04.1*%
-%TF.CreationDate,2027-01-01T04:39:25+00:00*%
+%TF.CreationDate,2027-01-01T05:03:30+00:00*%
 %TF.ProjectId,pedalboard-hw,70656461-6c62-46f6-9172-642d68772e6b,4.0.1-RC*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,NonPlated,1,2,NPTH,Drill*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.9-10.0.9~ubuntu26.04.1) date 2027-01-01 04:39:25*
+G04 Created by KiCad (PCBNEW 10.0.9-10.0.9~ubuntu26.04.1) date 2027-01-01 05:03:30*
 %MOMM*%
 %LPD*%
 G01*
@@ -21,10 +21,13 @@ G04 APERTURE LIST*
 %ADD12C,1.200000*%
 %TD*%
 %TA.AperFunction,ComponentDrill*%
-%ADD13C,2.700000*%
+%ADD13C,1.600000*%
 %TD*%
 %TA.AperFunction,ComponentDrill*%
-%ADD14C,3.700000*%
+%ADD14C,2.700000*%
+%TD*%
+%TA.AperFunction,ComponentDrill*%
+%ADD15C,3.700000*%
 %TD*%
 G04 APERTURE END LIST*
 D10*
@@ -121,6 +124,11 @@ X115000000Y-24500000D03*
 X120000000Y-29500000D03*
 X125000000Y-24500000D03*
 D13*
+%TO.C,H18*%
+X60000000Y-106000000D03*
+%TO.C,H17*%
+X85000000Y-64000000D03*
+D14*
 %TO.C,H1*%
 X25000000Y-23000000D03*
 %TO.C,H14*%
@@ -142,7 +150,7 @@ X168000000Y-63500000D03*
 X168000000Y-121500000D03*
 %TO.C,H15*%
 X168000000Y-128000000D03*
-D14*
+D15*
 %TO.C,H10*%
 X30000000Y-67000000D03*
 %TO.C,H13*%
