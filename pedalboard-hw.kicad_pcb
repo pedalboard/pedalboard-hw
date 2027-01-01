@@ -55887,7 +55887,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d-models/pedalboard-soundcard-3D.step"
 			(offset
-				(xyz 57.25 57 7)
+				(xyz 57.27 56.87 2.63)
 			)
 			(scale
 				(xyz 1 1 1)
