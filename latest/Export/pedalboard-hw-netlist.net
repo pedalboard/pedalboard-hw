@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2026-12-31T14:00:09")
+		(date "2027-01-01T01:43:59")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "89e58f8a")
+			(name "GIT_HASH") "b1180573")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 89e58f8a")
+					(value "Git commit hash: b1180573")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 89e58f8a")
+					(value "Git commit hash: b1180573")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 89e58f8a")
+					(value "Git commit hash: b1180573")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 89e58f8a")
+					(value "Git commit hash: b1180573")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 89e58f8a")
+					(value "Git commit hash: b1180573")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 89e58f8a")
+					(value "Git commit hash: b1180573")
 				)
 				(comment
 					(number "4")
@@ -11197,6 +11197,78 @@
 			)
 		)
 		(comp
+			(ref "D8")
+			(value "USBLC6-2SC6")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(datasheet "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+			(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			(fields
+				(field
+					(name "IPN") "U-011")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+				(field
+					(name "Description") "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(libsource
+				(lib "Power_Protection")
+				(part "USBLC6-2SC6")
+				(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(property
+				(name "IPN")
+				(value "U-011")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectivity")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connect.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb ethernet video")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Connectivity/")
+				(tstamps "/e8ab7a61-8d57-4690-876b-f6a417060d03/")
+			)
+			(tstamps "5ce40dbf-10b5-4a79-b307-04797e12d4b7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "J9")
 			(value "USB_OTG")
 			(footprint "Pedalboard Library:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal")
@@ -17150,6 +17222,18 @@
 			(name "/Connectivity/USB_OUT_N")
 			(class "USB Data")
 			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "I/O1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "6")
+				(pinfunction "I/O1_6")
+				(pintype "passive")
+			)
+			(node
 				(ref "J10")
 				(pin "2")
 				(pinfunction "D-_2")
@@ -17166,6 +17250,18 @@
 			(code "48")
 			(name "/Connectivity/USB_OUT_P")
 			(class "USB Data")
+			(node
+				(ref "D8")
+				(pin "3")
+				(pinfunction "I/O2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "4")
+				(pinfunction "I/O2_4")
+				(pintype "passive")
+			)
 			(node
 				(ref "J10")
 				(pin "3")
@@ -18718,6 +18814,12 @@
 			)
 			(node
 				(ref "D5")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
 				(pin "2")
 				(pinfunction "GND_2")
 				(pintype "passive")
@@ -21260,6 +21362,17 @@
 		)
 		(net
 			(code "253")
+			(name "unconnected-(D8-VBUS-Pad5)")
+			(class "Power")
+			(node
+				(ref "D8")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "254")
 			(name "unconnected-(J2-Pad1)")
 			(class "Default")
 			(node
@@ -21269,7 +21382,7 @@
 			)
 		)
 		(net
-			(code "254")
+			(code "255")
 			(name "unconnected-(J2-Pad3)")
 			(class "Default")
 			(node
@@ -21279,7 +21392,7 @@
 			)
 		)
 		(net
-			(code "255")
+			(code "256")
 			(name "unconnected-(J4-Pad1)")
 			(class "Default")
 			(node
@@ -21289,7 +21402,7 @@
 			)
 		)
 		(net
-			(code "256")
+			(code "257")
 			(name "unconnected-(J4-Pad3)")
 			(class "Default")
 			(node
@@ -21299,7 +21412,7 @@
 			)
 		)
 		(net
-			(code "257")
+			(code "258")
 			(name "unconnected-(J5-PadSN)")
 			(class "Default")
 			(node
@@ -21309,7 +21422,7 @@
 			)
 		)
 		(net
-			(code "258")
+			(code "259")
 			(name "unconnected-(J5-PadTN)")
 			(class "Default")
 			(node
@@ -21319,7 +21432,7 @@
 			)
 		)
 		(net
-			(code "259")
+			(code "260")
 			(name "unconnected-(J7-Pad3)")
 			(class "Default")
 			(node
@@ -21329,7 +21442,7 @@
 			)
 		)
 		(net
-			(code "260")
+			(code "261")
 			(name "unconnected-(J8-PadSN)")
 			(class "Default")
 			(node
@@ -21339,7 +21452,7 @@
 			)
 		)
 		(net
-			(code "261")
+			(code "262")
 			(name "unconnected-(J8-PadTN)")
 			(class "Default")
 			(node
@@ -21349,7 +21462,7 @@
 			)
 		)
 		(net
-			(code "262")
+			(code "263")
 			(name "unconnected-(J9-ID-Pad4)")
 			(class "Default")
 			(node
@@ -21360,7 +21473,7 @@
 			)
 		)
 		(net
-			(code "263")
+			(code "264")
 			(name "unconnected-(J18-PadSN)")
 			(class "Default")
 			(node
@@ -21370,7 +21483,7 @@
 			)
 		)
 		(net
-			(code "264")
+			(code "265")
 			(name "unconnected-(J19-PadRN)")
 			(class "Default")
 			(node
@@ -21380,7 +21493,7 @@
 			)
 		)
 		(net
-			(code "265")
+			(code "266")
 			(name "unconnected-(J19-PadTN)")
 			(class "Default")
 			(node
@@ -21390,7 +21503,7 @@
 			)
 		)
 		(net
-			(code "266")
+			(code "267")
 			(name "unconnected-(J20-PadRN)")
 			(class "Default")
 			(node
@@ -21400,7 +21513,7 @@
 			)
 		)
 		(net
-			(code "267")
+			(code "268")
 			(name "unconnected-(J20-PadSN)")
 			(class "Default")
 			(node
@@ -21410,7 +21523,7 @@
 			)
 		)
 		(net
-			(code "268")
+			(code "269")
 			(name "unconnected-(J20-PadTN)")
 			(class "Default")
 			(node
@@ -21420,7 +21533,7 @@
 			)
 		)
 		(net
-			(code "269")
+			(code "270")
 			(name "unconnected-(U2-NC-Pad2)")
 			(class "Default")
 			(node
@@ -21431,7 +21544,7 @@
 			)
 		)
 		(net
-			(code "270")
+			(code "271")
 			(name "unconnected-(U3-GPIO12-Pad15)")
 			(class "Default")
 			(node
@@ -21442,7 +21555,7 @@
 			)
 		)
 		(net
-			(code "271")
+			(code "272")
 			(name "unconnected-(U3-GPIO13-Pad16)")
 			(class "Default")
 			(node
@@ -21453,7 +21566,7 @@
 			)
 		)
 		(net
-			(code "272")
+			(code "273")
 			(name "unconnected-(U3-GPIO14-Pad17)")
 			(class "Default")
 			(node
@@ -21464,7 +21577,7 @@
 			)
 		)
 		(net
-			(code "273")
+			(code "274")
 			(name "unconnected-(U3-GPIO15-Pad18)")
 			(class "Default")
 			(node
@@ -21475,7 +21588,7 @@
 			)
 		)
 		(net
-			(code "274")
+			(code "275")
 			(name "unconnected-(U3-GPIO22-Pad34)")
 			(class "Default")
 			(node
@@ -21486,7 +21599,7 @@
 			)
 		)
 		(net
-			(code "275")
+			(code "276")
 			(name "unconnected-(U3-GPIO23-Pad35)")
 			(class "Default")
 			(node
@@ -21497,7 +21610,7 @@
 			)
 		)
 		(net
-			(code "276")
+			(code "277")
 			(name "unconnected-(U3-GPIO26_ADC0-Pad38)")
 			(class "Default")
 			(node
@@ -21508,7 +21621,7 @@
 			)
 		)
 		(net
-			(code "277")
+			(code "278")
 			(name "unconnected-(U3-GPIO29_ADC3-Pad41)")
 			(class "Default")
 			(node
@@ -21519,7 +21632,7 @@
 			)
 		)
 		(net
-			(code "278")
+			(code "279")
 			(name "unconnected-(U9-CRFILT-Pad14)")
 			(class "Default")
 			(node
@@ -21530,7 +21643,7 @@
 			)
 		)
 		(net
-			(code "279")
+			(code "280")
 			(name "unconnected-(U9-PLLFILT-Pad34)")
 			(class "Default")
 			(node
@@ -21541,7 +21654,7 @@
 			)
 		)
 		(net
-			(code "280")
+			(code "281")
 			(name "unconnected-(U9-PRTPWR2{slash}BC_EN2-Pad16)")
 			(class "Default")
 			(node
@@ -21552,7 +21665,7 @@
 			)
 		)
 		(net
-			(code "281")
+			(code "282")
 			(name "unconnected-(U9-PRTPWR3{slash}BC_EN3-Pad18)")
 			(class "Default")
 			(node
@@ -21563,7 +21676,7 @@
 			)
 		)
 		(net
-			(code "282")
+			(code "283")
 			(name "unconnected-(U9-PRTPWR4{slash}BC_EN4-Pad20)")
 			(class "Default")
 			(node
@@ -21574,7 +21687,7 @@
 			)
 		)
 		(net
-			(code "283")
+			(code "284")
 			(name "unconnected-(U9-TEST-Pad11)")
 			(class "Default")
 			(node
@@ -21585,7 +21698,7 @@
 			)
 		)
 		(net
-			(code "284")
+			(code "285")
 			(name "unconnected-(U9-USBDM_DN3{slash}PRT_DIS_M3-Pad6)")
 			(class "Default")
 			(node
@@ -21596,7 +21709,7 @@
 			)
 		)
 		(net
-			(code "285")
+			(code "286")
 			(name "unconnected-(U9-USBDM_DN4{slash}PRT_DIS_M4-Pad8)")
 			(class "Default")
 			(node
@@ -21607,7 +21720,7 @@
 			)
 		)
 		(net
-			(code "286")
+			(code "287")
 			(name "unconnected-(U9-USBDP_DN3{slash}PRT_DIS_P3-Pad7)")
 			(class "Default")
 			(node
@@ -21618,7 +21731,7 @@
 			)
 		)
 		(net
-			(code "287")
+			(code "288")
 			(name "unconnected-(U9-USBDP_DN4{slash}PRT_DIS_P4-Pad9)")
 			(class "Default")
 			(node
@@ -21629,7 +21742,7 @@
 			)
 		)
 		(net
-			(code "288")
+			(code "289")
 			(name "unconnected-(U11-D1+-Pad1)")
 			(class "Default")
 			(node
@@ -21640,7 +21753,7 @@
 			)
 		)
 		(net
-			(code "289")
+			(code "290")
 			(name "unconnected-(U11-D1--Pad2)")
 			(class "Default")
 			(node
@@ -21651,7 +21764,7 @@
 			)
 		)
 		(net
-			(code "290")
+			(code "291")
 			(name "unconnected-(U11-NC-Pad6)")
 			(class "Default")
 			(node
@@ -21662,7 +21775,7 @@
 			)
 		)
 		(net
-			(code "291")
+			(code "292")
 			(name "unconnected-(U11-NC-Pad7)")
 			(class "Default")
 			(node
@@ -21673,7 +21786,7 @@
 			)
 		)
 		(net
-			(code "292")
+			(code "293")
 			(name "unconnected-(U11-NC-Pad9)")
 			(class "Default")
 			(node
@@ -21684,7 +21797,7 @@
 			)
 		)
 		(net
-			(code "293")
+			(code "294")
 			(name "unconnected-(U11-NC-Pad10)")
 			(class "Default")
 			(node

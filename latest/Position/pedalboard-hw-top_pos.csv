@@ -62,6 +62,7 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "D5","USBLC6-2SC6","SOT-23-6",25.5444,79.5944,90.0000,top
 "D6","LED G","LED_0805_2012Metric",89.0844,53.2419,-90.0000,top
 "D7","LED R","LED_0805_2012Metric",87.0844,53.2419,-90.0000,top
+"D8","USBLC6-2SC6","SOT-23-6",32.9944,94.6444,0.0000,top
 "F1","Polyfuse 1.5A","Fuse_1812_4532Metric",148.0644,103.2844,180.0000,top
 "FID1","Fiducial","Fiducial_1.5mm_Mask3mm",1.9944,102.9944,0.0000,top
 "FID2","Fiducial","Fiducial_1.5mm_Mask3mm",172.0000,103.0000,0.0000,top

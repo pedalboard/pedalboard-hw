@@ -1,12 +1,12 @@
 G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.9-10.0.9~ubuntu26.04.1*
-G04 #@! TF.CreationDate,2026-12-31T14:00:03+00:00*
+G04 #@! TF.CreationDate,2027-01-01T01:43:52+00:00*
 G04 #@! TF.ProjectId,pedalboard-hw,70656461-6c62-46f6-9172-642d68772e6b,4.0.1-RC*
 G04 #@! TF.SameCoordinates,Original*
 G04 #@! TF.FileFunction,Copper,L2,Bot*
 G04 #@! TF.FilePolarity,Positive*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.9-10.0.9~ubuntu26.04.1) date 2026-12-31 14:00:03*
+G04 Created by KiCad (PCBNEW 10.0.9-10.0.9~ubuntu26.04.1) date 2027-01-01 01:43:52*
 %MOMM*%
 %LPD*%
 G01*
@@ -763,6 +763,9 @@ X32794385Y86394385D03*
 X127944385Y88244385D03*
 X135494385Y95494385D03*
 X35132356Y72504385D03*
+D35*
+X32944385Y94644385D03*
+D32*
 X147494385Y85494385D03*
 X90569457Y76540778D03*
 X131994385Y73594385D03*

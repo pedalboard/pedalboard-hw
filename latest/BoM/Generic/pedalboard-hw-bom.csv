@@ -13,7 +13,7 @@ Row,Description,Part,References,Value,Footprint,Quantity Per PCB,Status,Datashee
 12,Light emitting diode,LED,D7,LED R,LED_0805_2012Metric,1, ,,D-002,,,1=K 2=A
 13,,1N4148,D1,SM4007,D_SOD-123F,1, ,https://www.mccsemi.com/pdf/Products/SM4001PL-SM4007PL(SOD-123FL).PDF,D-009,,,
 14,"400W bidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)",SMAJ18CA,D3,SMAJ18CA,D_SMA,1, ,https://www.littelfuse.com/media?resourcetype=datasheets&itemid=13C2A823-03B8-4D1F-9DDC-9B44670AED9D&filename=Littelfuse-TVS-Diode-SMAJ-Datasheet,D-010,,,
-15,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6",USBLC6-2SC6,D4 D5,USBLC6-2SC6,SOT-23-6,2, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,U-011,,,
+15,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6",USBLC6-2SC6,D4 D5 D8,USBLC6-2SC6,SOT-23-6,3, ,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,U-011,,,
 16,,Polyfuse,F1,Polyfuse 1.5A,Fuse_1812_4532Metric,1, ,https://www.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_1812l_datasheet.pdf.pdf,F-001,,,
 17,,Conn_01x03_Pin,J28,JST PH 3,JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical,1, ,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,J-013,,,
 18,,Conn_01x04_Pin,J14,JST PH 4,JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical,1, ,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,J-014,,,
@@ -63,7 +63,7 @@ Date:,2024-10-16
 KiCad Version:,10.0.9-10.0.9~ubuntu26.04.1
 Statistics:
 Component Groups:,58
-Component Count:,147 (128 SMD/ 19 THT)
-Fitted Components:,135 (123 SMD/ 12 THT)
+Component Count:,148 (129 SMD/ 19 THT)
+Fitted Components:,136 (124 SMD/ 12 THT)
 Number of PCBs:,1
-Total Components:,135
+Total Components:,136
