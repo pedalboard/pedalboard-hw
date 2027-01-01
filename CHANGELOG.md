@@ -22,6 +22,7 @@
 - Data lines of the USB-A port are protected against static discharge (D8)
 - MIDI out (D12) and the audio outputs (D13) are protected against static discharge
 - The metal tabs of the encoders SW1 and SW2 are connected to ground
+- Mounting hole H3 is connected to ground, for a wire to the metal case
 - J9 is a USB-C socket instead of Micro-USB (R34, R35 on the CC pins), D9 (USBLC6-2SC6) replaces U11
 - The power switch of the USB-A port is controlled by its own hub port
 - Both audio inputs have a 1 MOhm buffer for passive guitar pickups (U13, U14) and protection against static discharge (D10, D11)
