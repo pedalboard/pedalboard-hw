@@ -38,6 +38,16 @@
 </g>
 <g style="fill:#000000; fill-opacity:1.0000; stroke:none;">
 <circle cx="175.6372" cy="23.1986" r="1.3000"/> 
+<circle cx="23.3850" cy="53.1100" r="0.3250"/> 
+<circle cx="23.3850" cy="58.8900" r="0.3250"/> 
+</g>
+<g style="fill:none;  stroke:#000000; stroke-width:1.0000; stroke-opacity:1;  stroke-linecap:round; stroke-linejoin:round;">
+<path d="M24.4350 51.6800 L23.3350 51.6800 "/>
+<path d="M20.1050 51.6800 L19.3050 51.6800 "/>
+<path d="M24.4350 60.3200 L23.3350 60.3200 "/>
+<path d="M20.1050 60.3200 L19.3050 60.3200 "/>
+</g>
+<g style="fill:#000000; fill-opacity:1.0000; stroke:none;">
 <circle cx="28.0500" cy="91.0000" r="1.5000"/> 
 <circle cx="28.0500" cy="74.7700" r="1.5000"/> 
 <circle cx="21.7000" cy="91.0000" r="1.5000"/> 
@@ -167,19 +177,7 @@
 <circle cx="188.3000" cy="91.0100" r="1.5000"/> 
 <circle cx="175.6000" cy="74.7800" r="1.5000"/> 
 <circle cx="175.6000" cy="91.0100" r="1.5000"/> 
-</g>
-<g style="fill:none;  stroke:#000000; stroke-width:1.3500; stroke-opacity:1;  stroke-linecap:round; stroke-linejoin:round;">
-<path d="M19.3800 53.7450 L19.7300 53.7450 "/>
-</g>
-<g style="fill:none;  stroke:#000000; stroke-width:1.1000; stroke-opacity:1;  stroke-linecap:round; stroke-linejoin:round;">
-<path d="M22.3550 54.0550 L22.7550 54.0550 "/>
-<path d="M22.3550 58.8950 L22.7550 58.8950 "/>
-</g>
-<g style="fill:none;  stroke:#000000; stroke-width:1.3500; stroke-opacity:1;  stroke-linecap:round; stroke-linejoin:round;">
-<path d="M19.3800 59.2050 L19.7300 59.2050 "/>
 <path style="fill:#000000; fill-opacity:1.0000; stroke:none;fill-rule:evenodd;" d="M 53.8800,32.2500 53.8610,32.3457 53.8068,32.4268 53.7257,32.4810 53.6300,32.5000 52.5300,32.5000 52.4343,32.4810 52.3532,32.4268 52.2990,32.3457 52.2800,32.2500 52.2800,31.2500 52.2990,31.1543 52.3532,31.0732 52.4343,31.0190 52.5300,31.0000 53.6300,31.0000 53.7257,31.0190 53.8068,31.0732 53.8610,31.1543 53.8800,31.2500 Z"/> 
-</g>
-<g style="fill:#000000; fill-opacity:1.0000; stroke:none;">
 <circle cx="50.5800" cy="31.7500" r="0.8000"/> 
 <circle cx="48.5800" cy="31.7500" r="0.8000"/> 
 <circle cx="46.0800" cy="31.7500" r="0.8000"/> 
