@@ -723,7 +723,7 @@
 		(uuid "e666c1e9-8948-47bc-9215-4116e283bb84")
 	)
 	(embedded_fonts no)
-	(model "${KISYS3DMOD}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

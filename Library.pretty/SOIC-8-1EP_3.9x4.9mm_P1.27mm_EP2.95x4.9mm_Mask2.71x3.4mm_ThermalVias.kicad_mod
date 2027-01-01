@@ -359,15 +359,15 @@
 		(uuid "e37deabe-ae2f-431c-b262-9465b389b609")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/SO-8EP.STP"
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm.step"
 		(offset
-			(xyz 0 0 0.9)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 90)
+			(xyz 0 0 0)
 		)
 	)
 )
