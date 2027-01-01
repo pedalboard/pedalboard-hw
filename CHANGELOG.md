@@ -29,6 +29,7 @@
 - Both audio inputs have a 1 MOhm buffer for passive guitar pickups (U13, U14) and protection against static discharge (D10, D11)
 - Solder jumpers JP7 to JP10 connect the audio inputs directly to the sound card, without the buffer
 - Button SW11 (rpiboot) connects nRPIBOOT of the compute module to ground, to flash it over USB (J9)
+- The buttons SW3 (bootsel) and SW4 (reset) are fitted
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
 - 10 µF capacitors are X5R, J6 is a Würth terminal, as built in v4.0.0
 - J27 is only the place for the sound card, the pin headers are in the parts list of the sound card
