@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-01T03:43:36")
+		(date "2027-01-01T04:39:34")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "12bb999d")
+			(name "GIT_HASH") "c12bd5f4")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12bb999d")
+					(value "Git commit hash: c12bd5f4")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12bb999d")
+					(value "Git commit hash: c12bd5f4")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12bb999d")
+					(value "Git commit hash: c12bd5f4")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12bb999d")
+					(value "Git commit hash: c12bd5f4")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12bb999d")
+					(value "Git commit hash: c12bd5f4")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 12bb999d")
+					(value "Git commit hash: c12bd5f4")
 				)
 				(comment
 					(number "4")
@@ -550,11 +550,11 @@
 		)
 		(comp
 			(ref "H3")
-			(value "MountingHole")
-			(footprint "MountingHole:MountingHole_2.7mm_M2.5_DIN965")
+			(value "Case GND")
+			(footprint "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_2.7mm_M2.5_DIN965")
+					(name "Footprint") "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad")
 				(field
 					(name "Datasheet")
 				)
@@ -564,8 +564,8 @@
 			)
 			(libsource
 				(lib "Mechanical")
-				(part "MountingHole")
-				(description "Mounting Hole without connection")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
 			)
 			(property
 				(name "Sheetname")
@@ -584,7 +584,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "MountingHole*")
+				(value "MountingHole*Pad*")
 			)
 			(sheetpath
 				(names "/")
@@ -594,7 +594,11 @@
 			(units
 				(unit
 					(name "A")
-					(pins)
+					(pins
+						(pin
+							(num "1")
+						)
+					)
 				)
 			)
 		)
@@ -14083,6 +14087,35 @@
 			)
 		)
 		(libpart
+			(lib "Mechanical")
+			(part "MountingHole_Pad")
+			(description "Mounting Hole with connection")
+			(footprints
+				(fp "MountingHole*Pad*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole_Pad")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole with connection")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+			)
+		)
+		(libpart
 			(lib "Memory_EEPROM")
 			(part "AT24CS01-STUM")
 			(description "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5")
@@ -19300,6 +19333,12 @@
 				(pin "2")
 				(pinfunction "GND_2")
 				(pintype "passive")
+			)
+			(node
+				(ref "H3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
 			)
 			(node
 				(ref "J10")

@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.9-10.0.9~ubuntu26.04.1*%
-%TF.CreationDate,2027-01-01T03:43:29+00:00*%
+%TF.CreationDate,2027-01-01T04:39:25+00:00*%
 %TF.ProjectId,pedalboard-hw,70656461-6c62-46f6-9172-642d68772e6b,4.0.1-RC*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Plated,1,2,PTH,Mixed*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.9-10.0.9~ubuntu26.04.1) date 2027-01-01 03:43:29*
+G04 Created by KiCad (PCBNEW 10.0.9-10.0.9~ubuntu26.04.1) date 2027-01-01 04:39:25*
 %MOMM*%
 %LPD*%
 G01*
@@ -61,6 +61,9 @@ G04 aperture for slot hole*
 %TD*%
 %TA.AperFunction,ComponentDrill*%
 %ADD25C,2.600000*%
+%TD*%
+%TA.AperFunction,ComponentDrill*%
+%ADD26C,2.700000*%
 %TD*%
 G04 APERTURE END LIST*
 D10*
@@ -600,4 +603,7 @@ X67750000Y-39600000D03*
 %TO.C,SW2*%
 X142750000Y-28400000D03*
 X142750000Y-39600000D03*
+D26*
+%TO.C,H3*%
+X185005615Y-22994385D03*
 M02*

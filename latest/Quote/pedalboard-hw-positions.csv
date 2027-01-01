@@ -73,7 +73,7 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "FID4","Fiducial","Fiducial_1.5mm_Mask3mm",190.0056,-122.9944,0.0000,top
 "H1","MountingHole","MountingHole_2.7mm_M2.5_DIN965",25.0000,-23.0000,0.0000,top
 "H2","Midi Bites","MIDI bites",105.1000,-20.0750,0.0000,top
-"H3","MountingHole","MountingHole_2.7mm_M2.5_DIN965",185.0056,-22.9944,0.0000,top
+"H3","Case GND","MountingHole_2.7mm_M2.5_DIN965_Pad",185.0056,-22.9944,0.0000,top
 "H4","MountingHole","MountingHole_2.7mm_M2.5_DIN965",168.0000,-63.5000,0.0000,top
 "H5","MountingHole","MountingHole_2.7mm_M2.5_DIN965",119.0000,-63.5000,0.0000,top
 "H6","MountingHole","MountingHole_2.7mm_M2.5_DIN965",118.9800,-121.5200,0.0000,top
