@@ -23116,4 +23116,15 @@
 		)
 		(uuid "253e7d3b-3145-42f2-b07c-58c4430eea55")
 	)
+	(text "The spacers H8 to H13 are not connected to GND on purpose:\nThe metal case is connected to GND only at H3. More contact points\ncould let ground current flow through the case and cause hum."
+		(exclude_from_sim no)
+		(at 88.9 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "861108e4-baf9-4202-9b25-e0dea3f2947b")
+	)
 )
