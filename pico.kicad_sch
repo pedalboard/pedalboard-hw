@@ -14355,7 +14355,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "5ff6c9f5-d1d6-4217-b199-1f10342353b7")
 		(property "Reference" "SW4"
 			(at 146.05 134.62 0)
@@ -19600,7 +19600,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "cdbc505b-d7c9-4a4d-82ac-db419ba415c3")
 		(property "Reference" "SW3"
 			(at 87.63 32.004 0)
