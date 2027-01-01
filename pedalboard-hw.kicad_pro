@@ -101,6 +101,14 @@
       ],
       "drc_exclusions": [
         [
+          "courtyards_overlap|16605000|50685000|13101756-344d-4ea7-8aa0-5ae7bc6942c4|294ab1ef-5cc1-4c50-a73d-f8239ef3821a",
+          "tight, test the fit before ordering"
+        ],
+        [
+          "courtyards_overlap|25535000|60755000|294ab1ef-5cc1-4c50-a73d-f8239ef3821a|892925bc-ab55-44fc-a20e-5c76a8714f23",
+          "tight, test the fit before ordering"
+        ],
+        [
           "courtyards_overlap|172005000|112755000|39abbc55-ff7d-4c26-82a0-6c3d21c62cea|c4294aac-0000-4121-9e46-0a69b3f82b6d",
           ""
         ],
@@ -330,7 +338,7 @@
   "erc": {
     "erc_exclusions": [
       [
-        "pin_not_driven|2133600|927100|a7460326-79d8-4b09-8a4e-f056149ab877|00000000-0000-0000-0000-000000000000|/df521c2a-9827-4355-b809-366f4b88d5d7/e8ab7a61-8d57-4690-876b-f6a417060d03|/df521c2a-9827-4355-b809-366f4b88d5d7/e8ab7a61-8d57-4690-876b-f6a417060d03|",
+        "pin_not_driven|2133600|1054100|0c14823d-1c96-40fb-9b52-46f34d582d37|00000000-0000-0000-0000-000000000000|/df521c2a-9827-4355-b809-366f4b88d5d7/e8ab7a61-8d57-4690-876b-f6a417060d03|/df521c2a-9827-4355-b809-366f4b88d5d7/e8ab7a61-8d57-4690-876b-f6a417060d03|",
         ""
       ]
     ],

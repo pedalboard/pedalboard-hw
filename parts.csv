@@ -13,7 +13,7 @@ D-009,1,D1,SM4007,Micro Commercial Co,SM4007PL-TP,DIODE GEN PURP 1KV 1A SOD123FL
 D-010,1,D3,SMAJ18CA,Littelfuse Inc.,SMAJ18CA,"TVS diode, bidirectional, 18 V standoff, 29.2 V clamp, 400 W, SMA (DO-214AC)",DigiKey,https://www.digikey.ch/en/products/detail/littelfuse-inc/SMAJ18CA/762283
 F-001,1,F1,Polyfuse 1.5A,Littelfuse Inc.,1812L150/24MR,PTC RESET FUSE 24V 1.5A 1812,DigiKey,https://www.digikey.ch/en/products/detail/littelfuse-inc/1812L150-24MR/2023969
 H-001,6,H8 H9 H10 H11 H12 H13,Spacer,Würth Elektronik,9774027151R,ROUND STANDOFF M2.5 STEEL 2.7MM,DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/9774027151R/5320625
-J-003,1,J9,USB_OTG,Amphenol ICC (FCI),10103594-0001LF,CONN RCPT USB2.0 MICRO B SMD R/A,DigiKey,https://www.digikey.ch/en/products/detail/amphenol-cs-fci/10103594-0001LF/2350351
+J-004,1,J9,USB_C,GCT,USB4105-GF-A,"USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole",DigiKey,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441
 J-010,2,CM1 CM2,DF40C-100DS-0.4V,HIROSE,DF40C-100DS-0.4V(58),Connector: PCB to PCB; socket; female; PIN: 100; DF40C; 1.5mm stacking; with positioning bosses,TME,https://www.tme.eu/en/details/df40c-100ds-04v-58/board-to-board-connectors/hirose/df40c-100ds-0-4v-58/
 J-012,1,J10,USB_A,Molex,0676433910,CONN RCPT TYPEA 4POS R/A,DigiKey,https://www.digikey.ch/en/products/detail/molex/0676433910/3598521
 J-013,1,J28,JST PH 3,JST Sales America Inc.,B3B-PH-SM4-TB,CONN HEADER SMD 3POS 2MM,DigiKey,https://www.digikey.ch/en/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926642
@@ -34,6 +34,7 @@ R-014,7,R1 R2 R8 R11 R16 R30 R32,1K,Stackpole Electronics Inc,RNCP0805FTD1K00,RE
 R-015,3,R3 R7 R20,220R,Stackpole Electronics Inc,RMCF0805FT220R,RES 220 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT220R/1760238
 R-016,2,R6 R10,27R,Stackpole Electronics Inc,RMCF0805FT27R0,RES 27 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT27R0/1712920
 R-017,1,R4,33R,Stackpole Electronics Inc,RMCF0805FT33R0,RES 33 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT33R0/1760586
+R-019,2,R34 R35,5K1,SEI(Stackpole Electronics Inc.),RMCF0805FT5K10,"5.1 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film",DigiKey,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0805FT5K10/1760394
 SW-004,2,SW1 SW2,24P/R 24mm,Bourns Inc.,PEC11R-4225F-S0024,ROTARY ENCODER MECHANICAL 24PPR WITH PUSH SWITCH,DigiKey,https://www.digikey.ch/en/products/detail/bourns-inc/PEC11R-4225F-S0024/4499659
 SW-005,6,SW5 SW6 SW7 SW8 SW9 SW10,Tactile Button,Würth Elektronik,430162043826,"Tactile switch SPST-NO, 12 x 12 mm, 4.3 mm high, 260 gf, SMT",DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/430162043826/9950802
 U-001,1,U6,AP64501SP-13,Diodes Incorporated,AP64501SP-13,"Buck Switching Regulator IC Positive Adjustable 0.8V 1 Output 5A 8-SOIC (0.154"", 3.90mm Width) Exposed Pad",DigiKey,https://www.digikey.ch/en/products/detail/diodes-incorporated/AP64501SP-13/10419715
@@ -42,8 +43,7 @@ U-004,1,U10,AP2553W6,Diodes Incorporated,AP2553W6-7,IC PWR SWITCH P-CHAN 1:1 SOT
 U-005,1,U3,RP2040,Raspberry Pi,SC0914(13),IC MCU 32BIT EXT MEM 56QFN RP2040,DigiKey,https://www.digikey.ch/en/products/detail/raspberry-pi/SC0914-13/14306010
 U-006,1,U8,FSUSB42MUX,onsemi,FSUSB42MUX,IC USB SWITCH DPDT 10MSOP,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/FSUSB42MUX/2036916
 U-007,1,U9,USB2514B_Bi,Microchip Technology,USB2514BT-I/M2,IC HUB CTLR 4PORT USB 2.0 HS 36S,DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/USB2514BT-I-M2/5638486
-U-011,3,D4 D5 D8,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,12VC Clamp 6A Ipp ESD DIODE SOT-23-6,DigiKey,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
-U-015,1,U11,TPD4EUSB30,Texas Instruments,TPD4EUSB30DQAR,TVS DIODE 5.5VWM 8VC 10USON,DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/TPD4EUSB30DQAR/2503665
+U-011,4,D4 D5 D8 D9,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,12VC Clamp 6A Ipp ESD DIODE SOT-23-6,DigiKey,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
 U-019,1,U2,TLP2761,Toshiba Semiconductor and Storage,"TLP2761(TP,E)",HIGH SPEED LOGIC OUTPUT OPTOCOUP,DigiKey,https://www.digikey.ch/en/products/detail/toshiba-semiconductor-and-storage/TLP2761-TP-E/7809713
 U-020,1,U4,W25Q128JVS,Winbond Electronics,W25Q128JVSIQ TR,IC FLASH 128MBIT SPI/QUAD 8SOIC,DigiKey,https://www.digikey.ch/en/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944
 U-021,1,U12,AT24CS01-STUM,Microchip Technology,AT24CS01-STUM-T,"IC EEPROM 1KBIT I2C 1MHZ SOT23-5, 128-bit serial number",DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/AT24CS01-STUM-T/3973063
