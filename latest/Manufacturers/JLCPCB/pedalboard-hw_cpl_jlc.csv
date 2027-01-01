@@ -64,6 +64,8 @@ Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 "D7","LED R","LED_0805_2012Metric",105.0900,-77.7525,270.0000,top
 "D8","USBLC6-2SC6","SOT-23-6",51.0000,-36.3500,180.0000,top
 "D9","USBLC6-2SC6","SOT-23-6",27.9000,-56.0000,180.0000,top
+"D12","USBLC6-2SC6","SOT-23-6",86.6700,-43.5500,270.0000,top
+"D13","PESD5V0S2BT","SOT-23",45.5000,-112.8000,135.0000,top
 "F1","Polyfuse 1.5A","Fuse_1812_4532Metric",166.0700,-27.7100,180.0000,top
 "FID1","Fiducial","Fiducial_1.5mm_Mask3mm",20.0000,-28.0000,0.0000,top
 "FID2","Fiducial","Fiducial_1.5mm_Mask3mm",190.0056,-27.9944,0.0000,top

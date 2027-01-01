@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-01T02:09:03")
+		(date "2027-01-01T03:43:36")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "45882610")
+			(name "GIT_HASH") "12bb999d")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 45882610")
+					(value "Git commit hash: 12bb999d")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 45882610")
+					(value "Git commit hash: 12bb999d")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 45882610")
+					(value "Git commit hash: 12bb999d")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 45882610")
+					(value "Git commit hash: 12bb999d")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 45882610")
+					(value "Git commit hash: 12bb999d")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 45882610")
+					(value "Git commit hash: 12bb999d")
 				)
 				(comment
 					(number "4")
@@ -2058,6 +2058,78 @@
 				(tstamps "/d36964e5-9373-47ae-95a7-088f8df77199/")
 			)
 			(tstamps "e236fe20-ccf7-4473-a7b9-c37cbc6848ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D12")
+			(value "USBLC6-2SC6")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(datasheet "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+			(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			(fields
+				(field
+					(name "IPN") "U-011")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+				(field
+					(name "Description") "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(libsource
+				(lib "Power_Protection")
+				(part "USBLC6-2SC6")
+				(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(property
+				(name "IPN")
+				(value "U-011")
+			)
+			(property
+				(name "Sheetname")
+				(value "MIDI")
+			)
+			(property
+				(name "Sheetfile")
+				(value "pico.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb ethernet video")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/MIDI/")
+				(tstamps "/d36964e5-9373-47ae-95a7-088f8df77199/")
+			)
+			(tstamps "7c97381f-2b06-4590-b0f6-87f560cd2ac6")
 			(units
 				(unit
 					(name "A")
@@ -4590,8 +4662,8 @@
 			)
 			(libsource
 				(lib "Device")
-				(part "RotaryEncoder_Switch")
-				(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch")
+				(part "RotaryEncoder_Switch_MP")
+				(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin")
 			)
 			(property
 				(name "Notes")
@@ -4636,6 +4708,9 @@
 							(num "B")
 						)
 						(pin
+							(num "MP")
+						)
+						(pin
 							(num "S1")
 						)
 						(pin
@@ -4665,8 +4740,8 @@
 			)
 			(libsource
 				(lib "Device")
-				(part "RotaryEncoder_Switch")
-				(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch")
+				(part "RotaryEncoder_Switch_MP")
+				(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin")
 			)
 			(property
 				(name "Notes")
@@ -4709,6 +4784,9 @@
 						)
 						(pin
 							(num "B")
+						)
+						(pin
+							(num "MP")
 						)
 						(pin
 							(num "S1")
@@ -6291,6 +6369,65 @@
 					(pins
 						(pin
 							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D13")
+			(value "PESD5V0S2BT")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://assets.nexperia.com/documents/data-sheet/PESD5V0S2BT-Q.pdf")
+			(description "Dual bidirectional ESD protection diode, 5 V, SOT-23")
+			(fields
+				(field
+					(name "IPN") "D-011")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/PESD5V0S2BT-Q.pdf")
+				(field
+					(name "Description") "Dual bidirectional ESD protection diode, 5 V, SOT-23")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_TVS_Dual_AAC")
+				(description "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			)
+			(property
+				(name "IPN")
+				(value "D-011")
+			)
+			(property
+				(name "Sheetname")
+				(value "Audio")
+			)
+			(property
+				(name "Sheetfile")
+				(value "audio.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode TVS thyrector")
+			)
+			(sheetpath
+				(names "/Audio/")
+				(tstamps "/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91/")
+			)
+			(tstamps "eeb46cba-faaf-4141-b732-8c24f12cbdb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
 						)
 						(pin
 							(num "2")
@@ -13139,6 +13276,42 @@
 		)
 		(libpart
 			(lib "Device")
+			(part "D_TVS_Dual_AAC")
+			(description "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_TVS_Dual_AAC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "common")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
 			(part "L")
 			(description "Inductor")
 			(footprints
@@ -13320,8 +13493,8 @@
 		)
 		(libpart
 			(lib "Device")
-			(part "RotaryEncoder_Switch")
-			(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch")
+			(part "RotaryEncoder_Switch_MP")
+			(description "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin")
 			(footprints
 				(fp "RotaryEncoder*Switch*")
 			)
@@ -13329,7 +13502,7 @@
 				(field
 					(name "Reference") "SW")
 				(field
-					(name "Value") "RotaryEncoder_Switch")
+					(name "Value") "RotaryEncoder_Switch_MP")
 				(field
 					(name "Footprint")
 				)
@@ -13337,7 +13510,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Rotary encoder, dual channel, incremental quadrate outputs, with switch")
+					(name "Description") "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin")
 			)
 			(pins
 				(pin
@@ -13353,6 +13526,11 @@
 				(pin
 					(num "C")
 					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "MP")
+					(name "MP")
 					(type "passive")
 				)
 				(pin
@@ -16174,6 +16352,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D12")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "passive")
+			)
+			(node
 				(ref "J14")
 				(pin "3")
 				(pinfunction "Pin_3_3")
@@ -16948,6 +17132,12 @@
 			(name "/Audio/GND_out")
 			(class "CM4")
 			(node
+				(ref "D13")
+				(pin "3")
+				(pinfunction "common_3")
+				(pintype "passive")
+			)
+			(node
 				(ref "J19")
 				(pin "S")
 				(pintype "passive")
@@ -17259,6 +17449,50 @@
 		)
 		(net
 			(code "43")
+			(name "/Audio/out_L")
+			(class "CM4")
+			(node
+				(ref "D13")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J19")
+				(pin "T")
+				(pintype "passive")
+			)
+			(node
+				(ref "J27")
+				(pin "52")
+				(pinfunction "out_L_52")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "44")
+			(name "/Audio/out_R")
+			(class "CM4")
+			(node
+				(ref "D13")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J20")
+				(pin "T")
+				(pintype "passive")
+			)
+			(node
+				(ref "J27")
+				(pin "48")
+				(pinfunction "out_R_48")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "45")
 			(name "/Connectivity/PRTPWR2")
 			(class "Default")
 			(node
@@ -17275,7 +17509,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "46")
 			(name "/Connectivity/USB_CM_N")
 			(class "USB Data")
 			(node
@@ -17292,7 +17526,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "47")
 			(name "/Connectivity/USB_CM_P")
 			(class "USB Data")
 			(node
@@ -17309,7 +17543,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "48")
 			(name "/Connectivity/USB_D_N")
 			(class "USB Data")
 			(node
@@ -17344,7 +17578,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "49")
 			(name "/Connectivity/USB_D_P")
 			(class "USB Data")
 			(node
@@ -17379,7 +17613,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "50")
 			(name "/Connectivity/USB_OUT_N")
 			(class "USB Data")
 			(node
@@ -17408,7 +17642,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "51")
 			(name "/Connectivity/USB_OUT_P")
 			(class "USB Data")
 			(node
@@ -17437,7 +17671,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "52")
 			(name "/Connectivity/USB_RP_N")
 			(class "USB Data")
 			(node
@@ -17453,7 +17687,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "53")
 			(name "/Connectivity/USB_RP_P")
 			(class "USB Data")
 			(node
@@ -17469,7 +17703,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "54")
 			(name "/Connectivity/USB_UP_N")
 			(class "USB Data")
 			(node
@@ -17486,7 +17720,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "55")
 			(name "/Connectivity/USB_UP_P")
 			(class "USB Data")
 			(node
@@ -17503,7 +17737,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "56")
 			(name "/Connectivity/VBUS")
 			(class "Power")
 			(node
@@ -17545,7 +17779,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "57")
 			(name "/Connectivity/nOCS2")
 			(class "Default")
 			(node
@@ -17562,7 +17796,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "58")
 			(name "/LEDs/RGB_DATA")
 			(class "Default")
 			(node
@@ -17578,7 +17812,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "59")
 			(name "/MIDI/A_EXP1")
 			(class "Default")
 			(node
@@ -17604,7 +17838,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "60")
 			(name "/MIDI/A_EXP2")
 			(class "Default")
 			(node
@@ -17630,7 +17864,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "61")
 			(name "/MIDI/EXP1_R")
 			(class "Default")
 			(node
@@ -17657,7 +17891,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "62")
 			(name "/MIDI/EXP1_T")
 			(class "Default")
 			(node
@@ -17684,7 +17918,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "63")
 			(name "/MIDI/EXP2_R")
 			(class "Default")
 			(node
@@ -17711,7 +17945,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "64")
 			(name "/MIDI/EXP2_T")
 			(class "Default")
 			(node
@@ -17738,7 +17972,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "65")
 			(name "/MIDI/EXT_MIDI_RX")
 			(class "Default")
 			(node
@@ -17755,7 +17989,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "66")
 			(name "/MIDI/EXT_MIDI_TX")
 			(class "Default")
 			(node
@@ -17771,7 +18005,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "67")
 			(name "/MIDI/I2C_SCL")
 			(class "Default")
 			(node
@@ -17799,7 +18033,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "68")
 			(name "/MIDI/I2C_SDA")
 			(class "Default")
 			(node
@@ -17827,7 +18061,95 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "69")
+			(name "/MIDI/MIDI_OUT_4")
+			(class "Default")
+			(node
+				(ref "D12")
+				(pin "3")
+				(pinfunction "I/O2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "4")
+				(pinfunction "I/O2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J26")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "R")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "RN")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "L3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "70")
+			(name "/MIDI/MIDI_OUT_5")
+			(class "Default")
+			(node
+				(ref "D12")
+				(pin "1")
+				(pinfunction "I/O1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "6")
+				(pinfunction "I/O1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J26")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "T")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "TN")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "71")
 			(name "/MIDI/QSPI_SCLK")
 			(class "Default")
 			(node
@@ -17844,7 +18166,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "72")
 			(name "/MIDI/QSPI_SD0")
 			(class "Default")
 			(node
@@ -17861,7 +18183,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "73")
 			(name "/MIDI/QSPI_SD1")
 			(class "Default")
 			(node
@@ -17878,7 +18200,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "74")
 			(name "/MIDI/QSPI_SD2")
 			(class "Default")
 			(node
@@ -17895,7 +18217,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "75")
 			(name "/MIDI/QSPI_SD3")
 			(class "Default")
 			(node
@@ -17912,7 +18234,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "76")
 			(name "/MIDI/QSPI_SS")
 			(class "Default")
 			(node
@@ -17939,7 +18261,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "77")
 			(name "/MIDI/ROT_GAIN_A")
 			(class "Default")
 			(node
@@ -17956,7 +18278,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "78")
 			(name "/MIDI/ROT_GAIN_B")
 			(class "Default")
 			(node
@@ -17973,7 +18295,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "79")
 			(name "/MIDI/ROT_VOL_A")
 			(class "Default")
 			(node
@@ -17990,7 +18312,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "80")
 			(name "/MIDI/ROT_VOL_B")
 			(class "Default")
 			(node
@@ -18007,7 +18329,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "81")
 			(name "/MIDI/SWCLK")
 			(class "Default")
 			(node
@@ -18024,7 +18346,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "82")
 			(name "/MIDI/SWD")
 			(class "Default")
 			(node
@@ -18041,7 +18363,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "83")
 			(name "/MIDI/SW_A")
 			(class "Default")
 			(node
@@ -18058,7 +18380,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "84")
 			(name "/MIDI/SW_B")
 			(class "Default")
 			(node
@@ -18075,7 +18397,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "85")
 			(name "/MIDI/SW_C")
 			(class "Default")
 			(node
@@ -18092,7 +18414,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "86")
 			(name "/MIDI/SW_D")
 			(class "Default")
 			(node
@@ -18109,7 +18431,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "87")
 			(name "/MIDI/SW_E")
 			(class "Default")
 			(node
@@ -18126,7 +18448,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "88")
 			(name "/MIDI/SW_F")
 			(class "Default")
 			(node
@@ -18143,7 +18465,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "89")
 			(name "/MIDI/SW_GAIN")
 			(class "Default")
 			(node
@@ -18160,7 +18482,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "90")
 			(name "/MIDI/SW_VOL")
 			(class "Default")
 			(node
@@ -18177,7 +18499,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "91")
 			(name "/MIDI/XIN")
 			(class "Default")
 			(node
@@ -18199,7 +18521,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "92")
 			(name "/MIDI/XOUT")
 			(class "Default")
 			(node
@@ -18215,7 +18537,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "93")
 			(name "/MIDI/~{USB_BOOT}")
 			(class "Default")
 			(node
@@ -18231,7 +18553,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "94")
 			(name "/Power Supply/fused")
 			(class "Power")
 			(node
@@ -18262,7 +18584,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "95")
 			(name "/Power Supply/polarity_checked")
 			(class "Power")
 			(node
@@ -18325,7 +18647,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "96")
 			(name "/Power Supply/switch")
 			(class "Power")
 			(node
@@ -18347,7 +18669,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "97")
 			(name "/Power Supply/unfused")
 			(class "Power")
 			(node
@@ -18368,7 +18690,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "98")
 			(name "GND")
 			(class "Default")
 			(node
@@ -18938,6 +19260,12 @@
 				(pintype "power_in")
 			)
 			(node
+				(ref "D12")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "D2")
 				(pin "1")
 				(pinfunction "K_1")
@@ -19195,6 +19523,12 @@
 			)
 			(node
 				(ref "SW1")
+				(pin "MP")
+				(pinfunction "MP_MP")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
 				(pin "S2")
 				(pinfunction "S2_S2")
 				(pintype "passive")
@@ -19209,6 +19543,12 @@
 				(ref "SW2")
 				(pin "C")
 				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "MP")
+				(pinfunction "MP_MP")
 				(pintype "passive")
 			)
 			(node
@@ -19381,7 +19721,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "99")
 			(name "Net-(C26-Pad1)")
 			(class "Default")
 			(node
@@ -19402,7 +19742,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "100")
 			(name "Net-(C30-Pad1)")
 			(class "Default")
 			(node
@@ -19417,7 +19757,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "101")
 			(name "Net-(C31-Pad1)")
 			(class "Default")
 			(node
@@ -19432,7 +19772,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "102")
 			(name "Net-(CM2-USB_OTG_ID)")
 			(class "Default")
 			(node
@@ -19459,7 +19799,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "103")
 			(name "Net-(D1-A)")
 			(class "Default")
 			(node
@@ -19482,7 +19822,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "104")
 			(name "Net-(D1-K)")
 			(class "Default")
 			(node
@@ -19504,7 +19844,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "105")
 			(name "Net-(D2-A)")
 			(class "Default")
 			(node
@@ -19526,7 +19866,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "106")
 			(name "Net-(D6-A)")
 			(class "Default")
 			(node
@@ -19542,7 +19882,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "107")
 			(name "Net-(D7-A)")
 			(class "Default")
 			(node
@@ -19558,7 +19898,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "108")
 			(name "Net-(D7-K)")
 			(class "Default")
 			(node
@@ -19575,7 +19915,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "109")
 			(name "Net-(J9-CC1)")
 			(class "Default")
 			(node
@@ -19591,7 +19931,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "110")
 			(name "Net-(J9-CC2)")
 			(class "Default")
 			(node
@@ -19607,7 +19947,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "111")
 			(name "Net-(J9-SHIELD)")
 			(class "Default")
 			(node
@@ -19623,7 +19963,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "112")
 			(name "Net-(J9-VBUS-PadA4)")
 			(class "Power")
 			(node
@@ -19657,7 +19997,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "113")
 			(name "Net-(J10-Shield)")
 			(class "Default")
 			(node
@@ -19673,7 +20013,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "114")
 			(name "Net-(J25-Pin_1)")
 			(class "Default")
 			(node
@@ -19705,7 +20045,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "115")
 			(name "Net-(J25-Pin_2)")
 			(class "Default")
 			(node
@@ -19731,7 +20071,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "116")
 			(name "Net-(J25-Pin_3)")
 			(class "Default")
 			(node
@@ -19760,102 +20100,6 @@
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
-			)
-		)
-		(net
-			(code "113")
-			(name "Net-(J26-Pin_1)")
-			(class "Default")
-			(node
-				(ref "J26")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "R")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "RN")
-				(pintype "passive")
-			)
-			(node
-				(ref "J4")
-				(pin "4")
-				(pintype "passive")
-			)
-			(node
-				(ref "L3")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "114")
-			(name "Net-(J26-Pin_3)")
-			(class "Default")
-			(node
-				(ref "J26")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "T")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "TN")
-				(pintype "passive")
-			)
-			(node
-				(ref "J4")
-				(pin "5")
-				(pintype "passive")
-			)
-			(node
-				(ref "L2")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "115")
-			(name "Net-(J27-out_L)")
-			(class "Default")
-			(node
-				(ref "J19")
-				(pin "T")
-				(pintype "passive")
-			)
-			(node
-				(ref "J27")
-				(pin "52")
-				(pinfunction "out_L_52")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "116")
-			(name "Net-(J27-out_R)")
-			(class "Default")
-			(node
-				(ref "J20")
-				(pin "T")
-				(pintype "passive")
-			)
-			(node
-				(ref "J27")
-				(pin "48")
-				(pinfunction "out_R_48")
-				(pintype "output")
 			)
 		)
 		(net
