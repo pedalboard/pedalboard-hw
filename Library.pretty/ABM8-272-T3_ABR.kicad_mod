@@ -244,7 +244,7 @@
 		(uuid "19f0a9aa-aa37-47e3-8051-43d2a5ae3b34")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/ABM8-272-T3_ABR.step"
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -252,7 +252,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 0 0 90)
 		)
 	)
 )

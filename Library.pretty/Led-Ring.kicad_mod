@@ -265,7 +265,7 @@
 		(uuid "dfe9b889-379e-40f6-9bb3-3c88f90d55e1")
 	)
 	(embedded_fonts no)
-	(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.00mm.3dshapes/PinHeader_2x02_P2.00mm_Vertical.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.00mm.3dshapes/PinHeader_2x02_P2.00mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

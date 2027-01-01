@@ -35,6 +35,8 @@
 - J27 is only the place for the sound card, the pin headers are in the parts list of the sound card
 - The build generates the files for assembly quotes (positions, parts list, assembly drawings)
 - Solder paste layers are in the zip files for the board makers
+- 3D models come from the KiCad 10 library where it has a suitable one, missing models are fixed
+- 3D model of the sound card updated, placed at the height of the soldered pin headers
 
 ## 4.0.0 - Pedalboard Display and USB - 2024.10.16
 

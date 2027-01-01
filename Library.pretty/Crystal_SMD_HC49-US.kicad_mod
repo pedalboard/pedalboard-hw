@@ -237,7 +237,7 @@
 		(uuid "cb9e88a7-6890-4b56-8abe-f1a286d09cb5")
 	)
 	(embedded_fonts no)
-	(model "${KISYS3DMOD}/Crystal.3dshapes/Crystal_SMD_HC49-SD.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_HC49-SD.step"
 		(offset
 			(xyz 0 0 0)
 		)

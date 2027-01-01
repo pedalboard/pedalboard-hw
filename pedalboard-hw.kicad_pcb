@@ -5887,7 +5887,7 @@
 			(uuid "0708b879-cefc-4f29-a646-9c1e3cdff8e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7329,7 +7329,7 @@
 			(uuid "cdb2d9e8-ca5a-4d84-8f8f-8153a4b63e54")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7985,7 +7985,7 @@
 			(uuid "e2703582-5756-4573-a472-5050765139d2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16719,7 +16719,7 @@
 			(uuid "e1bf4bc9-0b42-4e72-be98-df47dfe3437e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-1000P.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21604,15 +21604,15 @@
 			(uuid "af7f68a8-f8de-4036-8c10-33e2b6128eb8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/SO-8EP.STP"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm.step"
 			(offset
-				(xyz 0 0 0.9)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -25128,7 +25128,7 @@
 			(uuid "c4702315-0951-42f7-8f63-3db9310f287a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29039,7 +29039,7 @@
 			(uuid "63776d77-e5e5-4aab-b227-69f6e22349d0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Package_SO.3dshapes/SO-6L_10x3.84mm_P1.27mm.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SO-6L_10x3.84mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32458,7 +32458,7 @@
 			(uuid "dcd387b6-322b-4749-914b-8ef2cc6725d4")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35793,7 +35793,7 @@
 			(uuid "c79172dc-1413-4d5a-85eb-dfac5ab43cae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37778,7 +37778,7 @@
 			(uuid "1f2662b4-c16d-4145-bb05-a5fed1de8356")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1812_4532Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40777,7 +40777,7 @@
 			(uuid "88def08f-9ae7-4313-9b5b-49a714530109")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/SOIC_128JVSIQ_WIN.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45064,7 +45064,7 @@
 			(uuid "e83daef8-aa12-45ac-b00b-e3659beda533")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/ABM8-272-T3_ABR.step"
+		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45072,7 +45072,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -50124,7 +50124,7 @@
 			(uuid "a1c4fdaf-533b-44c1-b644-1a84551391bb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRN6045TA.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRN6045TA.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55887,7 +55887,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3d-models/pedalboard-soundcard-3D.step"
 			(offset
-				(xyz 57.25 57 7)
+				(xyz 57.27 56.87 2.63)
 			)
 			(scale
 				(xyz 1 1 1)
