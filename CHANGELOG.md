@@ -26,6 +26,7 @@
 - Two 1.6 mm holes (H17, H18) for a jig that positions the compute module connectors
 - J9 is a USB-C socket instead of Micro-USB (R34, R35 on the CC pins), D9 (USBLC6-2SC6) replaces U11
 - The power switch of the USB-A port is controlled by its own hub port
+- Button SW11 (rpiboot) connects nRPIBOOT of the compute module to ground, to flash it over USB (J9)
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
 - 10 µF capacitors are X5R, J6 is a Würth terminal, as built in v4.0.0
 - J27 is only the place for the sound card, the pin headers are in the parts list of the sound card
