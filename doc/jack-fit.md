@@ -1,63 +1,66 @@
-# Six switched jacks on mainboard 4.0.1-RC
+# 6.35 mm jacks: fit on the board and in the case
 
-**Try one genuine REAN NYS215 on a matching plated board before ordering six.** [The parts update][update] changes the supplier and drawing links. The footprint still has the earlier hole pattern. The unbranded jacks on the working 4.0.0 prototype give us a reference for the case.
+The six jacks J5, J8, J18, J19, J20 and J22 are **Neutrik NMJ6HCD2**. The REAN NYS215 is the alternative. Neither has been tested in an original Hammond 1590DD yet, see [Still to check](#still-to-check).
 
-| Dimension | [REAN drawing, rev. 1][r] | [Board][pcb] or [template][case] | What to check |
-| --- | ---: | ---: | --- |
-| Six pin holes | Ø1.50 | Ø1.40 | Ask the fabricator for the finished plated diameter and tolerance. |
-| Row spacing | 16.50 | 16.23 | Centering the part offsets each row by 0.135. |
-| Two steps along each row | 6.35 | 6.35 | Check the full six-pin pattern together. |
-| Panel opening | Ø11.4 | Ø10 | The locating shoulder of washer 5 is Ø10.8. It cannot seat in a nominal Ø10 opening. |
+All dimensions are in mm.
 
-All dimensions are in mm. The [drill file][drill] gives nominal sizes. We need the tab profile and finished holes to know whether the pins fit. The [catalog][rc] lists 8.2 to the PCB, while the end view shows 8 to the axis. Measure the actual center height before setting the case drawing.
+## Comparison
 
-## What to measure on the assembled 4.0.0
+| Dimension | [NMJ6HCD2][n] | [NYS215][r] | Board or [template][case] |
+| --- | ---: | ---: | ---: |
+| Pin holes | Ø1.40 | Ø1.50 | Ø1.40 |
+| Distance between the two rows | 16.23 | 16.50 | 16.23 |
+| Distance between the pins in a row | 6.35 | 6.35 | 6.35 |
+| Hole in the case | Ø11.4 | Ø11.4 | Ø11.4 |
+| Collar in front of the body | 3.0 | about 3.55, scaled from the drawing | 3.4 to the wall, calculated |
+| Body width | 18.2 | 20 | 20.2 between the closest jacks |
 
-With power disconnected, check the two expression jacks nearest the USB/MIDI rear. Leave the board and solder joints alone. A photo with a scale helps if a dimension is hidden.
+**NMJ6HCD2, first choice:** it matches the footprint, and its collar should fit in front of the wall. It is rated for more than 10,000 matings, the NYS215 for 1,000.
 
-1. On **J8 (left) and J5 (right)**, measure the actual cutout diameter if visible, case wall thickness and gap from the jack face to the inner wall. Photograph the washer and nut stack. Note whether a plug seats fully on both sides.
-2. Measure the axis from the **same top and rear edges** on each side. The template puts the axes 11.6 below the top, including a 1 mm jig correction. Note the distance from each socket center to the next if accessible.
-3. If the underside is visible, photograph one set of six pads square on. Record any board and drill revisions you have. A soldered hole cannot tell us its original finished diameter.
+**NYS215, alternative:** the pin holes of the board are 0.1 smaller than in the drawing, and the rows are 0.27 closer together. Try one on a spare board before ordering six. The collar can be slightly too long for a 1590DD. It is plastic, so sand off about 0.3 before soldering.
 
-## What to check on the NYS215 sample
+## Result on the 4.0.0 prototype
 
-Try all six pins at once on a spare unpopulated board or a plated test coupon with the same footprint and process. The body should sit flat without force. Compare with the recommended REAN pattern if it binds. Keep the current board intact.
+Measured on 30 December 2026, photo in [#42][photo]. The case is a clone of the 1590DD with the same wall thickness of 2.5. The jacks have no brand and look like copies of the NYS215.
 
-Try the supplied hardware on a separate panel sample of the measured thickness with the specified Ø11.4 cutout. Check the locating washer, thread engagement and a fully seated plug with the jack at board height. Then check both sides with the board centered. The existing Ø10 circle fits inside an Ø11.4 circle only within **0.70 mm center offset** before tolerances. Keep the case uncut until the stack fits.
+- The jacks fit on the board and in the case
+- The collar is 3.53 long and sits right against the inside of the wall, so the screw clamps the wall without pulling on the board
+- The walls of an original 1590DD lean in by about 2°. In the model, this leaves 3.6 at one edge of the collar and 3.2 at the other, so it can be tighter there
+- The holes in the sides were drilled by hand, so they don't confirm the template
 
-## Side layout
+## Positions in the case
 
-Face each side from outside with the top up. The [template][case] prints the same [front legend][legend] on both strips. Rear is left on the left strip and right on the right strip.
+Distance from the back edge of the case to the middle of the hole, as in the [template][case]. All holes are 11.6 below the top edge.
 
-| Distance from rear | 25 mm | 66 mm | 86.2 mm |
+| Side | 26.4 | 67.4 | 87.6 |
 | --- | --- | --- | --- |
 | Left | J8 EXP2 | J20 OUT R | J19 OUT L |
 | Right | J5 EXP1 | J18 IN R | J22 IN L |
 
-For the [PCB][pcb] origin at pad T, use Y(T) − 8.115 on the left and Y(T) + 8.115 on the right. Subtract 20 for the rear board edge. All six marks agree within 0.015 mm **if** that edge sits 3.10 mm from the rear of the strip.
+Left and right are seen from above, with the back of the case away from you. The jack axis is 8.14 from the row with the pins T, R and S.
 
-Check the closest pair at 20.2 mm pitch. REAN shows a 20 mm body width, leaving **0.2 mm nominal** between bodies. Try two samples together before committing the layout.
+## Check the contacts
 
-## Check the contacts with the board unpowered
+Do this without power, before the board goes into the case.
 
-1. Meter a loose jack with an isolated stereo TRS breakout. Each [normally closed contact][circuit] should open with a plug fully seated and close again on withdrawal. Check tip, ring and sleeve separately. An empty-jack test alone can miss reversed rows.
-2. Compare those six terminals with the [pad labels][cu]. On the earlier Neutrik drawing, T R S sit above TN RN SN with the mouth right in component view. Check the REAN terminals directly.
-3. On J5 and J8, trace the ring to the ADC input. J18 and J22 tip and ring should disconnect from their grounded normals on insertion. Check sleeve switching on J22 and J19 against the actual JP4 and JP3 settings.
+1. **Loose jack:** each [normally closed contact][circuit] opens when a plug is fully inserted, and closes again when it is pulled out. Check tip, ring and sleeve separately. A test without a plug can miss swapped rows
+2. **Pins on the board:** T, R and S are in one row, TN, RN and SN in the other. Compare them with the labels of the pads
+3. **Expression pedals J5 and J8:** the ring is connected to ground without a plug. With a plug, this connection opens
+4. **Inputs J18 and J22:** tip and ring are connected to the sleeve without a plug. With a plug, both connections open
+5. **Ground switching:** the sleeve contact SN of J19 goes to JP3, the one of J22 to JP4. Check them with the jumper setting you use
 
-## Earlier BOM references
+## Still to check
 
-[Row 17][bom] paired a [Neutrik NMJ6HCD2][n] value with a [Schurter 4833.2320][s] link. The Neutrik pin layout agrees with the board. Schurter shows Ø1.60 holes, 6.30 pitch and 16.20 row spacing. Its 11.2 circle and 6.5 plug entry are separate features. Use the drawing for the part in hand.
+- [ ] Put the board with NMJ6HCD2 jacks into an original 1590DD
+- [ ] The stepped washer sits in the 11.4 hole, and the screw grips well enough (about 2.8 of thread, calculated)
+- [ ] The height under the display board. The NMJ6HCD2 is 15.67 high, about 0.17 more than the jacks on the prototype
+- [ ] The hole positions, in [pedalboard-case#43](https://github.com/pedalboard/pedalboard-case/issues/43)
+- [ ] One NYS215 in the same case, as the alternative
 
-[update]: https://github.com/pedalboard/pedalboard-hw/pull/48/files
-[r]: https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1
-[rc]: https://www.rean-connectors.com/en/product/nys215
-[bom]: https://github.com/pedalboard/pedalboard-hw/blob/209924a3d3f5743e8ba88685d6ff0ba07cc27fae/latest/BoM/Generic/pedalboard-hw-bom.csv#L18
-[pcb]: https://github.com/pedalboard/pedalboard-hw/blob/1bd1a53309076af3fa2dbface91df6875526c425/pedalboard-hw.kicad_pcb#L3453-L3945
-[drill]: https://github.com/pedalboard/pedalboard-hw/blob/209924a3d3f5743e8ba88685d6ff0ba07cc27fae/latest/Gerbers_and_Drill/pedalboard-hw-drill.drl#L440-L476
-[cu]: https://github.com/pedalboard/pedalboard-hw/blob/209924a3d3f5743e8ba88685d6ff0ba07cc27fae/latest/Gerbers_and_Drill/pedalboard-hw-F_Cu.gbr#L883-L899
-[case]: https://github.com/pedalboard/pedalboard-case/blob/02a0683fc313dc0a80d9ff47aa4655732aa83e83/parts/side-panel-template.py#L26-L100
-[legend]: https://github.com/pedalboard/pedalboard-case/blob/02a0683fc313dc0a80d9ff47aa4655732aa83e83/parts/side-panel-template.py#L226-L251
+Based on the fit check by [epistemedeus](https://github.com/epistemedeus) in [#42](https://github.com/pedalboard/pedalboard-hw/pull/42).
+
 [n]: https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3
+[r]: https://www.rean-connectors.com/media/9011/download/nys-215.pdf?v=1
 [circuit]: https://www.neutrik.com/media/8557/download/jacks---circuits.pdf?v=1
-[s]: https://www.schurter.com/en/datasheet/typ_4833.2320.pdf#page=2
-
+[case]: https://github.com/pedalboard/pedalboard-case/blob/main/parts/side-panel-template.py
+[photo]: https://github.com/pedalboard/pedalboard-hw/pull/42#issuecomment-8234172725
