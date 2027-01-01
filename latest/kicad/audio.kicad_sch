@@ -6116,16 +6116,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 185.42) (xy 157.48 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05f54b6c-780f-4374-a960-8f86d5ebb4b6")
-	)
-	(wire
-		(pts
 			(xy 25.4 120.65) (xy 25.4 128.27)
 		)
 		(stroke
@@ -6283,16 +6273,6 @@
 			(type default)
 		)
 		(uuid "1ae39773-db9b-4e49-919a-6006e1baee35")
-	)
-	(wire
-		(pts
-			(xy 74.93 156.21) (xy 142.24 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b6c25b5-83a4-4a62-9c52-30540e8bb313")
 	)
 	(wire
 		(pts
@@ -6853,16 +6833,6 @@
 			(type default)
 		)
 		(uuid "642c2cb6-119e-4f40-94b8-2a9550bb1115")
-	)
-	(wire
-		(pts
-			(xy 74.93 180.34) (xy 154.94 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "645a3eb0-866a-42e2-9c1f-df55263edc6a")
 	)
 	(wire
 		(pts
@@ -7643,16 +7613,6 @@
 			(type default)
 		)
 		(uuid "cc6f6a09-cb43-47e0-b28a-333acb4f55d8")
-	)
-	(wire
-		(pts
-			(xy 74.93 161.29) (xy 139.7 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce4ca2a8-a632-477d-9590-eadd890b29d3")
 	)
 	(wire
 		(pts
@@ -11953,6 +11913,350 @@
 				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91"
 					(reference "JP5")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 161.29) (xy 101.6 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bcbc76c-3cbe-4d6e-b6f8-4b46f8747761")
+	)
+	(wire
+		(pts
+			(xy 121.92 161.29) (xy 139.7 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c11406a7-b1ca-4eb2-a1f8-4cdb560e007b")
+	)
+	(label "jack_R-"
+		(at 86.36 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d0ec35a-d985-4f7e-806d-317ca7c50f0b")
+	)
+	(wire
+		(pts
+			(xy 74.93 156.21) (xy 101.6 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee971506-a075-4048-aafc-a9ab06e5f06a")
+	)
+	(wire
+		(pts
+			(xy 121.92 156.21) (xy 142.24 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f436590-dd0e-488d-97e6-8199a4aebbd4")
+	)
+	(label "jack_R+"
+		(at 86.36 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2c35b45-11f6-4e9f-a9f4-442a078c9827")
+	)
+	(wire
+		(pts
+			(xy 78.74 153.67) (xy 101.6 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf6a8b93-c877-4c7d-b636-a90129fcaf72")
+	)
+	(junction
+		(at 78.74 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7fad93c-53c7-4128-9919-abcf2d7cd8bf")
+	)
+	(sheet
+		(at 101.6 151.13)
+		(size 20.32 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1cef8fe6-4554-413f-8a2c-4e6d479f978e")
+		(property "Sheetname" "Input Buffer R"
+			(at 101.6 150.418 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "input-buffer.kicad_sch"
+			(at 101.6 163.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN+" input
+			(at 101.6 156.21 180)
+			(uuid "78157d78-5ee9-4100-9230-3a1f83d6bb67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT+" output
+			(at 121.92 156.21 0)
+			(uuid "5c993c2e-26e5-4b8a-8cd8-a896feb0d846")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN-" input
+			(at 101.6 161.29 180)
+			(uuid "30648875-031a-4d21-9dd3-a706793cd155")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT-" output
+			(at 121.92 161.29 0)
+			(uuid "7b063891-a693-45f6-94c1-0acc40e6700f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND_IN" passive
+			(at 101.6 153.67 180)
+			(uuid "42d08d28-4a00-473b-8b5b-5e40dd82134c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pedalboard-hw"
+				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91"
+					(page "7")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 185.42) (xy 101.6 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa810202-c875-4ad5-87e6-8a041fd186da")
+	)
+	(wire
+		(pts
+			(xy 121.92 185.42) (xy 157.48 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cba19ec-5a33-42c0-8119-590a8bc833d9")
+	)
+	(label "jack_L-"
+		(at 86.36 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0615a3c-516c-4330-b5e4-c0b5ee25c000")
+	)
+	(wire
+		(pts
+			(xy 74.93 180.34) (xy 101.6 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "497a9abd-aee0-4511-8ddb-702adee38f8f")
+	)
+	(wire
+		(pts
+			(xy 121.92 180.34) (xy 154.94 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fafc7ae-1479-4cc5-b191-0a11cb4b7b77")
+	)
+	(label "jack_L+"
+		(at 86.36 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7618f191-c551-4f46-bda7-4c023d6ccf7a")
+	)
+	(wire
+		(pts
+			(xy 78.74 177.8) (xy 101.6 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "684797d1-678b-4ddf-aa45-f9974946dcf2")
+	)
+	(junction
+		(at 78.74 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50273afb-df73-4279-941f-42ea27e18b8b")
+	)
+	(sheet
+		(at 101.6 175.26)
+		(size 20.32 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "94759e5b-54b4-404a-a477-6595567623ea")
+		(property "Sheetname" "Input Buffer L"
+			(at 101.6 174.548 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "input-buffer.kicad_sch"
+			(at 101.6 187.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN+" input
+			(at 101.6 180.34 180)
+			(uuid "a84bb626-6025-48ff-99b2-9ed4f5a1c9c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT+" output
+			(at 121.92 180.34 0)
+			(uuid "13edebfd-56c3-4ed0-ac05-82af6bcda0a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN-" input
+			(at 101.6 185.42 180)
+			(uuid "df28f070-5152-45a3-867f-3071e8bc75b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT-" output
+			(at 121.92 185.42 0)
+			(uuid "92bf54d6-c7f2-4f7f-b0d4-36e0b2e8593f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND_IN" passive
+			(at 101.6 177.8 180)
+			(uuid "11102997-2be0-4c1d-b7af-dc427e369bd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pedalboard-hw"
+				(path "/df521c2a-9827-4355-b809-366f4b88d5d7/6bd0afd4-cd8b-4c1d-a236-891eed0b2d91"
+					(page "8")
 				)
 			)
 		)

@@ -1,4 +1,4 @@
-### Module positions - created on Fri 01 Jan 2027 14:24:37  ###
+### Module positions - created on Fri 01 Jan 2027 16:07:59  ###
 ### Printed by KiBot
 ## Unit = mm, Angle = deg.
 ## Side : top
@@ -57,6 +57,20 @@ C51      1n                         C_0805_2012Metric                           
 C52      100n                       C_0805_2012Metric                                                      124.8944   86.4944    -90.0000   top   
 C53      100n                       C_0805_2012Metric                                                      129.1944   106.9944   90.0000    top   
 C54      100n                       C_0805_2012Metric                                                      17.8944    77.7444    180.0000   top   
+C55      100n                       C_0805_2012Metric                                                      147.1444   64.0944    180.0000   top   
+C56      100n                       C_0805_2012Metric                                                      147.1444   62.0944    180.0000   top   
+C57      10u                        C_0805_2012Metric                                                      139.4944   67.8444    0.0000     top   
+C58      10u                        C_0805_2012Metric                                                      139.4944   58.3444    0.0000     top   
+C59      10u                        C_0805_2012Metric                                                      141.2944   55.7944    180.0000   top   
+C60      100n                       C_0805_2012Metric                                                      132.4944   67.8444    180.0000   top   
+C61      10u                        C_0805_2012Metric                                                      144.7944   53.7944    180.0000   top   
+C62      100n                       C_0805_2012Metric                                                      147.1444   43.0944    180.0000   top   
+C63      100n                       C_0805_2012Metric                                                      147.1444   41.0944    180.0000   top   
+C64      10u                        C_0805_2012Metric                                                      139.4944   46.8444    0.0000     top   
+C65      10u                        C_0805_2012Metric                                                      139.4944   37.3444    0.0000     top   
+C66      10u                        C_0805_2012Metric                                                      141.2944   34.7944    180.0000   top   
+C67      100n                       C_0805_2012Metric                                                      132.4944   46.8444    180.0000   top   
+C68      10u                        C_0805_2012Metric                                                      144.7944   32.7944    180.0000   top   
 CM1      DF40C-100DS-0.4V           CM-Socket_DF40C-100DS_Pins1-100                                        71.4544    45.9944    180.0000   top   
 CM2      DF40C-100DS-0.4V           CM-Socket_DF40C-100DS_Pins101-200                                      37.5344    45.9944    180.0000   top   
 D1       SM4007                     D_SOD-123F                                                             65.6560    89.0730    -90.0000   top   
@@ -68,6 +82,8 @@ D6       LED G                      LED_0805_2012Metric                         
 D7       LED R                      LED_0805_2012Metric                                                    87.0844    53.2419    -90.0000   top   
 D8       USBLC6-2SC6                SOT-23-6                                                               32.9944    94.6444    0.0000     top   
 D9       USBLC6-2SC6                SOT-23-6                                                               9.8944     74.9944    0.0000     top   
+D10      USBLC6-2SC6                SOT-23-6                                                               143.3944   63.0944    180.0000   top   
+D11      USBLC6-2SC6                SOT-23-6                                                               143.3944   42.0944    180.0000   top   
 D12      USBLC6-2SC6                SOT-23-6                                                               68.6644    87.4444    90.0000    top   
 D13      PESD5V0S2BT                SOT-23                                                                 27.4944    18.1944    -45.0000   top   
 F1       Polyfuse 1.5A              Fuse_1812_4532Metric                                                   148.0644   103.2844   180.0000   top   
@@ -150,6 +166,24 @@ R32      1K                         R_0805_2012Metric                           
 R33      470K                       R_0805_2012Metric                                                      13.6944    77.7444    0.0000     top   
 R34      5K1                        R_0805_2012Metric                                                      17.3944    71.5944    180.0000   top   
 R35      5K1                        R_0805_2012Metric                                                      13.7944    71.5944    180.0000   top   
+R36      1M                         R_0805_2012Metric                                                      143.3944   65.8444    0.0000     top   
+R37      1M                         R_0805_2012Metric                                                      143.3944   60.3444    0.0000     top   
+R38      1K                         R_0805_2012Metric                                                      139.4944   64.0944    180.0000   top   
+R39      1K                         R_0805_2012Metric                                                      139.4944   62.0944    180.0000   top   
+R40      27R                        R_0805_2012Metric                                                      135.9944   67.8444    0.0000     top   
+R41      27R                        R_0805_2012Metric                                                      135.9944   58.3444    0.0000     top   
+R42      27R                        R_0805_2012Metric                                                      148.2944   53.7944    180.0000   top   
+R43      36K                        R_0805_2012Metric                                                      148.2944   55.7944    180.0000   top   
+R44      36K                        R_0805_2012Metric                                                      144.7944   55.7944    180.0000   top   
+R45      1M                         R_0805_2012Metric                                                      143.3944   44.8444    0.0000     top   
+R46      1M                         R_0805_2012Metric                                                      143.3944   39.3444    0.0000     top   
+R47      1K                         R_0805_2012Metric                                                      139.4944   43.0944    180.0000   top   
+R48      1K                         R_0805_2012Metric                                                      139.4944   41.0944    180.0000   top   
+R49      27R                        R_0805_2012Metric                                                      135.9944   46.8444    0.0000     top   
+R50      27R                        R_0805_2012Metric                                                      135.9944   37.3444    0.0000     top   
+R51      27R                        R_0805_2012Metric                                                      148.2944   32.7944    180.0000   top   
+R52      36K                        R_0805_2012Metric                                                      148.2944   34.7944    180.0000   top   
+R53      36K                        R_0805_2012Metric                                                      144.7944   34.7944    180.0000   top   
 SW1      24P/R 24mm                 RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles   42.2444    99.4944    0.0000     top   
 SW2      24P/R 24mm                 RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles   117.2444   99.4944    0.0000     top   
 SW3      Micro Button               SW_SPST_B3U-1000P                                                      73.5044    77.3444    90.0000    top   
@@ -171,6 +205,8 @@ U8       FSUSB42MUX                 TSSOP-10_3x3mm_P0.5mm                       
 U9       USB2514B_Bi                QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm                                    34.1844    85.0344    -90.0000   top   
 U10      AP2553W6                   SOT-23-6                                                               55.0870    79.1174    90.0000    top   
 U12      AT24CS01-STUM              SOT-23-5                                                               127.9944   86.4944    180.0000   top   
+U13      OPA2320                    SOIC-8_3.9x4.9mm_P1.27mm                                               134.9944   63.0944    90.0000    top   
+U14      OPA2320                    SOIC-8_3.9x4.9mm_P1.27mm                                               134.9944   42.0944    90.0000    top   
 Y1       Crystal_Small              Crystal_SMD_5032-2Pin_5.0x3.2mm                                        49.0344    82.8744    -90.0000   top   
 Y2       ABM8-272-T3                ABM8-272-T3_ABR                                                        98.0476    76.8476    90.0000    top   
 ## End
