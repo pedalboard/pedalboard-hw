@@ -3670,7 +3670,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Pedalboard Library:HiFi Berry DAC ADC+"
+			(property "Footprint" "Pedalboard Library:Pedalboard_Soundcard"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

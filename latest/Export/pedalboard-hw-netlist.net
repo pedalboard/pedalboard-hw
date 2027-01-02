@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-01T17:38:29")
+		(date "2027-01-02T13:29:04")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "63b66abb")
+			(name "GIT_HASH") "fdec7564")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -316,7 +316,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -364,7 +364,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: 63b66abb")
+					(value "Git commit hash: fdec7564")
 				)
 				(comment
 					(number "4")
@@ -18704,7 +18704,7 @@
 				(field
 					(name "Value") "Sound Card")
 				(field
-					(name "Footprint") "Pedalboard Library:HiFi Berry DAC ADC+")
+					(name "Footprint") "Pedalboard Library:Pedalboard_Soundcard")
 				(field
 					(name "Datasheet") "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-adc-pro/")
 				(field

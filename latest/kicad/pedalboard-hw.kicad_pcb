@@ -142,7 +142,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "63b66abb")
+	(property "GIT_HASH" "fdec7564")
 	(property "REVISION" "dev")
 	(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm"
 		(layer "F.Cu")
@@ -1238,15 +1238,15 @@
 			(uuid "4b471b54-1c33-4fdf-96a1-ab1cb9311d7c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/cm-min.step"
+		(model "${KIPRJMOD}/3d-models/CM4-outline.step"
 			(offset
-				(xyz 52.5 -3.5 2)
+				(xyz 16.5 24 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -23543,15 +23543,15 @@
 			(uuid "fdb4ce55-151a-4fd0-8804-7d354248f3ee")
 		)
 		(embedded_fonts no)
-		(model "./3d-models/DF40C-100DS.stp"
+		(model "${KIPRJMOD}/3d-models/DF40C-100DS-outline.step"
 			(offset
-				(xyz 0 -6.12 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -38857,15 +38857,15 @@
 			(uuid "1a413d25-c710-40e0-8c8b-b7a30f75f0c5")
 		)
 		(embedded_fonts no)
-		(model "./3d-models/DF40C-100DS.stp"
+		(model "${KIPRJMOD}/3d-models/DF40C-100DS-outline.step"
 			(offset
-				(xyz 0 -6.12 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -39464,15 +39464,15 @@
 			(uuid "8b6842ec-b167-4bc8-98d1-af276f4b5fea")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/B3B-PH-SM4-TB(LF)(SN)--3DModel-STEP-269445.STEP"
+		(model "${KIPRJMOD}/3d-models/JST_PH_B3B-PH-SM4-TB.step"
 			(offset
-				(xyz 0 1.75 0)
+				(xyz -4.975 4.225 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -180)
+				(xyz -90 0 0)
 			)
 		)
 	)
@@ -51513,9 +51513,9 @@
 			(uuid "c3a956c2-c7c4-4d31-bb46-f6f9c48a1d56")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/B4B-PH-SM4-TB (LF)(SN).STEP"
+		(model "${KIPRJMOD}/3d-models/JST_PH_B4B-PH-SM4-TB.step"
 			(offset
-				(xyz 0 1.75 0)
+				(xyz -5.975 5.225 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53168,7 +53168,7 @@
 			(uuid "e0160cd8-3077-45c9-bb02-e32c9c0bfc00")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/spacer.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53314,7 +53314,7 @@
 			(uuid "ca6c0a0c-5115-40d3-b73c-22e0aa6b70fd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/spacer.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53460,7 +53460,7 @@
 			(uuid "c00baa35-2b28-4309-8bb4-eb10272d51bb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/spacer.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53606,7 +53606,7 @@
 			(uuid "7778d044-6227-4e66-b7cf-59892bf83077")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/spacer.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53752,7 +53752,7 @@
 			(uuid "1a62bd71-a576-46b3-974c-d886ae6dc057")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/spacer.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54344,7 +54344,7 @@
 			(uuid "39ae9e42-da4c-4b16-8709-fa3f72bf7804")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/spacer.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 			(offset
 				(xyz 0 0 0)
 			)
