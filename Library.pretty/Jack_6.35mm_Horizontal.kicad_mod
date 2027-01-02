@@ -431,15 +431,15 @@
 		(uuid "03413959-a55b-425e-afac-f7e0956f8ebf")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+	(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 		(offset
-			(xyz 16.5 -8 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )

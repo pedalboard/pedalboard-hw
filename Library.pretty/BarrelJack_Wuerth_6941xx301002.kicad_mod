@@ -297,9 +297,9 @@
 		(uuid "5d39fec5-4085-460d-88ff-a1f403366a77")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/694106301002 (rev1).stp"
+	(model "${KIPRJMOD}/3d-models/power-jack.step"
 		(offset
-			(xyz 0 -10 5)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)

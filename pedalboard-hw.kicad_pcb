@@ -4533,15 +4533,15 @@
 			(uuid "95be1e70-4321-4a36-9b84-f07b6d65259d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+		(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 			(offset
-				(xyz 16.5 -8 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -5026,15 +5026,15 @@
 			(uuid "f4b1c1b9-59f9-425d-8ab9-0f527c071b90")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+		(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 			(offset
-				(xyz 16.5 -8 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -5527,9 +5527,9 @@
 			(uuid "466ba4f7-e265-4a32-8ee1-8d630aef11e8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/694106301002 (rev1).stp"
+		(model "${KIPRJMOD}/3d-models/power-jack.step"
 			(offset
-				(xyz 0 -10 5)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11322,15 +11322,15 @@
 			(uuid "43f5454d-dfdd-40f7-8a4c-652b7214d462")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+		(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 			(offset
-				(xyz 16.5 -8 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -11815,15 +11815,15 @@
 			(uuid "9625ec1e-1369-4fc0-9d35-689828a78474")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+		(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 			(offset
-				(xyz 16.5 -8 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -15374,9 +15374,9 @@
 			(uuid "d413eb5e-0a3d-4702-935b-0350532a44e7")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+		(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 			(offset
-				(xyz 0 0 1.75)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18234,15 +18234,15 @@
 			(uuid "a6b40ed0-d184-47a8-bab8-92f005a8567a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+		(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 			(offset
-				(xyz 16.5 -8 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -20835,15 +20835,15 @@
 			(uuid "826f2a66-bae5-4ebe-9b3a-1cada0517873")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/EC11E-05SW.STEP"
+		(model "${KIPRJMOD}/3d-models/encoder.step"
 			(offset
-				(xyz 7.4 -2.3 -12)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -26666,15 +26666,15 @@
 			(uuid "336358c6-f264-45fe-99e1-76c43739768c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/3-D NMJ6HCD2.stp"
+		(model "${KIPRJMOD}/3d-models/jack-6.35mm.step"
 			(offset
-				(xyz 16.5 -8 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -27916,9 +27916,9 @@
 			(uuid "8b0787d2-aed0-4879-972b-f145f51033ca")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+		(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 			(offset
-				(xyz 0 0 1.75)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40257,9 +40257,9 @@
 			(uuid "04fcc2b6-ca80-4c64-848e-4cac5646f312")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+		(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 			(offset
-				(xyz 0 0 1.75)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41722,9 +41722,9 @@
 			(uuid "64a6fb26-6766-433c-a9d7-b15533ad168f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+		(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 			(offset
-				(xyz 0 0 1.75)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -42788,9 +42788,9 @@
 			(uuid "225f3206-808e-47ec-9bdb-47e9c24a04a5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+		(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 			(offset
-				(xyz 0 0 1.75)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -46854,15 +46854,15 @@
 			(uuid "de1a8dad-6da8-4030-b674-d6afecd3a2a8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/EC11E-05SW.STEP"
+		(model "${KIPRJMOD}/3d-models/encoder.step"
 			(offset
-				(xyz 7.4 -2.3 -12)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -47282,9 +47282,9 @@
 			(uuid "423e3b4a-dae9-4eaf-a260-2503a12d7781")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+		(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 			(offset
-				(xyz 0 0 1.75)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
