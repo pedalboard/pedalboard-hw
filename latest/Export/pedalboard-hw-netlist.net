@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-hw/pedalboard-hw/pedalboard-hw.kicad_sch")
-		(date "2027-01-02T13:29:04")
+		(date "2027-01-02T14:07:08")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "fdec7564")
+			(name "GIT_HASH") "e50f66e0")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -316,7 +316,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
@@ -364,7 +364,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit hash: fdec7564")
+					(value "Git commit hash: e50f66e0")
 				)
 				(comment
 					(number "4")
