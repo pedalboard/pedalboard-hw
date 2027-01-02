@@ -735,15 +735,15 @@
 		(uuid "58f92630-3b05-47d2-8e1a-85b4cbd1af06")
 	)
 	(embedded_fonts no)
-	(model "./3d-models/DF40C-100DS.stp"
+	(model "${KIPRJMOD}/3d-models/DF40C-100DS-outline.step"
 		(offset
-			(xyz 0 -6.12 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 0)
+			(xyz 0 0 0)
 		)
 	)
 )

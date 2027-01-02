@@ -402,15 +402,15 @@
 		(uuid "50a6f051-f11b-488e-870c-6872a96007d6")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/B3B-PH-SM4-TB(LF)(SN)--3DModel-STEP-269445.STEP"
+	(model "${KIPRJMOD}/3d-models/JST_PH_B3B-PH-SM4-TB.step"
 		(offset
-			(xyz 0 1.75 0)
+			(xyz -4.975 4.225 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 -180)
+			(xyz -90 0 0)
 		)
 	)
 )

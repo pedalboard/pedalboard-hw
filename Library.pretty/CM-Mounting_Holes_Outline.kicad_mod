@@ -175,15 +175,15 @@
 		(uuid "bbef7c9c-3baf-44f1-a3db-387df8539077")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/cm-min.step"
+	(model "${KIPRJMOD}/3d-models/CM4-outline.step"
 		(offset
-			(xyz 52.5 -3.5 2)
+			(xyz 16.5 24 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )
