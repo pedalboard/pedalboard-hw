@@ -24,7 +24,7 @@ color([0.16, 0.16, 0.17]) difference() {
     along_y(hole_d, front - 1, -3.5);
 }
 
-color([0.8, 0.8, 0.78]) {
+color([0.55, 0.55, 0.53]) {
     along_y(pin_d, front + 1, -3.4);
     translate([-1.5, -0.4, -4]) cube([3, 0.8, 4]);
     translate([-1.25, -6.2, -4]) cube([2.5, 0.8, 4]);

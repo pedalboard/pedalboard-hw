@@ -23,9 +23,9 @@ color([0.16, 0.16, 0.17]) difference() {
     along_x(6.5, 0, 30);
 }
 
-color([0.75, 0.75, 0.77]) difference() {
+color([0.55, 0.55, 0.57]) difference() {
     along_x(collar_d, body_x[1], collar_end);
     along_x(8.3, 0, 30);
 }
 
-color([0.8, 0.8, 0.78]) for (x = [0, 6.35, 12.7], y = [0, -16.23]) translate([x - 0.5, y - 0.25, -4]) cube([1, 0.5, 4]);
+color([0.55, 0.55, 0.53]) for (x = [0, 6.35, 12.7], y = [0, -16.23]) translate([x - 0.5, y - 0.25, -4]) cube([1, 0.5, 4]);
