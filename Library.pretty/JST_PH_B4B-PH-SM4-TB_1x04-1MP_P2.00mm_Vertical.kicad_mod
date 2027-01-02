@@ -447,9 +447,9 @@
 		(uuid "13d81004-755c-4d7d-8e16-7f9075238196")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/B4B-PH-SM4-TB (LF)(SN).STEP"
+	(model "${KIPRJMOD}/3d-models/JST_PH_B4B-PH-SM4-TB.step"
 		(offset
-			(xyz 0 1.75 0)
+			(xyz -5.975 5.225 0)
 		)
 		(scale
 			(xyz 1 1 1)

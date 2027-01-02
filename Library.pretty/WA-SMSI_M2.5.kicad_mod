@@ -93,7 +93,7 @@
 		(uuid "804ff500-162b-4cce-94ca-394231c2a810")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/spacer.stp"
+	(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMSI-M2.5_H2.7mm_9774027151.step"
 		(offset
 			(xyz 0 0 0)
 		)

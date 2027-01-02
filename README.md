@@ -27,3 +27,9 @@ Mainboard for processing audio and/or MIDI data on a pedalboard.
 ## License
 
 [![OSHWA Certified](https://img.shields.io/badge/OSHWA-CH000023-blue)](https://certification.oshwa.org/ch000023.html) [![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-green)](LICENSE.txt)
+
+### Parts by others
+
+`Library.pretty` and `pedalboard.kicad_sym` contain symbols and footprints of the [KiCad libraries](https://www.kicad.org/libraries/license/), some of them changed. They are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), with the KiCad exception for designs that use them. The footprints of the compute module sockets are based on the CM4IO board by [Raspberry Pi](https://www.raspberrypi.com/licensing/).
+
+3D models: see [3d-models/README.md](3d-models/README.md).
