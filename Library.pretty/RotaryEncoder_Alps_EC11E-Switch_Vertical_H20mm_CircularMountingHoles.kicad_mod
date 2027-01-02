@@ -381,15 +381,15 @@
 		(uuid "87f8f3ac-e784-4ffe-97a3-d8efbcca496c")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/EC11E-05SW.STEP"
+	(model "${KIPRJMOD}/3d-models/encoder.step"
 		(offset
-			(xyz 7.4 -2.3 -12)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 90)
+			(xyz 0 0 0)
 		)
 	)
 )

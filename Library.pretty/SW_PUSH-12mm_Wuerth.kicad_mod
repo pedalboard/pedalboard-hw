@@ -258,9 +258,9 @@
 		(uuid "b445929d-c40b-4bea-82c8-808ecd3e6946")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/WE-tact-button.stp"
+	(model "${KIPRJMOD}/3d-models/tactile-button-12mm.step"
 		(offset
-			(xyz 0 0 1.75)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)

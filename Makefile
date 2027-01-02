@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: bom parts test step pdf pos pnp feeders feeder-map clean
+.PHONY: bom parts test step pdf pos pnp feeders feeder-map models clean
 
 GIT_HASH = $(shell git rev-parse --short HEAD)
 PROJECT_NAME = pedalboard-hw
@@ -31,6 +31,9 @@ step: ## export 3D model
 		--subst-models \
 		--force \
 		$(PROJECT_NAME).kicad_pcb
+
+models: ## convert our own 3D models from OpenSCAD to STEP (needs OpenSCAD and FreeCAD)
+	MODEL_SRC=$(CURDIR)/3d-models/src freecadcmd 3d-models/src/to-step.py
 
 pdf: ## export PDF (schematic and PCB)
 	mkdir -p out
